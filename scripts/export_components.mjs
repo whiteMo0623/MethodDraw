@@ -211,6 +211,7 @@ export async function main(args=process.argv.slice(2)){
   console.log(JSON.stringify({output,mapPath,previewDir,build,slides:scenes.length,pptx_sha256:pptxHash,result},null,2));
 }
 
-if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+const entrypoint = process.argv[1] && await fs.realpath(process.argv[1]).catch(() => null);
+if(entrypoint===fileURLToPath(import.meta.url)){
   main().catch(error=>{console.error(error.message);process.exitCode=1;});
 }
