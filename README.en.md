@@ -14,6 +14,8 @@
 
 MethodDraw is an Agent Skill for researchers drawing model architectures, training and inference pipelines, and algorithm diagrams. Given a method description, the agent lays out the modules and data flow, expands the central mechanisms, and reviews the result at the intended publication width.
 
+MethodDraw builds on AstraDraw by IamJerryXu. It extends the workflow for breaking down research methods, reusing editable components, and reviewing finished figures. Thanks to IamJerryXu for sharing the original project. [AstraDraw](https://github.com/IamJerryXu/AstraDraw) · [Provenance and licensing](NOTICE.md)
+
 - **Make the mechanism visible.** Show what goes in, what changes, and what comes out. Use hierarchy, alignment, and connectors to guide the reader.
 - **Reuse editable components.** Adapt overview and detail views, matrices, aligned replacements, weighted updates, and temporal writebacks to the method. [Component library](assets/README.md) · [Drawing examples](#resources)
 - **Keep the figure editable.** Text, shapes, grid cells, math labels, and arrows are native PowerPoint objects. Photos, when needed, remain individually replaceable.
@@ -91,4 +93,4 @@ Places coarse-to-fine reconstruction, cross-window prototype memory, and anomaly
 
 If MethodDraw helps you get to a first draft faster, consider [starring the repository](https://github.com/whiteMo0623/MethodDraw) or sharing it with your lab. Contributions are welcome, including reusable components, examples cleared for public sharing, and [issues](https://github.com/whiteMo0623/MethodDraw/issues) with a minimal input.
 
-MethodDraw is released under the MIT license. Examples and third-party figures carry the terms recorded in their source notices. [MIT](LICENSE) · [Asset notices](NOTICE.md)
+The MIT license covers original work that MethodDraw contributors have the right to license. Upstream and third-party materials are subject to their applicable licenses or permission from their rights holders. [MIT](LICENSE) · [Provenance and licensing](NOTICE.md)

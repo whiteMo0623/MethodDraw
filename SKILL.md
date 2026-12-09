@@ -1,7 +1,7 @@
 ---
 name: methoddraw
 description: Draw or revise research-paper method figures for architectures, training, inference, and algorithms, in fully editable PowerPoint (.pptx) by default. Combine faithful scientific explanation, compact information-dense composition, and visible methodological structure; review the figure at publication width.
-license: MIT
+license: See LICENSE and NOTICE.md
 ---
 
 # MethodDraw

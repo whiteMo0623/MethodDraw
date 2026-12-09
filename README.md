@@ -14,6 +14,8 @@
 
 MethodDraw 是面向科研人员的 Agent Skill，用于绘制模型架构、训练与推理流程和算法机制图。从方法描述出发，Agent 自动规划模块布局、数据流和局部展开，并按论文图宽复核图示。
 
+MethodDraw 基于 IamJerryXu 的 AstraDraw 开发，进一步细化了科研方法的结构拆解、可编辑组件的复用与成品复核流程。感谢 IamJerryXu 分享原始工作。 [AstraDraw](https://github.com/IamJerryXu/AstraDraw) · [来源与许可](NOTICE.md)
+
 - **把核心机制画出来**。用输入、变换与结果讲清楚关键操作，用模块层级、对齐和连线组织阅读顺序。
 - **复用可编辑组件**。总览与局部展开、矩阵与对齐替换、加权更新、时序写回可按方法语义组合。 [组件库](assets/README.md) · [绘图范例](#参考资料)
 - **交付原生 PowerPoint**。文字、形状、数据格、数学标记和箭头都可逐个编辑。需要使用照片时，照片作为独立对象保留，便于替换。
@@ -89,4 +91,4 @@ MethodDraw 是面向科研人员的 Agent Skill，用于绘制模型架构、训
 
 如果 MethodDraw 帮你更快画出了第一稿，欢迎 [Star](https://github.com/whiteMo0623/MethodDraw) 或分享给课题组同伴。我们也欢迎可复用的组件、获准公开的案例，以及附有最小输入的 [问题反馈](https://github.com/whiteMo0623/MethodDraw/issues)。
 
-MethodDraw 以 MIT 协议开源。案例和第三方图示的使用条款见随附说明。 [MIT](LICENSE) · [素材授权](NOTICE.md)
+MIT 许可适用于 MethodDraw 贡献者有权授权的原创部分。上游内容与第三方素材遵循各自适用的许可或权利人授权。 [MIT](LICENSE) · [来源与许可](NOTICE.md)
