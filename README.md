@@ -26,16 +26,9 @@ MethodDraw 基于 IamJerryXu 的 AstraDraw 开发，进一步细化了科研方�
 
 > 请从 https://github.com/whiteMo0623/MethodDraw 将 MethodDraw 完整安装为当前项目的 `methoddraw` 技能，保留 `SKILL.md` 和配套目录，按当前 Agent 的技能目录约定安装（Codex 使用 `.agents/skills/methoddraw`），并确认技能入口可读取。
 
-**② 绘图。** 附上你的 `method.md`，或先使用 [CrossAD 示例输入](docs/showcase/crossad/method.md)。把下面这句发到同一项目的新对话，Codex 可用 `$methoddraw` 指定技能。
-
-> 请用 MethodDraw SKILL 把我附上的 `method.md` 画成论文方法框架图，并交付可逐个编辑图形和文字的 `.pptx`。
-
-<details>
-<summary>完整论文绘图 Prompt</summary>
+**② 绘图。** 附上你的 `method.md`，或先使用 [CrossAD 示例输入](docs/showcase/crossad/method.md)。把下面的完整绘图 Prompt 发到同一项目的新对话，Codex 可用 `$methoddraw` 指定技能。
 
 > 请使用 MethodDraw SKILL，根据提供的 Markdown 方法描述，绘制一张达到 CCF A 类期刊、会议论文发表水准的方法框架图。准确呈现整体架构、核心创新模块及数据流向，优先采用图形化、模块化的视觉表达，尽量减少解释性文字，仅保留必要的标签、符号和公式。确保图示布局紧凑、层次清晰、重点突出、风格统一，兼顾学术严谨性与视觉美观。绘图时请充分参考 SKILL 中的 examples 和 components，合理选用视觉组件，确保箭头指向准确、尺寸协调、连接关系清晰。
-
-</details>
 
 ## 五组论文图对照
 

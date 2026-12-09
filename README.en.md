@@ -26,18 +26,9 @@ MethodDraw builds on AstraDraw by IamJerryXu. It extends the workflow for breaki
 
 > Install the complete MethodDraw skill from https://github.com/whiteMo0623/MethodDraw as `methoddraw` for the current project, keep `SKILL.md` and its supporting folders together, follow this agent’s skill directory convention (`.agents/skills/methoddraw` for Codex), and verify that the skill entry point is readable.
 
-**2. Draw.** Attach your `method.md` or try the [CrossAD sample input](docs/showcase/crossad/method.md). Send the prompt in a new conversation in the same project. In Codex, you can invoke the skill with `$methoddraw`.
-
-> Use the MethodDraw skill to draw a paper-ready framework diagram from the attached `method.md` and deliver a `.pptx` with individually editable shapes and text.
-
-<details>
-<summary>Full paper-figure prompt</summary>
+**2. Draw.** Attach your `method.md` or try the [CrossAD sample input](docs/showcase/crossad/method.md). Send the full drawing prompt below in a new conversation in the same project. In Codex, you can invoke the skill with `$methoddraw`.
 
 > Use the MethodDraw skill to turn the supplied Markdown method description into a framework figure suitable for publication at a CCF Class A journal or conference. Accurately show the overall architecture, core innovations, and data flow. Prefer modular visual explanations and keep only essential labels, symbols, and equations. Use a compact layout with a clear hierarchy, a visible focal point, and consistent styling. Balance scientific rigor and visual quality. Consult the skill’s examples and components, choose visual elements that fit the method, and check arrow directions, relative sizes, and connections.
-
-[Original Chinese wording](README.md#快速开始)
-
-</details>
 
 ## Five paper redraws
 
