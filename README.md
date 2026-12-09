@@ -71,7 +71,7 @@ MethodDraw 是面向科研人员的 Agent Skill，用于绘制模型架构、训
 | :---: | :---: |
 | <a href="https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf#page=4"><img src="docs/showcase/tranad/paper.png" width="420" alt="TranAD 作者原图 Fig. 1，展示双阶段重建"></a> | <a href="docs/showcase/tranad/methoddraw.png"><img src="docs/showcase/tranad/methoddraw.png" width="420" alt="TranAD 的 MethodDraw 框架图"></a> |
 
-用双遍重建展示自条件反馈，并展开离线优化与在线异常检测。 [论文](https://doi.org/10.14778/3514061.3514067) · [输入 Markdown](docs/showcase/tranad/method.md) · [可编辑 PPTX](docs/showcase/tranad/methoddraw.pptx) · 作者原图 Fig. 1（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)）
+用双遍重建展示自条件反馈，并展开离线优化与在线异常检测。 [论文](https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf) · [输入 Markdown](docs/showcase/tranad/method.md) · [可编辑 PPTX](docs/showcase/tranad/methoddraw.pptx) · 作者原图 Fig. 1（[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)）
 
 ### CrossAD · NeurIPS 2025
 

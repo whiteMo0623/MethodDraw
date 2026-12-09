@@ -73,7 +73,7 @@ Shows unconditional pretraining alongside reconstruction over observed intervals
 | :---: | :---: |
 | <a href="https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf#page=4"><img src="docs/showcase/tranad/paper.png" width="420" alt="TranAD authors’ Figure 1, showing the two-phase reconstruction"></a> | <a href="docs/showcase/tranad/methoddraw.png"><img src="docs/showcase/tranad/methoddraw.png" width="420" alt="TranAD framework drawn by MethodDraw"></a> |
 
-Follows self-conditioning across two reconstruction passes and expands offline optimization and online detection. [Paper](https://doi.org/10.14778/3514061.3514067) · [Input Markdown](docs/showcase/tranad/method.md) · [Editable PPTX](docs/showcase/tranad/methoddraw.pptx) · Authors’ Fig. 1 ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/))
+Follows self-conditioning across two reconstruction passes and expands offline optimization and online detection. [Paper](https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf) · [Input Markdown](docs/showcase/tranad/method.md) · [Editable PPTX](docs/showcase/tranad/methoddraw.pptx) · Authors’ Fig. 1 ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/))
 
 ### CrossAD · NeurIPS 2025
 
