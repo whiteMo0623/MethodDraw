@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "id": "weighted-update",
+  "component": "Two-input weighted update",
+  "style": "modern",
+  "width": 620,
+  "height": 300,
+  "scientific_notes": [
+    "This schematic uses y = λ x + (1 − λ) c at λ = 0.6.",
+    "Dashed arrows supply weights to the multiply operations. Solid arrows follow the operands and result.",
+    "The grouped two-lane layout can represent other verified fusion operations after adapting its operators and dependencies."
+  ],
+  "objects": [
+    {
+      "id": "update.container",
+      "type": "rect",
+      "role": "module-scope",
+      "group": "update",
+      "x": 183,
+      "y": 29,
+      "width": 282,
+      "height": 242,
+      "fill": "#E5F3EE",
+      "stroke": "#83B9AD",
+      "strokeWidth": 1.55,
+      "radius": 13
+    },
+    {
+      "id": "update.title",
+      "type": "text",
+      "role": "module-label",
+      "group": "update",
+      "x": 226.5,
+      "y": 40.0,
+      "width": 195.0,
+      "height": 24,
+      "text": "Weighted update",
+      "fontFamily": "Arial",
+      "fontSize": 24,
+      "fill": "#236B61",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "input.current.label",
+      "type": "text",
+      "role": "label",
+      "group": "input",
+      "x": 27,
+      "y": 77.0,
+      "width": 67.0,
+      "height": 20,
+      "text": "Current",
+      "fontFamily": "Arial",
+      "fontSize": 20,
+      "fill": "#2C688E",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "input.candidate.label",
+      "type": "text",
+      "role": "label",
+      "group": "input",
+      "x": 27,
+      "y": 154.0,
+      "width": 90.0,
+      "height": 20,
+      "text": "Candidate",
+      "fontFamily": "Arial",
+      "fontSize": 20,
+      "fill": "#236B61",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "input.current",
+      "type": "rect",
+      "role": "state-view",
+      "group": "input",
+      "x": 27,
+      "y": 105,
+      "width": 128,
+      "height": 28,
+      "fill": "#FFFFFF",
+      "stroke": "#8AB3CE",
+      "strokeWidth": 1.55,
+      "radius": 5
+    },
+    {
+      "id": "input.current.slot-1",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 32.0,
+      "y": 109,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#CEE2F0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.current.slot-2",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 62.0,
+      "y": 109,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#386D90",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.current.slot-3",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 92.0,
+      "y": 109,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#A1C4DC",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.current.slot-4",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 122.0,
+      "y": 109,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#6699BA",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.candidate",
+      "type": "rect",
+      "role": "state-view",
+      "group": "input",
+      "x": 27,
+      "y": 182,
+      "width": 128,
+      "height": 28,
+      "fill": "#FFFFFF",
+      "stroke": "#83B9AD",
+      "strokeWidth": 1.55,
+      "radius": 5
+    },
+    {
+      "id": "input.candidate.slot-1",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 32.0,
+      "y": 186,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#386D90",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.candidate.slot-2",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 62.0,
+      "y": 186,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#CEE2F0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.candidate.slot-3",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 92.0,
+      "y": 186,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#6699BA",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "input.candidate.slot-4",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "input",
+      "x": 122.0,
+      "y": 186,
+      "width": 28.0,
+      "height": 20,
+      "fill": "#CEE2F0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "output.result.label",
+      "type": "text",
+      "role": "label",
+      "group": "output",
+      "x": 499.5,
+      "y": 112.0,
+      "width": 75.0,
+      "height": 20,
+      "text": "Updated",
+      "fontFamily": "Arial",
+      "fontSize": 20,
+      "fill": "#236B61",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "output.result",
+      "type": "rect",
+      "role": "state-view",
+      "group": "output",
+      "x": 484,
+      "y": 143,
+      "width": 106,
+      "height": 28,
+      "fill": "#FFFFFF",
+      "stroke": "#83B9AD",
+      "strokeWidth": 1.55,
+      "radius": 5
+    },
+    {
+      "id": "output.result.slot-1",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "output",
+      "x": 489.0,
+      "y": 147,
+      "width": 22.5,
+      "height": 20,
+      "fill": "#A1C4DC",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "output.result.slot-2",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "output",
+      "x": 513.5,
+      "y": 147,
+      "width": 22.5,
+      "height": 20,
+      "fill": "#6699BA",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "output.result.slot-3",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "output",
+      "x": 538.0,
+      "y": 147,
+      "width": 22.5,
+      "height": 20,
+      "fill": "#A1C4DC",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "output.result.slot-4",
+      "type": "rect",
+      "role": "state-cell",
+      "group": "output",
+      "x": 562.5,
+      "y": 147,
+      "width": 22.5,
+      "height": 20,
+      "fill": "#A1C4DC",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 2
+    },
+    {
+      "id": "update.scale-current",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "update",
+      "x": 265,
+      "y": 103,
+      "width": 32,
+      "height": 32,
+      "fill": "#FFFFFF",
+      "stroke": "#236B61",
+      "strokeWidth": 1.7
+    },
+    {
+      "id": "update.scale-candidate",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "update",
+      "x": 265,
+      "y": 180,
+      "width": 32,
+      "height": 32,
+      "fill": "#FFFFFF",
+      "stroke": "#236B61",
+      "strokeWidth": 1.7
+    },
+    {
+      "id": "update.sum",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "update",
+      "x": 388.5,
+      "y": 140.5,
+      "width": 33.0,
+      "height": 33.0,
+      "fill": "#FFFFFF",
+      "stroke": "#236B61",
+      "strokeWidth": 1.7
+    },
+    {
+      "id": "update.scale-current.label",
+      "type": "text",
+      "role": "operator-label",
+      "group": "update",
+      "x": 274.0,
+      "y": 106.5,
+      "width": 14.0,
+      "height": 25,
+      "text": "×",
+      "fontFamily": "Times New Roman",
+      "fontSize": 25,
+      "fill": "#236B61",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "update.scale-candidate.label",
+      "type": "text",
+      "role": "operator-label",
+      "group": "update",
+      "x": 274.0,
+      "y": 183.5,
+      "width": 14.0,
+      "height": 25,
+      "text": "×",
+      "fontFamily": "Times New Roman",
+      "fontSize": 25,
+      "fill": "#236B61",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "update.sum.label",
+      "type": "text",
+      "role": "operator-label",
+      "group": "update",
+      "x": 398.0,
+      "y": 144.5,
+      "width": 14.0,
+      "height": 25,
+      "text": "+",
+      "fontFamily": "Times New Roman",
+      "fontSize": 25,
+      "fill": "#236B61",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "update.current-weight",
+      "type": "rect",
+      "role": "weight",
+      "group": "update",
+      "x": 217,
+      "y": 66,
+      "width": 46,
+      "height": 23,
+      "fill": "#FAEDDC",
+      "stroke": "#C99565",
+      "strokeWidth": 1.55,
+      "radius": 6
+    },
+    {
+      "id": "update.current-weight.label",
+      "type": "text",
+      "role": "math-label",
+      "group": "update",
+      "x": 235.5,
+      "y": 67.0,
+      "width": 9.0,
+      "height": 20,
+      "text": "λ",
+      "fontFamily": "Times New Roman",
+      "fontSize": 20,
+      "fill": "#925525",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "update.candidate-weight",
+      "type": "rect",
+      "role": "weight",
+      "group": "update",
+      "x": 206,
+      "y": 226,
+      "width": 68,
+      "height": 23,
+      "fill": "#FAEDDC",
+      "stroke": "#C99565",
+      "strokeWidth": 1.55,
+      "radius": 6
+    },
+    {
+      "id": "update.candidate-weight.label.run-1",
+      "type": "text",
+      "role": "math-label",
+      "group": "update",
+      "x": 220.0,
+      "y": 227.0,
+      "width": 31.0,
+      "height": 20,
+      "text": "1 − ",
+      "fontFamily": "Times New Roman",
+      "fontSize": 20,
+      "fill": "#925525",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "update.candidate-weight.label.run-2",
+      "type": "text",
+      "role": "math-label",
+      "group": "update",
+      "x": 251.0,
+      "y": 227.0,
+      "width": 9.0,
+      "height": 20,
+      "text": "λ",
+      "fontFamily": "Times New Roman",
+      "fontSize": 20,
+      "fill": "#925525",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "update.current-to-first-lane",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "update",
+      "points": [
+        [
+          155,
+          119.0
+        ],
+        [
+          265,
+          119.0
+        ]
+      ],
+      "stroke": "#2C688E",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": false,
+      "source": "input.current",
+      "target": "update.scale-current",
+      "source_anchor": "right",
+      "target_anchor": "left"
+    },
+    {
+      "id": "update.candidate-to-second-lane",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "update",
+      "points": [
+        [
+          155,
+          196.0
+        ],
+        [
+          265,
+          196.0
+        ]
+      ],
+      "stroke": "#236B61",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": false,
+      "source": "input.candidate",
+      "target": "update.scale-candidate",
+      "source_anchor": "right",
+      "target_anchor": "left"
+    },
+    {
+      "id": "update.lambda-to-current-scale",
+      "type": "polyline",
+      "role": "condition-flow",
+      "group": "update",
+      "points": [
+        [
+          263,
+          77.5
+        ],
+        [
+          281,
+          77.5
+        ],
+        [
+          281.0,
+          103
+        ]
+      ],
+      "stroke": "#925525",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": true,
+      "source": "update.current-weight",
+      "target": "update.scale-current",
+      "source_anchor": "right",
+      "target_anchor": "top"
+    },
+    {
+      "id": "update.complement-to-candidate-scale",
+      "type": "polyline",
+      "role": "condition-flow",
+      "group": "update",
+      "points": [
+        [
+          274,
+          237.5
+        ],
+        [
+          281,
+          237.5
+        ],
+        [
+          281.0,
+          212
+        ]
+      ],
+      "stroke": "#925525",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": true,
+      "source": "update.candidate-weight",
+      "target": "update.scale-candidate",
+      "source_anchor": "right",
+      "target_anchor": "bottom"
+    },
+    {
+      "id": "update.scaled-current-to-sum",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "update",
+      "points": [
+        [
+          297,
+          119.0
+        ],
+        [
+          405,
+          119
+        ],
+        [
+          405.0,
+          140.5
+        ]
+      ],
+      "stroke": "#236B61",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": false,
+      "source": "update.scale-current",
+      "target": "update.sum",
+      "source_anchor": "right",
+      "target_anchor": "top"
+    },
+    {
+      "id": "update.scaled-candidate-to-sum",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "update",
+      "points": [
+        [
+          297,
+          196.0
+        ],
+        [
+          405,
+          196
+        ],
+        [
+          405.0,
+          173.5
+        ]
+      ],
+      "stroke": "#236B61",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": false,
+      "source": "update.scale-candidate",
+      "target": "update.sum",
+      "source_anchor": "right",
+      "target_anchor": "bottom"
+    },
+    {
+      "id": "update.sum-to-result",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "update",
+      "points": [
+        [
+          421.5,
+          157.0
+        ],
+        [
+          484,
+          157.0
+        ]
+      ],
+      "stroke": "#236B61",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "endArrow": true,
+      "dashed": false,
+      "source": "update.sum",
+      "target": "output.result",
+      "source_anchor": "right",
+      "target_anchor": "left"
+    }
+  ]
+}

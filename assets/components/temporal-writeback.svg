@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="current.container" data-role="step-scope" x="19" y="27" width="221" height="246" rx="11" fill="#F5F8FA" stroke="#BECED7" stroke-width="1.55"/>
+<text xml:space="preserve" id="current.title.run-1" data-role="step-label" x="100.5" y="51.0" dominant-baseline="central" font-family="Arial" font-size="21" font-weight="700" font-style="normal" fill="#233848">Step </text>
+<text xml:space="preserve" id="current.title.run-2" data-role="step-label" x="152.5" y="51.0" dominant-baseline="central" font-family="Times New Roman" font-size="21" font-weight="400" font-style="italic" fill="#233848">t</text>
+<rect id="current.update" data-role="module" x="58" y="76" width="143" height="54" rx="7" fill="#E3EFF8" stroke="#8AB3CE" stroke-width="1.55"/>
+<text xml:space="preserve" id="current.update.label" data-role="module-label" x="90.0" y="103.0" dominant-baseline="central" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#2C688E">Update</text>
+<rect id="current.history" data-role="state-view" x="38" y="209" width="183" height="30" rx="5" fill="#FFFFFF" stroke="#83B9AD" stroke-width="1.55"/>
+<rect id="current.history.slot-1" data-role="state-cell" x="43.0" y="213" width="41.75" height="22" rx="2" fill="#BEDFD6" stroke="none" stroke-width="0"/>
+<rect id="current.history.slot-2" data-role="state-cell" x="86.75" y="213" width="41.75" height="22" rx="2" fill="#90C7B9" stroke="none" stroke-width="0"/>
+<rect id="current.history.slot-3" data-role="state-cell" x="130.5" y="213" width="41.75" height="22" rx="2" fill="#609F91" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="current.history-label.run-1" data-role="state-label" x="92.5" y="255.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#236B61">History </text>
+<text xml:space="preserve" id="current.history-label.run-2" data-role="state-label" x="160.5" y="255.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="italic" fill="#236B61">t</text>
+<polyline id="current.history-to-update" data-role="data-flow" points="129.500,209.000 129.500,130.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="current.history-to-update--arrow" points="129.500,130.000 124.211,142.300 134.789,142.300" fill="#236B61"/>
+<rect id="next.container" data-role="step-scope" x="380" y="27" width="221" height="246" rx="11" fill="#F5F8FA" stroke="#BECED7" stroke-width="1.55"/>
+<text xml:space="preserve" id="next.title.run-1" data-role="step-label" x="445.0" y="51.0" dominant-baseline="central" font-family="Arial" font-size="21" font-weight="700" font-style="normal" fill="#233848">Step </text>
+<text xml:space="preserve" id="next.title.run-2" data-role="step-label" x="497.0" y="51.0" dominant-baseline="central" font-family="Times New Roman" font-size="21" font-weight="400" font-style="italic" fill="#233848">t</text>
+<text xml:space="preserve" id="next.title.run-3" data-role="step-label" x="503.0" y="51.0" dominant-baseline="central" font-family="Times New Roman" font-size="21" font-weight="400" font-style="normal" fill="#233848"> + 1</text>
+<rect id="next.update" data-role="module" x="419" y="76" width="143" height="54" rx="7" fill="#E3EFF8" stroke="#8AB3CE" stroke-width="1.55"/>
+<text xml:space="preserve" id="next.update.label" data-role="module-label" x="451.0" y="103.0" dominant-baseline="central" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#2C688E">Update</text>
+<rect id="next.history" data-role="state-view" x="399" y="209" width="183" height="30" rx="5" fill="#FFFFFF" stroke="#83B9AD" stroke-width="1.55"/>
+<rect id="next.history.slot-1" data-role="state-cell" x="404.0" y="213" width="41.75" height="22" rx="2" fill="#BEDFD6" stroke="none" stroke-width="0"/>
+<rect id="next.history.slot-2" data-role="state-cell" x="447.75" y="213" width="41.75" height="22" rx="2" fill="#90C7B9" stroke="none" stroke-width="0"/>
+<rect id="next.history.slot-3" data-role="state-cell" x="491.5" y="213" width="41.75" height="22" rx="2" fill="#609F91" stroke="none" stroke-width="0"/>
+<rect id="next.history.slot-4" data-role="state-cell" x="535.25" y="213" width="41.75" height="22" rx="2" fill="#2C776A" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="next.history-label.run-1" data-role="state-label" x="438.0" y="255.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#236B61">History </text>
+<text xml:space="preserve" id="next.history-label.run-2" data-role="state-label" x="506.0" y="255.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="italic" fill="#236B61">t</text>
+<text xml:space="preserve" id="next.history-label.run-3" data-role="state-label" x="512.0" y="255.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="normal" fill="#236B61"> + 1</text>
+<polyline id="next.history-to-update" data-role="data-flow" points="490.500,209.000 490.500,130.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="next.history-to-update--arrow" points="490.500,130.000 485.211,142.300 495.789,142.300" fill="#236B61"/>
+<rect id="advance.append" data-role="module" x="261" y="151" width="98" height="45" rx="7" fill="#E5F3EE" stroke="#83B9AD" stroke-width="1.55"/>
+<text xml:space="preserve" id="advance.append.label" data-role="module-label" x="273.5" y="173.5" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="700" font-style="normal" fill="#236B61">Append</text>
+<rect id="advance.new-state" data-role="state-token" x="299" y="91" width="22" height="24" rx="2" fill="#2C776A" stroke="#FFFFFF" stroke-width="1.0"/>
+<polyline id="advance.update-to-new-state" data-role="data-flow" points="201.000,103.000 299.000,103.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="advance.update-to-new-state--arrow" points="299.000,103.000 286.700,97.711 286.700,108.289" fill="#2C688E"/>
+<polyline id="advance.new-state-to-append" data-role="data-flow" points="310.000,115.000 310.000,151.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="advance.new-state-to-append--arrow" points="310.000,151.000 315.289,138.700 304.711,138.700" fill="#236B61"/>
+<polyline id="advance.history-to-append" data-role="data-flow" points="221.000,224.000 249.000,224.000 249.000,173.500 261.000,173.500" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="advance.history-to-append--arrow" points="261.000,173.500 248.700,168.211 248.700,178.789" fill="#236B61"/>
+<polyline id="advance.append-to-next-history" data-role="data-flow" points="359.000,173.500 372.000,173.500 372.000,224.000 399.000,224.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="advance.append-to-next-history--arrow" points="399.000,224.000 386.700,218.711 386.700,229.289" fill="#236B61"/>
+</svg>

@@ -1,0 +1,12 @@
+/back_up/
+.local/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key

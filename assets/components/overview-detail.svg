@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="detail.container" data-role="module-scope" x="237" y="25" width="369" height="250" rx="13" fill="#E3EFF8" stroke="#8AB3CE" stroke-width="1.55"/>
+<rect id="overview.update" data-role="module-scope" x="28" y="104" width="145" height="70" rx="9" fill="#E3EFF8" stroke="#8AB3CE" stroke-width="1.55"/>
+<polyline id="correspondence.upper" data-role="paired-view" points="173.000,104.000 237.000,37.000" fill="none" stroke="#889FAC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polyline id="correspondence.lower" data-role="paired-view" points="173.000,174.000 237.000,263.000" fill="none" stroke="#889FAC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<text xml:space="preserve" id="overview.update.label" data-role="module-label" x="60.0" y="129.0" dominant-baseline="central" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#2C688E">Update</text>
+<rect id="overview.update.internal-1" data-role="internal-operation" x="66" y="148" width="14" height="7" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<rect id="overview.update.internal-2" data-role="internal-operation" x="84" y="148" width="24" height="7" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<rect id="overview.update.internal-3" data-role="internal-operation" x="112" y="148" width="22" height="7" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="overview.input.label" data-role="label" x="78.0" y="28.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#425B6D">Input</text>
+<rect id="overview.input" data-role="state-view" x="39" y="48" width="123" height="30" rx="5" fill="#FFFFFF" stroke="#8AB3CE" stroke-width="1.55"/>
+<rect id="overview.input.slot-1" data-role="state-cell" x="44.0" y="52" width="26.75" height="22" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
+<rect id="overview.input.slot-2" data-role="state-cell" x="72.75" y="52" width="26.75" height="22" rx="2" fill="#386D90" stroke="none" stroke-width="0"/>
+<rect id="overview.input.slot-3" data-role="state-cell" x="101.5" y="52" width="26.75" height="22" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
+<rect id="overview.input.slot-4" data-role="state-cell" x="130.25" y="52" width="26.75" height="22" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<rect id="overview.output" data-role="state-view" x="39" y="209" width="123" height="30" rx="5" fill="#FFFFFF" stroke="#8AB3CE" stroke-width="1.55"/>
+<rect id="overview.output.slot-1" data-role="state-cell" x="44.0" y="213" width="26.75" height="22" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
+<rect id="overview.output.slot-2" data-role="state-cell" x="72.75" y="213" width="26.75" height="22" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
+<rect id="overview.output.slot-3" data-role="state-cell" x="101.5" y="213" width="26.75" height="22" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<rect id="overview.output.slot-4" data-role="state-cell" x="130.25" y="213" width="26.75" height="22" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="overview.output.label" data-role="label" x="70.0" y="259.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#425B6D">Output</text>
+<polyline id="overview.input-to-update" data-role="data-flow" points="100.500,78.000 100.500,104.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="overview.input-to-update--arrow" points="100.500,104.000 105.789,91.700 95.211,91.700" fill="#2C688E"/>
+<polyline id="overview.update-to-output" data-role="data-flow" points="100.500,174.000 100.500,209.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="overview.update-to-output--arrow" points="100.500,209.000 105.789,196.700 95.211,196.700" fill="#2C688E"/>
+<text xml:space="preserve" id="detail.title" data-role="module-label" x="379.5" y="54.0" dominant-baseline="central" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#2C688E">Update</text>
+<rect id="detail.read" data-role="internal-operation" x="268" y="83" width="306" height="42" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="detail.read.label" data-role="operation-label" x="395.0" y="104.0" dominant-baseline="central" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#233848">Read</text>
+<rect id="detail.transform" data-role="internal-operation" x="268" y="145" width="306" height="42" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="detail.transform.label" data-role="operation-label" x="372.008" y="166.0" dominant-baseline="central" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#233848">Transform</text>
+<polyline id="detail.transform.entrance" data-role="data-flow" points="421.000,125.000 421.000,145.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="detail.transform.entrance--arrow" points="421.000,145.000 426.289,132.700 415.711,132.700" fill="#2C688E"/>
+<rect id="detail.write" data-role="internal-operation" x="268" y="207" width="306" height="42" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="detail.write.label" data-role="operation-label" x="395.5" y="228.0" dominant-baseline="central" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#233848">Write</text>
+<polyline id="detail.write.entrance" data-role="data-flow" points="421.000,187.000 421.000,207.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="detail.write.entrance--arrow" points="421.000,207.000 426.289,194.700 415.711,194.700" fill="#2C688E"/>
+</svg>

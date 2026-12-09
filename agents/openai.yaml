@@ -1,0 +1,4 @@
+interface:
+  display_name: "MethodDraw"
+  short_description: "绘制全组件可编辑的 PPTX 论文方法图，追求全图紧凑饱满、结构丰富与局部可读"
+  default_prompt: "使用 $methoddraw 绘制并交付全组件可编辑的 .pptx 论文方法图，依据源材料充分展开核心机制，通过模块层级组织全图高密度内容，并按正文图宽复核科学表达、结构展开、整图饱满度与局部可读性。"
