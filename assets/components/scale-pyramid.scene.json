@@ -1,0 +1,2746 @@
+{
+  "schema_version": 1,
+  "id": "scale-pyramid",
+  "component": "scale-pyramid",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. Two successive 2×2 mean pools, stride 2. The outlined region has identical support."
+  ],
+  "objects": [
+    {
+      "id": "map0.r0.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          37.88
+        ],
+        [
+          93.5,
+          43.77
+        ],
+        [
+          84.0,
+          49.66
+        ],
+        [
+          74.5,
+          43.77
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D6E3EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07895603353628529
+    },
+    {
+      "id": "map0.r0.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          43.77
+        ],
+        [
+          103.0,
+          49.66
+        ],
+        [
+          93.5,
+          55.55
+        ],
+        [
+          84.0,
+          49.66
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D1E0EC",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.10529551897695283
+    },
+    {
+      "id": "map0.r0.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          49.66
+        ],
+        [
+          112.5,
+          55.55
+        ],
+        [
+          103.0,
+          61.44
+        ],
+        [
+          93.5,
+          55.55
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#C4D7E7",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.17452960162526363
+    },
+    {
+      "id": "map0.r0.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          112.5,
+          55.55
+        ],
+        [
+          122.0,
+          61.44
+        ],
+        [
+          112.5,
+          67.33
+        ],
+        [
+          103.0,
+          61.44
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#ACC6DD",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.30263490665603693
+    },
+    {
+      "id": "map0.r0.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          122.0,
+          61.44
+        ],
+        [
+          131.5,
+          67.33
+        ],
+        [
+          122.0,
+          73.22
+        ],
+        [
+          112.5,
+          67.33
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#8EB2D1",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.45906873112923385
+    },
+    {
+      "id": "map0.r0.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          131.5,
+          67.33
+        ],
+        [
+          141.0,
+          73.22
+        ],
+        [
+          131.5,
+          79.11
+        ],
+        [
+          122.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#7BA5CA",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5589828627159752
+    },
+    {
+      "id": "map0.r0.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          141.0,
+          73.22
+        ],
+        [
+          150.5,
+          79.11
+        ],
+        [
+          141.0,
+          85.0
+        ],
+        [
+          131.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#80A9CC",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5318243325260108
+    },
+    {
+      "id": "map0.r0.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          150.5,
+          79.11
+        ],
+        [
+          160.0,
+          85.0
+        ],
+        [
+          150.5,
+          90.89
+        ],
+        [
+          141.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#99BAD6",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.39777501504641116
+    },
+    {
+      "id": "map0.r1.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          43.77
+        ],
+        [
+          84.0,
+          49.66
+        ],
+        [
+          74.5,
+          55.55
+        ],
+        [
+          65.0,
+          49.66
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D5E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08414654324256535
+    },
+    {
+      "id": "map0.r1.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          49.66
+        ],
+        [
+          93.5,
+          55.55
+        ],
+        [
+          84.0,
+          61.44
+        ],
+        [
+          74.5,
+          55.55
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CDDDEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.12575119649265504
+    },
+    {
+      "id": "map0.r1.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          55.55
+        ],
+        [
+          103.0,
+          61.44
+        ],
+        [
+          93.5,
+          67.33
+        ],
+        [
+          84.0,
+          61.44
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#B8CFE3",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.2351102045932331
+    },
+    {
+      "id": "map0.r1.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          61.44
+        ],
+        [
+          112.5,
+          67.33
+        ],
+        [
+          103.0,
+          73.22
+        ],
+        [
+          93.5,
+          67.33
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#92B5D3",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.4374595180340053
+    },
+    {
+      "id": "map0.r1.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          112.5,
+          67.33
+        ],
+        [
+          122.0,
+          73.22
+        ],
+        [
+          112.5,
+          79.11
+        ],
+        [
+          103.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#6395C0",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.6845552723703436
+    },
+    {
+      "id": "map0.r1.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          122.0,
+          73.22
+        ],
+        [
+          131.5,
+          79.11
+        ],
+        [
+          122.0,
+          85.0
+        ],
+        [
+          112.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#4580B4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.8423750904079452
+    },
+    {
+      "id": "map0.r1.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          131.5,
+          79.11
+        ],
+        [
+          141.0,
+          85.0
+        ],
+        [
+          131.5,
+          90.89
+        ],
+        [
+          122.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#4D86B7",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.7994767113230223
+    },
+    {
+      "id": "map0.r1.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          141.0,
+          85.0
+        ],
+        [
+          150.5,
+          90.89
+        ],
+        [
+          141.0,
+          96.78
+        ],
+        [
+          131.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#75A1C8",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5877385061590348
+    },
+    {
+      "id": "map0.r2.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          49.66
+        ],
+        [
+          74.5,
+          55.55
+        ],
+        [
+          65.0,
+          61.44
+        ],
+        [
+          55.5,
+          55.55
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D5E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08679193769076757
+    },
+    {
+      "id": "map0.r2.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          55.55
+        ],
+        [
+          84.0,
+          61.44
+        ],
+        [
+          74.5,
+          67.33
+        ],
+        [
+          65.0,
+          61.44
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CBDCEA",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.13617663422351622
+    },
+    {
+      "id": "map0.r2.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          61.44
+        ],
+        [
+          93.5,
+          67.33
+        ],
+        [
+          84.0,
+          73.22
+        ],
+        [
+          74.5,
+          67.33
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#B3CBE0",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.2659857061969213
+    },
+    {
+      "id": "map0.r2.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          67.33
+        ],
+        [
+          103.0,
+          73.22
+        ],
+        [
+          93.5,
+          79.11
+        ],
+        [
+          84.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#85ACCE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5061742105407481
+    },
+    {
+      "id": "map0.r2.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          73.22
+        ],
+        [
+          112.5,
+          79.11
+        ],
+        [
+          103.0,
+          85.0
+        ],
+        [
+          93.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#4D86B7",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.7994767113230226
+    },
+    {
+      "id": "map0.r2.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          112.5,
+          79.11
+        ],
+        [
+          122.0,
+          85.0
+        ],
+        [
+          112.5,
+          90.89
+        ],
+        [
+          103.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#2A6EA9",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.9868087333877362
+    },
+    {
+      "id": "map0.r2.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          122.0,
+          85.0
+        ],
+        [
+          131.5,
+          90.89
+        ],
+        [
+          122.0,
+          96.78
+        ],
+        [
+          112.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#3374AD",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.9358883851247413
+    },
+    {
+      "id": "map0.r2.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          131.5,
+          90.89
+        ],
+        [
+          141.0,
+          96.78
+        ],
+        [
+          131.5,
+          102.67
+        ],
+        [
+          122.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#6395C0",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.6845552723703434
+    },
+    {
+      "id": "map0.r3.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          55.5,
+          55.55
+        ],
+        [
+          65.0,
+          61.44
+        ],
+        [
+          55.5,
+          67.33
+        ],
+        [
+          46.0,
+          61.44
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D5E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08497845982789427
+    },
+    {
+      "id": "map0.r3.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          61.44
+        ],
+        [
+          74.5,
+          67.33
+        ],
+        [
+          65.0,
+          73.22
+        ],
+        [
+          55.5,
+          67.33
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CDDDEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.1290297603240381
+    },
+    {
+      "id": "map0.r3.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          67.33
+        ],
+        [
+          84.0,
+          73.22
+        ],
+        [
+          74.5,
+          79.11
+        ],
+        [
+          65.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#B7CEE2",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.24481984992870048
+    },
+    {
+      "id": "map0.r3.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          73.22
+        ],
+        [
+          93.5,
+          79.11
+        ],
+        [
+          84.0,
+          85.0
+        ],
+        [
+          74.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#8EB2D1",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.4590687311292339
+    },
+    {
+      "id": "map0.r3.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          79.11
+        ],
+        [
+          103.0,
+          85.0
+        ],
+        [
+          93.5,
+          90.89
+        ],
+        [
+          84.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#5C90BD",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.7206954597588713
+    },
+    {
+      "id": "map0.r3.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          85.0
+        ],
+        [
+          112.5,
+          90.89
+        ],
+        [
+          103.0,
+          96.78
+        ],
+        [
+          93.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#3C7BB1",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.8877961969487946
+    },
+    {
+      "id": "map0.r3.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          112.5,
+          90.89
+        ],
+        [
+          122.0,
+          96.78
+        ],
+        [
+          112.5,
+          102.67
+        ],
+        [
+          103.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#4580B4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.8423750904079452
+    },
+    {
+      "id": "map0.r3.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          122.0,
+          96.78
+        ],
+        [
+          131.5,
+          102.67
+        ],
+        [
+          122.0,
+          108.56
+        ],
+        [
+          112.5,
+          102.67
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#709DC5",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.6181851843864867
+    },
+    {
+      "id": "map0.r4.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          46.0,
+          61.44
+        ],
+        [
+          55.5,
+          67.33
+        ],
+        [
+          46.0,
+          73.22
+        ],
+        [
+          36.5,
+          67.33
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D6E3EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08004036188137706
+    },
+    {
+      "id": "map0.r4.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          55.5,
+          67.33
+        ],
+        [
+          65.0,
+          73.22
+        ],
+        [
+          55.5,
+          79.11
+        ],
+        [
+          46.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D0DFEC",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.10956883165788198
+    },
+    {
+      "id": "map0.r4.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          73.22
+        ],
+        [
+          74.5,
+          79.11
+        ],
+        [
+          65.0,
+          85.0
+        ],
+        [
+          55.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#C1D5E6",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.18718524985215007
+    },
+    {
+      "id": "map0.r4.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          79.11
+        ],
+        [
+          84.0,
+          85.0
+        ],
+        [
+          74.5,
+          90.89
+        ],
+        [
+          65.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#A6C3DB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.33080056976157585
+    },
+    {
+      "id": "map0.r4.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          85.0
+        ],
+        [
+          93.5,
+          90.89
+        ],
+        [
+          84.0,
+          96.78
+        ],
+        [
+          74.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#85ACCE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5061742105407481
+    },
+    {
+      "id": "map0.r4.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          90.89
+        ],
+        [
+          103.0,
+          96.78
+        ],
+        [
+          93.5,
+          102.67
+        ],
+        [
+          84.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#709DC5",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.6181851843864867
+    },
+    {
+      "id": "map0.r4.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          96.78
+        ],
+        [
+          112.5,
+          102.67
+        ],
+        [
+          103.0,
+          108.56
+        ],
+        [
+          93.5,
+          102.67
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#75A1C8",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5877385061590348
+    },
+    {
+      "id": "map0.r4.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          112.5,
+          102.67
+        ],
+        [
+          122.0,
+          108.56
+        ],
+        [
+          112.5,
+          114.45
+        ],
+        [
+          103.0,
+          108.56
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#92B5D3",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.43745951803400523
+    },
+    {
+      "id": "map0.r5.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          36.5,
+          67.33
+        ],
+        [
+          46.0,
+          73.22
+        ],
+        [
+          36.5,
+          79.11
+        ],
+        [
+          27.0,
+          73.22
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D7E4EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07505763443924954
+    },
+    {
+      "id": "map0.r5.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          46.0,
+          73.22
+        ],
+        [
+          55.5,
+          79.11
+        ],
+        [
+          46.0,
+          85.0
+        ],
+        [
+          36.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D4E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08993201919195404
+    },
+    {
+      "id": "map0.r5.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          55.5,
+          79.11
+        ],
+        [
+          65.0,
+          85.0
+        ],
+        [
+          55.5,
+          90.89
+        ],
+        [
+          46.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CDDDEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.1290297603240381
+    },
+    {
+      "id": "map0.r5.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          85.0
+        ],
+        [
+          74.5,
+          90.89
+        ],
+        [
+          65.0,
+          96.78
+        ],
+        [
+          55.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#BFD3E5",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.20137314760024755
+    },
+    {
+      "id": "map0.r5.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          90.89
+        ],
+        [
+          84.0,
+          96.78
+        ],
+        [
+          74.5,
+          102.67
+        ],
+        [
+          65.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#AEC8DE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.28971416317524273
+    },
+    {
+      "id": "map0.r5.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          96.78
+        ],
+        [
+          93.5,
+          102.67
+        ],
+        [
+          84.0,
+          108.56
+        ],
+        [
+          74.5,
+          102.67
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#A3C1DA",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.3461374839269435
+    },
+    {
+      "id": "map0.r5.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          102.67
+        ],
+        [
+          103.0,
+          108.56
+        ],
+        [
+          93.5,
+          114.45
+        ],
+        [
+          84.0,
+          108.56
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#A6C3DB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.33080056976157574
+    },
+    {
+      "id": "map0.r5.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          103.0,
+          108.56
+        ],
+        [
+          112.5,
+          114.45
+        ],
+        [
+          103.0,
+          120.34
+        ],
+        [
+          93.5,
+          114.45
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#B5CCE1",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.25510049093807435
+    },
+    {
+      "id": "map0.r6.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          27.0,
+          73.22
+        ],
+        [
+          36.5,
+          79.11
+        ],
+        [
+          27.0,
+          85.0
+        ],
+        [
+          17.5,
+          79.11
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D7E4EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07191452643655158
+    },
+    {
+      "id": "map0.r6.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          36.5,
+          79.11
+        ],
+        [
+          46.0,
+          85.0
+        ],
+        [
+          36.5,
+          90.89
+        ],
+        [
+          27.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D6E3EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07754510396811352
+    },
+    {
+      "id": "map0.r6.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          46.0,
+          85.0
+        ],
+        [
+          55.5,
+          90.89
+        ],
+        [
+          46.0,
+          96.78
+        ],
+        [
+          36.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D4E1ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.09234523630388028
+    },
+    {
+      "id": "map0.r6.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          55.5,
+          90.89
+        ],
+        [
+          65.0,
+          96.78
+        ],
+        [
+          55.5,
+          102.67
+        ],
+        [
+          46.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CEDEEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.1197302379511213
+    },
+    {
+      "id": "map0.r6.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          96.78
+        ],
+        [
+          74.5,
+          102.67
+        ],
+        [
+          65.0,
+          108.56
+        ],
+        [
+          55.5,
+          102.67
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#C8DAE9",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.15317101185079413
+    },
+    {
+      "id": "map0.r6.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          102.67
+        ],
+        [
+          84.0,
+          108.56
+        ],
+        [
+          74.5,
+          114.45
+        ],
+        [
+          65.0,
+          108.56
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#C4D7E7",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.17452960162526363
+    },
+    {
+      "id": "map0.r6.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          108.56
+        ],
+        [
+          93.5,
+          114.45
+        ],
+        [
+          84.0,
+          120.34
+        ],
+        [
+          74.5,
+          114.45
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#C5D8E8",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.168723937341414
+    },
+    {
+      "id": "map0.r6.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          93.5,
+          114.45
+        ],
+        [
+          103.0,
+          120.34
+        ],
+        [
+          93.5,
+          126.23
+        ],
+        [
+          84.0,
+          120.34
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CADBEA",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.14006828737353372
+    },
+    {
+      "id": "map0.r7.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          17.5,
+          79.11
+        ],
+        [
+          27.0,
+          85.0
+        ],
+        [
+          17.5,
+          90.89
+        ],
+        [
+          8.0,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D8E4EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07054461696021506
+    },
+    {
+      "id": "map0.r7.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          27.0,
+          85.0
+        ],
+        [
+          36.5,
+          90.89
+        ],
+        [
+          27.0,
+          96.78
+        ],
+        [
+          17.5,
+          90.89
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D7E4EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07214632271937808
+    },
+    {
+      "id": "map0.r7.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          36.5,
+          90.89
+        ],
+        [
+          46.0,
+          96.78
+        ],
+        [
+          36.5,
+          102.67
+        ],
+        [
+          27.0,
+          96.78
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D7E3EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07635645162102137
+    },
+    {
+      "id": "map0.r7.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          46.0,
+          96.78
+        ],
+        [
+          55.5,
+          102.67
+        ],
+        [
+          46.0,
+          108.56
+        ],
+        [
+          36.5,
+          102.67
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D5E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08414654324256535
+    },
+    {
+      "id": "map0.r7.c4",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          55.5,
+          102.67
+        ],
+        [
+          65.0,
+          108.56
+        ],
+        [
+          55.5,
+          114.45
+        ],
+        [
+          46.0,
+          108.56
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D3E1ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.0936592939054828
+    },
+    {
+      "id": "map0.r7.c5",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          65.0,
+          108.56
+        ],
+        [
+          74.5,
+          114.45
+        ],
+        [
+          65.0,
+          120.34
+        ],
+        [
+          55.5,
+          114.45
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D2E0ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.0997350785044168
+    },
+    {
+      "id": "map0.r7.c6",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          74.5,
+          114.45
+        ],
+        [
+          84.0,
+          120.34
+        ],
+        [
+          74.5,
+          126.23
+        ],
+        [
+          65.0,
+          120.34
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D2E1ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.09808356658275619
+    },
+    {
+      "id": "map0.r7.c7",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map0",
+      "points": [
+        [
+          84.0,
+          120.34
+        ],
+        [
+          93.5,
+          126.23
+        ],
+        [
+          84.0,
+          132.12
+        ],
+        [
+          74.5,
+          126.23
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D4E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08993201919195401
+    },
+    {
+      "id": "map0.focus",
+      "type": "polyline",
+      "role": "correspondence",
+      "group": "map0",
+      "points": [
+        [
+          122.0,
+          61.44
+        ],
+        [
+          160.0,
+          85.0
+        ],
+        [
+          122.0,
+          108.56
+        ],
+        [
+          84.0,
+          85.0
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": true
+    },
+    {
+      "id": "size0",
+      "type": "text",
+      "role": "label",
+      "group": "size0",
+      "x": 51.599999999999994,
+      "y": 141.6,
+      "width": 64.80000000000001,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "8 × 8",
+      "fontSize": 16,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "map1.r0.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          242,
+          52.76
+        ],
+        [
+          255,
+          60.82
+        ],
+        [
+          242,
+          68.88
+        ],
+        [
+          229,
+          60.82
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D2E1ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.09853732306211463
+    },
+    {
+      "id": "map1.r0.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          255,
+          60.82
+        ],
+        [
+          268,
+          68.88
+        ],
+        [
+          255,
+          76.94
+        ],
+        [
+          242,
+          68.88
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#AEC8DF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.28743355772713475
+    },
+    {
+      "id": "map1.r0.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          268,
+          68.88
+        ],
+        [
+          281,
+          76.94
+        ],
+        [
+          268,
+          85.0
+        ],
+        [
+          255,
+          76.94
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#6C9BC4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.6362454891558744
+    },
+    {
+      "id": "map1.r0.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          281,
+          76.94
+        ],
+        [
+          294,
+          85.0
+        ],
+        [
+          281,
+          93.06
+        ],
+        [
+          268,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#77A2C8",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.5792036412636198
+    },
+    {
+      "id": "map1.r1.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          229,
+          60.82
+        ],
+        [
+          242,
+          68.88
+        ],
+        [
+          229,
+          76.94
+        ],
+        [
+          216,
+          68.88
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D0DFEC",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.10924419801655404
+    },
+    {
+      "id": "map1.r1.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          242,
+          68.88
+        ],
+        [
+          255,
+          76.94
+        ],
+        [
+          242,
+          85.0
+        ],
+        [
+          229,
+          76.94
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#9FBED8",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.36901212444890097
+    },
+    {
+      "id": "map1.r1.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          255,
+          76.94
+        ],
+        [
+          268,
+          85.0
+        ],
+        [
+          255,
+          93.06
+        ],
+        [
+          242,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#4480B4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.8486942753546062
+    },
+    {
+      "id": "map1.r1.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          268,
+          85.0
+        ],
+        [
+          281,
+          93.06
+        ],
+        [
+          268,
+          101.12
+        ],
+        [
+          255,
+          93.06
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#538ABA",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.7702509830723792
+    },
+    {
+      "id": "map1.r2.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          216,
+          68.88
+        ],
+        [
+          229,
+          76.94
+        ],
+        [
+          216,
+          85.0
+        ],
+        [
+          203,
+          76.94
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D4E2EE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.08864971179261566
+    },
+    {
+      "id": "map1.r2.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          229,
+          76.94
+        ],
+        [
+          242,
+          85.0
+        ],
+        [
+          229,
+          93.06
+        ],
+        [
+          216,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#BDD2E4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.21209718188450288
+    },
+    {
+      "id": "map1.r2.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          242,
+          85.0
+        ],
+        [
+          255,
+          93.06
+        ],
+        [
+          242,
+          101.12
+        ],
+        [
+          229,
+          93.06
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#91B4D3",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.44005276050735526
+    },
+    {
+      "id": "map1.r2.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          255,
+          93.06
+        ],
+        [
+          268,
+          101.12
+        ],
+        [
+          255,
+          109.18
+        ],
+        [
+          242,
+          101.12
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#99B9D6",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.4027747712231725
+    },
+    {
+      "id": "map1.r3.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          203,
+          76.94
+        ],
+        [
+          216,
+          85.0
+        ],
+        [
+          203,
+          93.06
+        ],
+        [
+          190,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D7E4EF",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.07303764252106457
+    },
+    {
+      "id": "map1.r3.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          216,
+          85.0
+        ],
+        [
+          229,
+          93.06
+        ],
+        [
+          216,
+          101.12
+        ],
+        [
+          203,
+          93.06
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#D3E1ED",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.09314461727964707
+    },
+    {
+      "id": "map1.r3.c2",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          229,
+          93.06
+        ],
+        [
+          242,
+          101.12
+        ],
+        [
+          229,
+          109.18
+        ],
+        [
+          216,
+          101.12
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CCDDEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.13027374647148934
+    },
+    {
+      "id": "map1.r3.c3",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map1",
+      "points": [
+        [
+          242,
+          101.12
+        ],
+        [
+          255,
+          109.18
+        ],
+        [
+          242,
+          117.24
+        ],
+        [
+          229,
+          109.18
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CDDDEB",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.12420195262241449
+    },
+    {
+      "id": "map1.focus",
+      "type": "polyline",
+      "role": "correspondence",
+      "group": "map1",
+      "points": [
+        [
+          268,
+          68.88
+        ],
+        [
+          294,
+          85.0
+        ],
+        [
+          268,
+          101.12
+        ],
+        [
+          242,
+          85.0
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": true
+    },
+    {
+      "id": "size1",
+      "type": "text",
+      "role": "label",
+      "group": "size1",
+      "x": 209.6,
+      "y": 141.6,
+      "width": 64.80000000000001,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "4 × 4",
+      "fontSize": 16,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "map2.r0.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map2",
+      "points": [
+        [
+          363,
+          66.4
+        ],
+        [
+          378,
+          75.7
+        ],
+        [
+          363,
+          85.0
+        ],
+        [
+          348,
+          75.7
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#BCD1E4",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.2160568008136761
+    },
+    {
+      "id": "map2.r0.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map2",
+      "points": [
+        [
+          378,
+          75.7
+        ],
+        [
+          393,
+          85.0
+        ],
+        [
+          378,
+          94.3
+        ],
+        [
+          363,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#5E92BE",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.7085985972116199
+    },
+    {
+      "id": "map2.r1.c0",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map2",
+      "points": [
+        [
+          348,
+          75.7
+        ],
+        [
+          363,
+          85.0
+        ],
+        [
+          348,
+          94.3
+        ],
+        [
+          333,
+          85.0
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#CFDEEC",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.11673228836945754
+    },
+    {
+      "id": "map2.r1.c1",
+      "type": "polyline",
+      "role": "cell",
+      "group": "map2",
+      "points": [
+        [
+          363,
+          85.0
+        ],
+        [
+          378,
+          94.3
+        ],
+        [
+          363,
+          103.6
+        ],
+        [
+          348,
+          94.3
+        ]
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1,
+      "fill": "#B1CAE0",
+      "closed": true,
+      "semantic_color": true,
+      "value": 0.2743258077061079
+    },
+    {
+      "id": "map2.focus",
+      "type": "polyline",
+      "role": "correspondence",
+      "group": "map2",
+      "points": [
+        [
+          378,
+          75.7
+        ],
+        [
+          393,
+          85.0
+        ],
+        [
+          378,
+          94.3
+        ],
+        [
+          363,
+          85.0
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": true
+    },
+    {
+      "id": "size2",
+      "type": "text",
+      "role": "label",
+      "group": "size2",
+      "x": 330.6,
+      "y": 141.6,
+      "width": 64.80000000000001,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "2 × 2",
+      "fontSize": 16,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "pool0",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "pool0",
+      "points": [
+        [
+          163,
+          85
+        ],
+        [
+          185,
+          85
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "pool0.label",
+      "type": "text",
+      "role": "label",
+      "group": "pool0",
+      "x": 161.04,
+      "y": 53.6,
+      "width": 25.92,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "↓2",
+      "fontSize": 16,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "pool1",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "pool1",
+      "points": [
+        [
+          297,
+          85
+        ],
+        [
+          328,
+          85
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "pool1.label",
+      "type": "text",
+      "role": "label",
+      "group": "pool1",
+      "x": 299.54,
+      "y": 53.6,
+      "width": 25.92,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "↓2",
+      "fontSize": 16,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    }
+  ]
+}

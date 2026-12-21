@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "id": "expert-routing",
+  "component": "expert-routing",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. Top 2 of four experts, ties broken by index. Shown weights are renormalized on the selected set and rounded. Only active experts receive the token."
+  ],
+  "objects": [
+    {
+      "id": "token.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "token",
+      "x": 7.7,
+      "y": 54.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#9DBCD8",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.4
+    },
+    {
+      "id": "token.r1.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "token",
+      "x": 7.7,
+      "y": 72.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#3B79B0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.9
+    },
+    {
+      "id": "token.r2.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "token",
+      "x": 7.7,
+      "y": 90.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#BAD0E3",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.25
+    },
+    {
+      "id": "token.r3.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "token",
+      "x": 7.7,
+      "y": 108.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#5E91BE",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.72
+    },
+    {
+      "id": "bus",
+      "type": "polyline",
+      "role": "trace",
+      "group": "bus",
+      "points": [
+        [
+          26,
+          90
+        ],
+        [
+          46,
+          90
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gate",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gate",
+      "points": [
+        [
+          46,
+          27
+        ],
+        [
+          46,
+          153
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "route0.score",
+      "type": "polyline",
+      "role": "trace",
+      "group": "route0",
+      "points": [
+        [
+          46,
+          27
+        ],
+        [
+          61,
+          27
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "score0.track",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score0",
+      "x": 61,
+      "y": 19,
+      "width": 91,
+      "height": 16,
+      "fill": "#EFF5F9",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0
+    },
+    {
+      "id": "score0.bar",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score0",
+      "x": 61,
+      "y": 19,
+      "width": 10.01,
+      "height": 16,
+      "fill": "#A9C2D2",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.11
+    },
+    {
+      "id": "expert0",
+      "type": "rect",
+      "role": "module",
+      "group": "expert0",
+      "x": 181.0,
+      "y": 12.0,
+      "width": 62,
+      "height": 30,
+      "fill": "#EEF0F2",
+      "stroke": "#526D80",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "expert0.label",
+      "type": "text",
+      "role": "label",
+      "group": "expert0",
+      "x": 182.0,
+      "y": 16.6,
+      "width": 60,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "E1",
+      "fontSize": 16,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "route1.score",
+      "type": "polyline",
+      "role": "trace",
+      "group": "route1",
+      "points": [
+        [
+          46,
+          69
+        ],
+        [
+          61,
+          69
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "score1.track",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score1",
+      "x": 61,
+      "y": 61,
+      "width": 91,
+      "height": 16,
+      "fill": "#EFF5F9",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0
+    },
+    {
+      "id": "score1.bar",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score1",
+      "x": 61,
+      "y": 61,
+      "width": 43.68,
+      "height": 16,
+      "fill": "#C9521C",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.48
+    },
+    {
+      "id": "expert1",
+      "type": "rect",
+      "role": "module",
+      "group": "expert1",
+      "x": 181.0,
+      "y": 54.0,
+      "width": 62,
+      "height": 30,
+      "fill": "#E6F2F2",
+      "stroke": "#087E78",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "expert1.label",
+      "type": "text",
+      "role": "label",
+      "group": "expert1",
+      "x": 182.0,
+      "y": 58.6,
+      "width": 60,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "E2",
+      "fontSize": 16,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "route1.in",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "route1",
+      "points": [
+        [
+          154,
+          69
+        ],
+        [
+          180,
+          69
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "route1.out",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "route1",
+      "points": [
+        [
+          244,
+          69
+        ],
+        [
+          307,
+          69
+        ],
+        [
+          338,
+          80
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 2.285185185185185,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "route1.weight",
+      "type": "text",
+      "role": "label",
+      "group": "route1",
+      "x": 249.7,
+      "y": 47.25,
+      "width": 48.6,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "0.59",
+      "fontSize": 15,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "route2.score",
+      "type": "polyline",
+      "role": "trace",
+      "group": "route2",
+      "points": [
+        [
+          46,
+          111
+        ],
+        [
+          61,
+          111
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "score2.track",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score2",
+      "x": 61,
+      "y": 103,
+      "width": 91,
+      "height": 16,
+      "fill": "#EFF5F9",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0
+    },
+    {
+      "id": "score2.bar",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score2",
+      "x": 61,
+      "y": 103,
+      "width": 7.28,
+      "height": 16,
+      "fill": "#A9C2D2",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.08
+    },
+    {
+      "id": "expert2",
+      "type": "rect",
+      "role": "module",
+      "group": "expert2",
+      "x": 181.0,
+      "y": 96.0,
+      "width": 62,
+      "height": 30,
+      "fill": "#EEF0F2",
+      "stroke": "#526D80",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "expert2.label",
+      "type": "text",
+      "role": "label",
+      "group": "expert2",
+      "x": 182.0,
+      "y": 100.6,
+      "width": 60,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "E3",
+      "fontSize": 16,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "route3.score",
+      "type": "polyline",
+      "role": "trace",
+      "group": "route3",
+      "points": [
+        [
+          46,
+          153
+        ],
+        [
+          61,
+          153
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "score3.track",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score3",
+      "x": 61,
+      "y": 145,
+      "width": 91,
+      "height": 16,
+      "fill": "#EFF5F9",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0
+    },
+    {
+      "id": "score3.bar",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "score3",
+      "x": 61,
+      "y": 145,
+      "width": 30.03,
+      "height": 16,
+      "fill": "#C9521C",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.33
+    },
+    {
+      "id": "expert3",
+      "type": "rect",
+      "role": "module",
+      "group": "expert3",
+      "x": 181.0,
+      "y": 138.0,
+      "width": 62,
+      "height": 30,
+      "fill": "#E6F2F2",
+      "stroke": "#087E78",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "expert3.label",
+      "type": "text",
+      "role": "label",
+      "group": "expert3",
+      "x": 182.0,
+      "y": 142.6,
+      "width": 60,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "E4",
+      "fontSize": 16,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "route3.in",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "route3",
+      "points": [
+        [
+          154,
+          153
+        ],
+        [
+          180,
+          153
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "route3.out",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "route3",
+      "points": [
+        [
+          244,
+          153
+        ],
+        [
+          307,
+          153
+        ],
+        [
+          338,
+          100
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 1.914814814814815,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "route3.weight",
+      "type": "text",
+      "role": "label",
+      "group": "route3",
+      "x": 249.7,
+      "y": 131.25,
+      "width": 48.6,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "0.41",
+      "fontSize": 15,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "combine",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "combine",
+      "x": 328,
+      "y": 79,
+      "width": 22,
+      "height": 22,
+      "fill": "#FFFFFF",
+      "stroke": "#087E78",
+      "strokeWidth": 1.6
+    },
+    {
+      "id": "combine.bar",
+      "type": "polyline",
+      "role": "trace",
+      "group": "combine",
+      "points": [
+        [
+          333.06,
+          90
+        ],
+        [
+          344.94,
+          90
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "combine.stem",
+      "type": "polyline",
+      "role": "trace",
+      "group": "combine",
+      "points": [
+        [
+          339,
+          84.06
+        ],
+        [
+          339,
+          95.94
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "outflow",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "outflow",
+      "points": [
+        [
+          351,
+          90
+        ],
+        [
+          373,
+          90
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "result.plane0",
+      "type": "rect",
+      "role": "feature-plane",
+      "group": "result",
+      "x": 378,
+      "y": 65,
+      "width": 14,
+      "height": 45,
+      "fill": "#C7E2E1",
+      "stroke": "#087E78",
+      "strokeWidth": 1.25,
+      "radius": 1.5
+    },
+    {
+      "id": "result.plane1",
+      "type": "rect",
+      "role": "feature-plane",
+      "group": "result",
+      "x": 375,
+      "y": 68,
+      "width": 14,
+      "height": 45,
+      "fill": "#B0D6D4",
+      "stroke": "#087E78",
+      "strokeWidth": 1.25,
+      "radius": 1.5
+    }
+  ]
+}

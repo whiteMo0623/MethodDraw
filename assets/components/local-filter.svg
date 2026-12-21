@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="image.r0.c0" data-role="cell" x="7.7" y="35.7" width="25.6" height="25.6" rx="0" fill="#ECF2F7" stroke="none" stroke-width="0"/>
+<rect id="image.r0.c1" data-role="cell" x="34.7" y="35.7" width="25.6" height="25.6" rx="0" fill="#C4D7E7" stroke="none" stroke-width="0"/>
+<rect id="image.r0.c2" data-role="cell" x="61.7" y="35.7" width="25.6" height="25.6" rx="0" fill="#89AFD0" stroke="none" stroke-width="0"/>
+<rect id="image.r0.c3" data-role="cell" x="88.7" y="35.7" width="25.6" height="25.6" rx="0" fill="#6294C0" stroke="none" stroke-width="0"/>
+<rect id="image.r1.c0" data-role="cell" x="7.7" y="62.7" width="25.6" height="25.6" rx="0" fill="#B1CADF" stroke="none" stroke-width="0"/>
+<rect id="image.r1.c1" data-role="cell" x="34.7" y="62.7" width="25.6" height="25.6" rx="0" fill="#4E87B8" stroke="none" stroke-width="0"/>
+<rect id="image.r1.c2" data-role="cell" x="61.7" y="62.7" width="25.6" height="25.6" rx="0" fill="#76A2C8" stroke="none" stroke-width="0"/>
+<rect id="image.r1.c3" data-role="cell" x="88.7" y="62.7" width="25.6" height="25.6" rx="0" fill="#C4D7E7" stroke="none" stroke-width="0"/>
+<rect id="image.r2.c0" data-role="cell" x="7.7" y="89.7" width="25.6" height="25.6" rx="0" fill="#C4D7E7" stroke="none" stroke-width="0"/>
+<rect id="image.r2.c1" data-role="cell" x="34.7" y="89.7" width="25.6" height="25.6" rx="0" fill="#6294C0" stroke="none" stroke-width="0"/>
+<rect id="image.r2.c2" data-role="cell" x="61.7" y="89.7" width="25.6" height="25.6" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="image.r2.c3" data-role="cell" x="88.7" y="89.7" width="25.6" height="25.6" rx="0" fill="#D8E4EF" stroke="none" stroke-width="0"/>
+<rect id="image.r3.c0" data-role="cell" x="7.7" y="116.7" width="25.6" height="25.6" rx="0" fill="#D8E4EF" stroke="none" stroke-width="0"/>
+<rect id="image.r3.c1" data-role="cell" x="34.7" y="116.7" width="25.6" height="25.6" rx="0" fill="#9DBCD8" stroke="none" stroke-width="0"/>
+<rect id="image.r3.c2" data-role="cell" x="61.7" y="116.7" width="25.6" height="25.6" rx="0" fill="#D8E4EF" stroke="none" stroke-width="0"/>
+<rect id="image.r3.c3" data-role="cell" x="88.7" y="116.7" width="25.6" height="25.6" rx="0" fill="#ECF2F7" stroke="none" stroke-width="0"/>
+<rect id="filter.r0.c0" data-role="cell" x="161.7" y="55.7" width="32.6" height="32.6" rx="0" fill="#D2E8E7" stroke="none" stroke-width="0"/>
+<rect id="filter.r0.c1" data-role="cell" x="195.7" y="55.7" width="32.6" height="32.6" rx="0" fill="#BCDCDA" stroke="none" stroke-width="0"/>
+<rect id="filter.r1.c0" data-role="cell" x="161.7" y="89.7" width="32.6" height="32.6" rx="0" fill="#A5D0CE" stroke="none" stroke-width="0"/>
+<rect id="filter.r1.c1" data-role="cell" x="195.7" y="89.7" width="32.6" height="32.6" rx="0" fill="#8FC4C2" stroke="none" stroke-width="0"/>
+<rect id="result.r0.c0" data-role="cell" x="291.7" y="39.7" width="31.6" height="31.6" rx="0" fill="#93B6D4" stroke="none" stroke-width="0"/>
+<rect id="result.r0.c1" data-role="cell" x="324.7" y="39.7" width="31.6" height="31.6" rx="0" fill="#76A2C8" stroke="none" stroke-width="0"/>
+<rect id="result.r0.c2" data-role="cell" x="357.7" y="39.7" width="31.6" height="31.6" rx="0" fill="#93B6D4" stroke="none" stroke-width="0"/>
+<rect id="result.r1.c0" data-role="cell" x="291.7" y="72.7" width="31.6" height="31.6" rx="0" fill="#83ABCD" stroke="none" stroke-width="0"/>
+<rect id="result.r1.c1" data-role="cell" x="324.7" y="72.7" width="31.6" height="31.6" rx="0" fill="#4C85B7" stroke="none" stroke-width="0"/>
+<rect id="result.r1.c2" data-role="cell" x="357.7" y="72.7" width="31.6" height="31.6" rx="0" fill="#95B7D4" stroke="none" stroke-width="0"/>
+<rect id="result.r2.c0" data-role="cell" x="291.7" y="105.7" width="31.6" height="31.6" rx="0" fill="#A7C3DB" stroke="none" stroke-width="0"/>
+<rect id="result.r2.c1" data-role="cell" x="324.7" y="105.7" width="31.6" height="31.6" rx="0" fill="#97B8D5" stroke="none" stroke-width="0"/>
+<rect id="result.r2.c2" data-role="cell" x="357.7" y="105.7" width="31.6" height="31.6" rx="0" fill="#CEDEEB" stroke="none" stroke-width="0"/>
+<rect id="image.window" data-role="correspondence" x="34" y="62" width="54" height="54" rx="0" fill="none" stroke="#C9521C" stroke-width="2.6"/>
+<rect id="result.window" data-role="correspondence" x="324" y="72" width="33" height="33" rx="0" fill="none" stroke="#C9521C" stroke-width="2.6"/>
+<ellipse id="multiply" data-role="operator" cx="138.0" cy="89.0" rx="11.0" ry="11.0" fill="#FFFFFF" stroke="#193349" stroke-width="1.6"/>
+<polyline id="multiply.arm0" data-role="trace" points="133.248,93.752 142.752,84.248" fill="none" stroke="#193349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="multiply.arm1" data-role="trace" points="133.248,84.248 142.752,93.752" fill="none" stroke="#193349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="reduce" data-role="data-flow" points="235.000,89.000 282.000,89.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="reduce--arrow" points="282.000,89.000 275.000,85.990 275.000,92.010" fill="#193349"/>
+<text xml:space="preserve" id="reduce.sum" data-role="label" text-anchor="middle" x="258.0" y="71.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#193349">Σ</text>
+<text xml:space="preserve" id="x" data-role="symbol" text-anchor="middle" x="61.0" y="159.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#276CA8">X</text>
+<text xml:space="preserve" id="k" data-role="symbol" text-anchor="middle" x="195.0" y="159.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#087E78">K</text>
+<text xml:space="preserve" id="y" data-role="symbol" text-anchor="middle" x="340.0" y="159.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#276CA8">Y</text>
+</svg>

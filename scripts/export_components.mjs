@@ -11,6 +11,13 @@ import {execFileSync} from 'node:child_process';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
+// New decks use the half-point font grid required by the native layout validator.
+// Keep reference typography intact when rebuilding an existing bundled slide.
+export function nativeFontSize(px, preserve=false) {
+  if (!Number.isFinite(px) || px<=0) throw Error('Expected positive font size in pixels');
+  return preserve ? px : Math.max(1, Math.round(px*1.5))/1.5;
+}
+
 export const lineStyle=o=>o.dotted?'dotted':o.dashed?'dashed':'solid';
 export const needsArrow=(o,ids)=>!!o.endArrow&&!ids.has(o.id+'--arrow');
 
@@ -68,6 +75,8 @@ export async function preflight(options){
       ids.add(o.id);
       if(!['text','rect','ellipse','polyline','image'].includes(o.type))throw Error('Unsupported object type: '+o.type);
       if(o.type==='image')imageSource(o);
+      if(o.align!==undefined && !['left','center'].includes(o.align))throw Error('Invalid label alignment: '+o.id);
+      if(o.arrowLength!==undefined && (!Number.isFinite(o.arrowLength)||o.arrowLength<=0))throw Error('Invalid arrow length: '+o.id);
       if(o.type==='polyline'&&(!Array.isArray(o.points)||o.points.length<2||o.points.some(p=>p.length!==2||p.some(n=>!Number.isFinite(n)))))throw Error('Invalid polyline: '+o.id);
     }
   }
@@ -155,7 +164,7 @@ export async function main(args=process.argv.slice(2)){
         shape.lockAspectRatio=true;
       }else if(o.type==='text'){
         shape=slide.shapes.add({geometry:'textbox',name:o.id,position:{left:o.x,top:o.y,width:o.width,height:o.height},fill:'none',line:{fill:'none',width:0}});
-        shape.text=o.text;shape.text.style={typeface:o.fontFamily,fontSize:o.fontSize,bold:!!o.bold,italic:!!o.italic,color:o.fill,alignment:'left',verticalAlignment:'middle',autoFit:'none',wrap:'none',insets:{left:0,right:0,top:0,bottom:0}};
+        shape.text=o.text;shape.text.style={typeface:o.fontFamily,fontSize:nativeFontSize(o.fontSize, !!sourcePresentationPath),bold:!!o.bold,italic:!!o.italic,color:o.fill,alignment:o.align==='center'?'center':'left',verticalAlignment:'middle',autoFit:'none',wrap:'none',insets:{left:0,right:0,top:0,bottom:0}};
       }else if(o.type==='rect'||o.type==='ellipse'){
         if(o.type==='rect'&&o.radius){
           const pts=[],r=Math.min(o.radius,o.width/2,o.height/2);
@@ -165,13 +174,13 @@ export async function main(args=process.argv.slice(2)){
       }else{
         shape=poly(slide,o.id,o.points,o.fill,o.stroke,o.strokeWidth,lineStyle(o),o.closed);
         if(needsArrow(o,ids)){
-          const [a,b]=o.points.slice(-2),theta=Math.atan2(b[1]-a[1],b[0]-a[0]),len=10+o.strokeWidth,wing=len*.43;
+          const [a,b]=o.points.slice(-2),theta=Math.atan2(b[1]-a[1],b[0]-a[0]),len=o.arrowLength??(10+o.strokeWidth),wing=len*.43;
           const q=[b,[b[0]-len*Math.cos(theta)+wing*Math.sin(theta),b[1]-len*Math.sin(theta)-wing*Math.cos(theta)],[b[0]-len*Math.cos(theta)-wing*Math.sin(theta),b[1]-len*Math.sin(theta)+wing*Math.cos(theta)]];
           const head=poly(slide,o.id+'--arrow',q,o.stroke,'none',0,'solid',true);
           records.push({scene_object_id:o.id,part:'arrowhead',pptx_shape_name:o.id+'--arrow',artifact_object_id:head.id});
         }
       }
-      records.push({scene_object_id:o.id,pptx_shape_name:o.id,artifact_object_id:shape.id,object_type:o.type,role:o.role,group:o.group||null,...(o.type==='image'?{src_sha256:imageSource(o).sha256,provenance:o.provenance??null}: {})});
+      records.push({scene_object_id:o.id,pptx_shape_name:o.id,artifact_object_id:shape.id,object_type:o.type,role:o.role,group:o.group||null,...(o.type==='text'?{font_size_pt:nativeFontSize(o.fontSize,!!sourcePresentationPath)*.75}:{}),...(o.type==='image'?{src_sha256:imageSource(o).sha256,provenance:o.provenance??null}: {})});
     }
     slide.speakerNotes.textFrame.setText((scene.scientific_notes||[]).join('\n'));
     mapping.push({scene_id:scene.id,slide_id:slide.id,objects:records,source_scene_path:sources[index],scene_sha256:sourceHashes[index]});

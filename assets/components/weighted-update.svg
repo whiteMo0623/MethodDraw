@@ -1,48 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300">
 <rect width="100%" height="100%" fill="white"/>
-<rect id="update.container" data-role="module-scope" x="183" y="29" width="282" height="242" rx="13" fill="#E5F3EE" stroke="#83B9AD" stroke-width="1.55"/>
-<text xml:space="preserve" id="update.title" data-role="module-label" x="226.5" y="52.0" dominant-baseline="central" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#236B61">Weighted update</text>
-<text xml:space="preserve" id="input.current.label" data-role="label" x="27" y="87.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#2C688E">Current</text>
-<text xml:space="preserve" id="input.candidate.label" data-role="label" x="27" y="164.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#236B61">Candidate</text>
-<rect id="input.current" data-role="state-view" x="27" y="105" width="128" height="28" rx="5" fill="#FFFFFF" stroke="#8AB3CE" stroke-width="1.55"/>
-<rect id="input.current.slot-1" data-role="state-cell" x="32.0" y="109" width="28.0" height="20" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="input.current.slot-2" data-role="state-cell" x="62.0" y="109" width="28.0" height="20" rx="2" fill="#386D90" stroke="none" stroke-width="0"/>
-<rect id="input.current.slot-3" data-role="state-cell" x="92.0" y="109" width="28.0" height="20" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="input.current.slot-4" data-role="state-cell" x="122.0" y="109" width="28.0" height="20" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="input.candidate" data-role="state-view" x="27" y="182" width="128" height="28" rx="5" fill="#FFFFFF" stroke="#83B9AD" stroke-width="1.55"/>
-<rect id="input.candidate.slot-1" data-role="state-cell" x="32.0" y="186" width="28.0" height="20" rx="2" fill="#386D90" stroke="none" stroke-width="0"/>
-<rect id="input.candidate.slot-2" data-role="state-cell" x="62.0" y="186" width="28.0" height="20" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="input.candidate.slot-3" data-role="state-cell" x="92.0" y="186" width="28.0" height="20" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="input.candidate.slot-4" data-role="state-cell" x="122.0" y="186" width="28.0" height="20" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<text xml:space="preserve" id="output.result.label" data-role="label" x="499.5" y="122.0" dominant-baseline="central" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#236B61">Updated</text>
-<rect id="output.result" data-role="state-view" x="484" y="143" width="106" height="28" rx="5" fill="#FFFFFF" stroke="#83B9AD" stroke-width="1.55"/>
-<rect id="output.result.slot-1" data-role="state-cell" x="489.0" y="147" width="22.5" height="20" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="output.result.slot-2" data-role="state-cell" x="513.5" y="147" width="22.5" height="20" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="output.result.slot-3" data-role="state-cell" x="538.0" y="147" width="22.5" height="20" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="output.result.slot-4" data-role="state-cell" x="562.5" y="147" width="22.5" height="20" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<ellipse id="update.scale-current" data-role="operator" cx="281.0" cy="119.0" rx="16.0" ry="16.0" fill="#FFFFFF" stroke="#236B61" stroke-width="1.7"/>
-<ellipse id="update.scale-candidate" data-role="operator" cx="281.0" cy="196.0" rx="16.0" ry="16.0" fill="#FFFFFF" stroke="#236B61" stroke-width="1.7"/>
-<ellipse id="update.sum" data-role="operator" cx="405.0" cy="157.0" rx="16.5" ry="16.5" fill="#FFFFFF" stroke="#236B61" stroke-width="1.7"/>
-<text xml:space="preserve" id="update.scale-current.label" data-role="operator-label" x="274.0" y="119.0" dominant-baseline="central" font-family="Times New Roman" font-size="25" font-weight="400" font-style="normal" fill="#236B61">×</text>
-<text xml:space="preserve" id="update.scale-candidate.label" data-role="operator-label" x="274.0" y="196.0" dominant-baseline="central" font-family="Times New Roman" font-size="25" font-weight="400" font-style="normal" fill="#236B61">×</text>
-<text xml:space="preserve" id="update.sum.label" data-role="operator-label" x="398.0" y="157.0" dominant-baseline="central" font-family="Times New Roman" font-size="25" font-weight="400" font-style="normal" fill="#236B61">+</text>
-<rect id="update.current-weight" data-role="weight" x="217" y="66" width="46" height="23" rx="6" fill="#FAEDDC" stroke="#C99565" stroke-width="1.55"/>
-<text xml:space="preserve" id="update.current-weight.label" data-role="math-label" x="235.5" y="77.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="italic" fill="#925525">λ</text>
-<rect id="update.candidate-weight" data-role="weight" x="206" y="226" width="68" height="23" rx="6" fill="#FAEDDC" stroke="#C99565" stroke-width="1.55"/>
-<text xml:space="preserve" id="update.candidate-weight.label.run-1" data-role="math-label" x="220.0" y="237.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="normal" fill="#925525">1 − </text>
-<text xml:space="preserve" id="update.candidate-weight.label.run-2" data-role="math-label" x="251.0" y="237.0" dominant-baseline="central" font-family="Times New Roman" font-size="20" font-weight="400" font-style="italic" fill="#925525">λ</text>
-<polyline id="update.current-to-first-lane" data-role="data-flow" points="155.000,119.000 265.000,119.000" fill="none" stroke="#2C688E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="update.current-to-first-lane--arrow" points="265.000,119.000 252.700,113.711 252.700,124.289" fill="#2C688E"/>
-<polyline id="update.candidate-to-second-lane" data-role="data-flow" points="155.000,196.000 265.000,196.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="update.candidate-to-second-lane--arrow" points="265.000,196.000 252.700,190.711 252.700,201.289" fill="#236B61"/>
-<polyline id="update.lambda-to-current-scale" data-role="condition-flow" points="263.000,77.500 281.000,77.500 281.000,103.000" fill="none" stroke="#925525" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
-<polygon id="update.lambda-to-current-scale--arrow" points="281.000,103.000 286.289,90.700 275.711,90.700" fill="#925525"/>
-<polyline id="update.complement-to-candidate-scale" data-role="condition-flow" points="274.000,237.500 281.000,237.500 281.000,212.000" fill="none" stroke="#925525" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
-<polygon id="update.complement-to-candidate-scale--arrow" points="281.000,212.000 275.711,224.300 286.289,224.300" fill="#925525"/>
-<polyline id="update.scaled-current-to-sum" data-role="data-flow" points="297.000,119.000 405.000,119.000 405.000,140.500" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="update.scaled-current-to-sum--arrow" points="405.000,140.500 410.289,128.200 399.711,128.200" fill="#236B61"/>
-<polyline id="update.scaled-candidate-to-sum" data-role="data-flow" points="297.000,196.000 405.000,196.000 405.000,173.500" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="update.scaled-candidate-to-sum--arrow" points="405.000,173.500 399.711,185.800 410.289,185.800" fill="#236B61"/>
-<polyline id="update.sum-to-result" data-role="data-flow" points="421.500,157.000 484.000,157.000" fill="none" stroke="#236B61" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="update.sum-to-result--arrow" points="484.000,157.000 471.700,151.711 471.700,162.289" fill="#236B61"/>
+<text xml:space="preserve" id="input.current.label" data-role="symbol" text-anchor="middle" x="18.6" y="69.4" dominant-baseline="central" font-family="Times New Roman" font-size="29.45" font-weight="400" font-style="italic" fill="#276CA8">x</text>
+<rect id="input.current" data-role="vector" x="41.85" y="30.650000000000002" width="124.0" height="77.5" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="input.current.slot-1" data-role="data-mark" x="44.95" y="46.15" width="23.25" height="62.0" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="input.current.slot-2" data-role="data-mark" x="75.95" y="83.35000000000001" width="23.25" height="24.8" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="input.current.slot-3" data-role="data-mark" x="106.95" y="55.45" width="23.25" height="52.7" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="input.current.slot-4" data-role="data-mark" x="137.95000000000002" y="98.85000000000001" width="23.25" height="9.3" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<polyline id="input.current.axis" data-role="trace" points="40.300,108.150 165.850,108.150" fill="none" stroke="#526D80" stroke-width="1.8599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="update.scale-current" data-role="operator" cx="291.40000000000003" cy="69.4" rx="17.05" ry="17.05" fill="#FFFFFF" stroke="#276CA8" stroke-width="2.4800000000000004"/>
+<polyline id="update.scale-current.arm0" data-role="trace" points="284.034,76.766 298.766,62.034" fill="none" stroke="#276CA8" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="update.scale-current.arm1" data-role="trace" points="284.034,62.034 298.766,76.766" fill="none" stroke="#276CA8" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="update.current-coefficient" data-role="symbol" text-anchor="middle" x="125.55" y="128.29999999999998" dominant-baseline="central" font-family="Times New Roman" font-size="24.8" font-weight="400" font-style="italic" fill="#276CA8">λ</text>
+<rect id="update.current-weight" data-role="module" x="175.925" y="98.075" width="79.05" height="38.75" rx="7.75" fill="#E9F0F6" stroke="#276CA8" stroke-width="2.0925000000000002"/>
+<text xml:space="preserve" id="update.current-weight.label" data-role="label" text-anchor="middle" x="215.45" y="117.45" dominant-baseline="central" font-family="Arial" font-size="24.8" font-weight="400" font-style="normal" fill="#276CA8">0.6</text>
+<text xml:space="preserve" id="input.candidate.label" data-role="symbol" text-anchor="middle" x="18.6" y="230.60000000000002" dominant-baseline="central" font-family="Times New Roman" font-size="29.45" font-weight="400" font-style="italic" fill="#087E78">c</text>
+<rect id="input.candidate" data-role="vector" x="41.85" y="191.85" width="124.0" height="77.5" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="input.candidate.slot-1" data-role="data-mark" x="44.95" y="251.525" width="23.25" height="17.825" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="input.candidate.slot-2" data-role="data-mark" x="75.95" y="194.95000000000002" width="23.25" height="74.4" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="input.candidate.slot-3" data-role="data-mark" x="106.95" y="240.675" width="23.25" height="28.675" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="input.candidate.slot-4" data-role="data-mark" x="137.95000000000002" y="212.0" width="23.25" height="57.35" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<polyline id="input.candidate.axis" data-role="trace" points="40.300,269.350 165.850,269.350" fill="none" stroke="#526D80" stroke-width="1.8599999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="update.scale-candidate" data-role="operator" cx="291.40000000000003" cy="230.60000000000002" rx="17.05" ry="17.05" fill="#FFFFFF" stroke="#087E78" stroke-width="2.4800000000000004"/>
+<polyline id="update.scale-candidate.arm0" data-role="trace" points="284.034,237.966 298.766,223.234" fill="none" stroke="#087E78" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="update.scale-candidate.arm1" data-role="trace" points="284.034,223.234 298.766,237.966" fill="none" stroke="#087E78" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="update.candidate-coefficient" data-role="symbol" text-anchor="middle" x="125.55000000000001" y="171.7" dominant-baseline="central" font-family="Times New Roman" font-size="24.8" font-weight="400" font-style="italic" fill="#087E78">1 − λ</text>
+<rect id="update.candidate-weight" data-role="module" x="175.925" y="163.175" width="79.05" height="38.75" rx="7.75" fill="#E6F2F2" stroke="#087E78" stroke-width="2.0925000000000002"/>
+<text xml:space="preserve" id="update.candidate-weight.label" data-role="label" text-anchor="middle" x="215.45" y="182.55" dominant-baseline="central" font-family="Arial" font-size="24.8" font-weight="400" font-style="normal" fill="#087E78">0.4</text>
+<ellipse id="update.sum" data-role="operator" cx="395.25" cy="150.0" rx="17.05" ry="17.05" fill="#FFFFFF" stroke="#193349" stroke-width="2.4800000000000004"/>
+<polyline id="update.sum.bar" data-role="trace" points="386.043,150.000 404.457,150.000" fill="none" stroke="#193349" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="update.sum.stem" data-role="trace" points="395.250,140.793 395.250,159.207" fill="none" stroke="#193349" stroke-width="2.79" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="output.result" data-role="vector" x="471.2" y="111.25" width="133.3" height="77.5" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.slot-1" data-role="data-mark" x="475.85" y="151.55" width="24.8" height="37.2" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.top-1" data-role="data-mark" x="475.85" y="144.42000000000002" width="24.8" height="7.130000000000001" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.slot-2" data-role="data-mark" x="508.40000000000003" y="173.87" width="24.8" height="14.879999999999999" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.top-2" data-role="data-mark" x="508.40000000000003" y="144.10999999999999" width="24.8" height="29.759999999999998" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.slot-3" data-role="data-mark" x="540.95" y="157.13" width="24.8" height="31.620000000000005" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.top-3" data-role="data-mark" x="540.95" y="145.66" width="24.8" height="11.469999999999999" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.slot-4" data-role="data-mark" x="573.5" y="183.17000000000002" width="24.8" height="5.579999999999999" rx="0.0" fill="#276CA8" stroke="none" stroke-width="0.0"/>
+<rect id="output.result.top-4" data-role="data-mark" x="573.5" y="160.23" width="24.8" height="22.939999999999998" rx="0.0" fill="#087E78" stroke="none" stroke-width="0.0"/>
+<polyline id="output.axis" data-role="trace" points="471.200,188.750 604.500,188.750" fill="none" stroke="#526D80" stroke-width="2.015" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="output.result.label" data-role="symbol" text-anchor="middle" x="537.85" y="221.3" dominant-baseline="central" font-family="Times New Roman" font-size="31.0" font-weight="400" font-style="italic" fill="#193349">y</text>
+<polyline id="update.current-to-first-lane" data-role="data-flow" points="165.850,69.400 274.350,69.400" fill="none" stroke="#276CA8" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="update.current-to-first-lane--arrow" points="274.350,69.400 263.500,64.735 263.500,74.066" fill="#276CA8"/>
+<polyline id="update.lambda-to-current-scale" data-role="data-flow" points="254.975,117.450 291.400,117.450 291.400,86.450" fill="none" stroke="#276CA8" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon id="update.lambda-to-current-scale--arrow" points="291.400,86.450 287.401,95.750 295.399,95.750" fill="#276CA8"/>
+<polyline id="update.scaled-current-to-sum" data-role="data-flow" points="308.450,69.400 395.250,69.400 395.250,132.950" fill="none" stroke="#276CA8" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="update.scaled-current-to-sum--arrow" points="395.250,132.950 399.916,122.100 390.584,122.100" fill="#276CA8"/>
+<polyline id="update.candidate-to-second-lane" data-role="data-flow" points="165.850,230.600 274.350,230.600" fill="none" stroke="#087E78" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="update.candidate-to-second-lane--arrow" points="274.350,230.600 263.500,225.934 263.500,235.266" fill="#087E78"/>
+<polyline id="update.complement-to-candidate-scale" data-role="data-flow" points="254.975,182.550 291.400,182.550 291.400,213.550" fill="none" stroke="#087E78" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polygon id="update.complement-to-candidate-scale--arrow" points="291.400,213.550 295.399,204.250 287.401,204.250" fill="#087E78"/>
+<polyline id="update.scaled-candidate-to-sum" data-role="data-flow" points="308.450,230.600 395.250,230.600 395.250,167.050" fill="none" stroke="#087E78" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="update.scaled-candidate-to-sum--arrow" points="395.250,167.050 390.584,177.900 399.916,177.900" fill="#087E78"/>
+<polyline id="update.sum-to-result" data-role="data-flow" points="412.300,150.000 471.200,150.000" fill="none" stroke="#193349" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="update.sum-to-result--arrow" points="471.200,150.000 460.350,145.334 460.350,154.666" fill="#193349"/>
 </svg>

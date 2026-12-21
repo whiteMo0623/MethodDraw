@@ -1,11 +1,9 @@
 # Assistant-authored design plans
 
-For direct editable drawing, record the reader question, the method structures to
-expand, the visible change on an example, and the focal region and relative footprint
-of the key views on a rough sketch. Fit the regions to their content for a compact,
-information-dense whole, preserving local legibility. For optional
-image exploration, the JSON format below records the selected decisions in a form the
-prompt compiler can use. [Composition sketch](art-direction.md#先做版面草图)
+Direct editable drawing can proceed from a sketch. If the method admits
+different visual narratives, compare the dominant relationships and where the
+reader would look next. For optional image exploration the JSON format below
+lets the prompt compiler carry those choices into one candidate. [Composition sketch](art-direction.md#先做版面草图)
 
 A design plan records decisions made after the assistant reads the scientific
 brief and inspects any selected images. The compiler checks the recorded structure
@@ -117,6 +115,9 @@ central to the contribution; assign its detail according to its role in this met
   directly, including which internal units and relationships need to be visible.
   There is no fixed classification such as a mandatory matrix icon type.
   If a node appears at two scales, explain how its overview and detail differ.
+  For a defining equation, specify operands, axis, visible change and the shortest
+  notation needed to interpret it. Use `omit` for redundant explanations and
+  off-figure derivations. [Visualizing equations](visual-math.md)
 
 `edges` is an array that may be empty. Each edge has unique `id`, existing node IDs
 `from` and `to`, `kind` (`data`, `conditioning`, or `feedback`), `meaning` describing
@@ -139,10 +140,10 @@ Each layout has:
   `medium`, or `small`. Region IDs are unique within a layout; different layouts can
   reuse region IDs so reference jobs and review questions remain applicable.
   Each selected node appears in at least one region of every layout. Use placement
-  to specify aligned views, nested groups, tight region boundaries and necessary
-  local clearances. Use scale to prioritize core structures and mechanism views
-  within a compact, information-dense whole. Fit a flexible canvas to supported
-  content; preserve a user-specified fixed canvas and organize the regions within it.
+  to describe how comparisons, shared axes, routes and gaps help readers find
+  the key relationship. A region is a spatial assignment. It need not have a title,
+  border or fill. Use scale to prioritize the scientific objects over their containers.
+  Respect a fixed canvas or fit a flexible canvas to the chosen composition.
 - `zoom_links`: array of overview/detail pairings; may be empty. Each object has
   `source_node`, `target_region`, `treatment: "paired-no-arrows"`, and `meaning`.
   The source node must appear both in the target region and in at least one other
@@ -183,8 +184,8 @@ coverage; the assistant must inspect the image and judge scientific compatibilit
   distinguishable line treatments. Zoom describes pairing with no arrows and must
   not suggest a new computation. Natural-language style accuracy needs review.
 - `text_policy`: concrete limits on label length, equations and captions, with
-  readable labels and local clearances at publication width. Achieve overall density
-  through composition and structure, while keeping type legible.
+  readable labels and local clearances at publication width. Distinguish information
+  needed to follow the drawing from supporting detail that can move to the caption.
 - `operator_legend`: array of objects with unique `symbol` and its `meaning`; may be
   empty. Only include operators justified by the scientific brief.
 
@@ -198,11 +199,10 @@ about a visible property that needs inspection. Together, the questions should
 cover scientific explanation, visible method structure, and visual finish. Ask
 about concrete regions: whether a state can be traced through an operation, whether
 the core module exposes its source-supported internal interactions, or whether the
-intended focal region remains dominant at print width. Check whole-figure fullness
-and local readability together, including idle areas or crowded labels and ports.
-Include the relevant reference comparison when one is selected. Use these questions to inspect the render and keep
-them outside the artwork. These decisions fit the existing version 1 fields and
-do not require extra schema fields or fixed numbers of regions or review questions.
+main scientific relationship survives reduction. Check whether purposeful space
+clarifies grouping and whether the render still relies on headings to make sense.
+Compare against the selected reference at equal width. Keep review questions outside
+the artwork. Use the existing fields for these decisions.
 
 ## What validation guarantees
 

@@ -101,10 +101,13 @@ def render_svg(scene, *, paper_width_mm=None):
             lines.append(f'<image {attrs} x="{o["x"]}" y="{o["y"]}" width="{o["width"]}" height="{o["height"]}" href="{esc(o["src"])}" preserveAspectRatio="xMidYMid meet"><title>{esc(o.get("alt",o["id"]))}</title><metadata>{metadata}</metadata></image>')
         elif t == 'text':
             baseline = o['y'] + o['height']/2
+            centered = o.get('align') == 'center'
+            text_x = o['x'] + o['width']/2 if centered else o['x']
+            anchor = ' text-anchor="middle"' if centered else ''
             # Some SVG readers lack U+209C fallback in Comic/Times. Preserve
             # editable mathematical text with an explicit subscript span.
             text_markup = esc(o['text']).replace('ₜ', '<tspan font-size="70%" baseline-shift="sub">t</tspan>')
-            lines.append(f'<text xml:space="preserve" {attrs} x="{o["x"]}" y="{baseline}" dominant-baseline="central" font-family="{esc(o["fontFamily"])}" font-size="{o["fontSize"]}" font-weight="{700 if o.get("bold") else 400}" font-style="{"italic" if o.get("italic") else "normal"}" {paint_attrs("fill",o["fill"])}>{text_markup}</text>')
+            lines.append(f'<text xml:space="preserve" {attrs}{anchor} x="{text_x}" y="{baseline}" dominant-baseline="central" font-family="{esc(o["fontFamily"])}" font-size="{o["fontSize"]}" font-weight="{700 if o.get("bold") else 400}" font-style="{"italic" if o.get("italic") else "normal"}" {paint_attrs("fill",o["fill"])}>{text_markup}</text>')
         elif t in ('rect', 'ellipse'):
             geo = (f'x="{o["x"]}" y="{o["y"]}" width="{o["width"]}" height="{o["height"]}" rx="{o.get("radius",0)}"' if t == 'rect' else f'cx="{o["x"]+o["width"]/2}" cy="{o["y"]+o["height"]/2}" rx="{o["width"]/2}" ry="{o["height"]/2}"')
             dash = ' stroke-dasharray="1 6" stroke-linecap="round"' if o.get('dotted') else (' stroke-dasharray="8 7"' if o.get('dashed') else '')
@@ -115,7 +118,7 @@ def render_svg(scene, *, paper_width_mm=None):
             dash = ' stroke-dasharray="1 6"' if o.get('dotted') else (' stroke-dasharray="8 7"' if o.get('dashed') else '')
             lines.append(f'<{tag} {attrs} points="'+ ' '.join(f'{x:.3f},{y:.3f}' for x,y in points)+f'" {paint_attrs("fill",o.get("fill","none"))} {paint_attrs("stroke",o["stroke"])} stroke-width="{o["strokeWidth"]}" stroke-linecap="round" stroke-linejoin="round"{dash}/>')
             if o.get('endArrow') and o['id']+'--arrow' not in object_ids:
-                a,b=points[-2:]; angle=math.atan2(b[1]-a[1],b[0]-a[0]); length=10+o['strokeWidth']; wing=length*.43
+                a,b=points[-2:]; angle=math.atan2(b[1]-a[1],b[0]-a[0]); length=o.get('arrowLength',10+o['strokeWidth']); wing=length*.43
                 q=[b,[b[0]-length*math.cos(angle)+wing*math.sin(angle),b[1]-length*math.sin(angle)-wing*math.cos(angle)],[b[0]-length*math.cos(angle)-wing*math.sin(angle),b[1]-length*math.sin(angle)+wing*math.cos(angle)]]
                 lines.append(f'<polygon id="{esc(o["id"])}--arrow" points="'+ ' '.join(f'{x:.3f},{y:.3f}' for x,y in q)+f'" {paint_attrs("fill",o["stroke"])}/>')
     if gradients:

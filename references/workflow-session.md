@@ -7,6 +7,12 @@ its matching build inputs. For direct edits to a PPTX supplied by the user, foll
 
 ## Start or resume
 
+When installed separately, run from the drawing project and pass the project
+directory **before** each session subcommand, for example
+`python3 "$methoddraw_dir/scripts/workflow.py" --workspace "$PWD" status --run back_up/runs/my-figure`.
+Use `--workspace "$PWD"` for the scene exporter as well. For the optional
+`afw.py` and `reference_registry.py` CLIs, use `--root "$PWD"` before the subcommand.
+
 Use a new directory under `back_up/`. Prepare a brief with `title`, `scientific_source`,
 `mechanism`, `must_show` and `must_not_show`. Add `paper_width_mm` when the manuscript
 width is known. Link the actual method source with `--role source`.
@@ -47,17 +53,17 @@ it with `--role svg` and review its render at the same width. [PPTX export](../d
 
 ```sh
 python3 scripts/workflow.py check --run back_up/runs/my-figure --kind scientific --evidence 'Which nodes, paths and notation were checked against the method'
-python3 scripts/workflow.py check --run back_up/runs/my-figure --kind visual --paper-width-mm 170 --evidence 'Specific evidence for visible mechanisms and internal interactions, whole-figure fullness, and readable local labels, structures and connections compared with the selected reference at this width'
+python3 scripts/workflow.py check --run back_up/runs/my-figure --kind visual --paper-width-mm 170 --evidence 'Which relationship stands out, which visible transformation can be followed at this width, and what changed after the reference comparison'
 ```
 
 Use `--verdict fail` for an unresolved issue. These entries record your review of specific
 files. Replace the illustrative evidence text with observations about the actual
 render. Cover scientific explanation, visible method structure, and visual finish
 across the scientific and visual entries; use the existing check kinds. Assess
-whole-figure fullness and local readability together, naming any idle or crowded
-region and the corresponding correction. Follow the
+the first impression and local readability together. Name the relationship the
+composition makes visible and any remaining ambiguity or correction. Follow the
 [render checks](art-direction.md#成品图复核) when recording evidence. Native-object
-validation confirms editability, while these entries record the design review.
+validation checks object and text correspondence. Verify actual editing and rendering separately.
 Replace `170` with the manuscript width, matching `paper_width_mm` if specified in
 the brief. Record a trial width as provisional when the paper width is unknown. Share
 the checked PPTX for feedback. Use `approve --id scene-v1 --user-evidence '...'` only

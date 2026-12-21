@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="token.r0.c0" data-role="cell" x="7.7" y="54.7" width="16.6" height="16.6" rx="0" fill="#9DBCD8" stroke="none" stroke-width="0"/>
+<rect id="token.r1.c0" data-role="cell" x="7.7" y="72.7" width="16.6" height="16.6" rx="0" fill="#3B79B0" stroke="none" stroke-width="0"/>
+<rect id="token.r2.c0" data-role="cell" x="7.7" y="90.7" width="16.6" height="16.6" rx="0" fill="#BAD0E3" stroke="none" stroke-width="0"/>
+<rect id="token.r3.c0" data-role="cell" x="7.7" y="108.7" width="16.6" height="16.6" rx="0" fill="#5E91BE" stroke="none" stroke-width="0"/>
+<polyline id="bus" data-role="trace" points="26.000,90.000 46.000,90.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="gate" data-role="trace" points="46.000,27.000 46.000,153.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="route0.score" data-role="trace" points="46.000,27.000 61.000,27.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="score0.track" data-role="data-mark" x="61" y="19" width="91" height="16" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="score0.bar" data-role="data-mark" x="61" y="19" width="10.01" height="16" rx="0" fill="#A9C2D2" stroke="none" stroke-width="0"/>
+<rect id="expert0" data-role="module" x="181.0" y="12.0" width="62" height="30" rx="5" fill="#EEF0F2" stroke="#526D80" stroke-width="1.35"/>
+<text xml:space="preserve" id="expert0.label" data-role="label" text-anchor="middle" x="212.0" y="27.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="400" font-style="normal" fill="#526D80">E1</text>
+<polyline id="route1.score" data-role="trace" points="46.000,69.000 61.000,69.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="score1.track" data-role="data-mark" x="61" y="61" width="91" height="16" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="score1.bar" data-role="data-mark" x="61" y="61" width="43.68" height="16" rx="0" fill="#C9521C" stroke="none" stroke-width="0"/>
+<rect id="expert1" data-role="module" x="181.0" y="54.0" width="62" height="30" rx="5" fill="#E6F2F2" stroke="#087E78" stroke-width="1.35"/>
+<text xml:space="preserve" id="expert1.label" data-role="label" text-anchor="middle" x="212.0" y="69.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="400" font-style="normal" fill="#087E78">E2</text>
+<polyline id="route1.in" data-role="data-flow" points="154.000,69.000 180.000,69.000" fill="none" stroke="#C9521C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="route1.in--arrow" points="180.000,69.000 173.000,65.990 173.000,72.010" fill="#C9521C"/>
+<polyline id="route1.out" data-role="data-flow" points="244.000,69.000 307.000,69.000 338.000,80.000" fill="none" stroke="#087E78" stroke-width="2.285185185185185" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="route1.out--arrow" points="338.000,80.000 332.410,74.822 330.396,80.496" fill="#087E78"/>
+<text xml:space="preserve" id="route1.weight" data-role="label" text-anchor="middle" x="274.0" y="57.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#087E78">0.59</text>
+<polyline id="route2.score" data-role="trace" points="46.000,111.000 61.000,111.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="score2.track" data-role="data-mark" x="61" y="103" width="91" height="16" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="score2.bar" data-role="data-mark" x="61" y="103" width="7.28" height="16" rx="0" fill="#A9C2D2" stroke="none" stroke-width="0"/>
+<rect id="expert2" data-role="module" x="181.0" y="96.0" width="62" height="30" rx="5" fill="#EEF0F2" stroke="#526D80" stroke-width="1.35"/>
+<text xml:space="preserve" id="expert2.label" data-role="label" text-anchor="middle" x="212.0" y="111.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="400" font-style="normal" fill="#526D80">E3</text>
+<polyline id="route3.score" data-role="trace" points="46.000,153.000 61.000,153.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="score3.track" data-role="data-mark" x="61" y="145" width="91" height="16" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="score3.bar" data-role="data-mark" x="61" y="145" width="30.03" height="16" rx="0" fill="#C9521C" stroke="none" stroke-width="0"/>
+<rect id="expert3" data-role="module" x="181.0" y="138.0" width="62" height="30" rx="5" fill="#E6F2F2" stroke="#087E78" stroke-width="1.35"/>
+<text xml:space="preserve" id="expert3.label" data-role="label" text-anchor="middle" x="212.0" y="153.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="400" font-style="normal" fill="#087E78">E4</text>
+<polyline id="route3.in" data-role="data-flow" points="154.000,153.000 180.000,153.000" fill="none" stroke="#C9521C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="route3.in--arrow" points="180.000,153.000 173.000,149.990 173.000,156.010" fill="#C9521C"/>
+<polyline id="route3.out" data-role="data-flow" points="244.000,153.000 307.000,153.000 338.000,100.000" fill="none" stroke="#087E78" stroke-width="1.914814814814815" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="route3.out--arrow" points="338.000,100.000 331.868,104.523 337.064,107.562" fill="#087E78"/>
+<text xml:space="preserve" id="route3.weight" data-role="label" text-anchor="middle" x="274.0" y="141.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#087E78">0.41</text>
+<ellipse id="combine" data-role="operator" cx="339.0" cy="90.0" rx="11.0" ry="11.0" fill="#FFFFFF" stroke="#087E78" stroke-width="1.6"/>
+<polyline id="combine.bar" data-role="trace" points="333.060,90.000 344.940,90.000" fill="none" stroke="#087E78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="combine.stem" data-role="trace" points="339.000,84.060 339.000,95.940" fill="none" stroke="#087E78" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="outflow" data-role="data-flow" points="351.000,90.000 373.000,90.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="outflow--arrow" points="373.000,90.000 366.000,86.990 366.000,93.010" fill="#193349"/>
+<rect id="result.plane0" data-role="feature-plane" x="378" y="65" width="14" height="45" rx="1.5" fill="#C7E2E1" stroke="#087E78" stroke-width="1.25"/>
+<rect id="result.plane1" data-role="feature-plane" x="375" y="68" width="14" height="45" rx="1.5" fill="#B0D6D4" stroke="#087E78" stroke-width="1.25"/>
+</svg>

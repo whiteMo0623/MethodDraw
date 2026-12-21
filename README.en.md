@@ -1,87 +1,87 @@
 <h1 align="center">MethodDraw</h1>
-<p align="center"><strong>From a Markdown method description to an editable PowerPoint figure</strong></p>
+<p align="center"><strong>Turn a paper’s method section into an editable PowerPoint figure</strong></p>
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
-  <a href="#five-paper-redraws">Five redraws</a> ·
-  <a href="assets/README.md">Editable components</a> ·
+  <a href="#paper-examples">Paper examples</a> ·
+  <a href="#visual-library">Visual library</a> ·
+  <a href="#releases-and-licensing">Downloads</a> ·
   <a href="README.md">简体中文</a>
 </p>
 
 <p align="center">
-  <a href="docs/showcase/crossad/methoddraw.png"><img src="docs/showcase/crossad/methoddraw.png" width="880" alt="CrossAD drawn from Markdown with coarse-to-fine reconstruction, cross-window prototype memory, and anomaly scoring"></a>
+  <a href="docs/showcase/sparqt/methoddraw.png"><img src="docs/showcase/sparqt/methoddraw.png" width="900" alt="SparQT quantizes sparse observations into codebook indices, predicts subsequent indices with a Transformer, then looks up the codes to reconstruct physical fields"></a>
 </p>
-<p align="center">CrossAD · NeurIPS 2025 · <a href="docs/showcase/crossad/method.md">Input Markdown</a> · <a href="docs/showcase/crossad/methoddraw.pptx">Download the editable PPTX</a></p>
+<p align="center"><strong>SparQT</strong> · AAAI 2026 · <a href="docs/showcase/sparqt/method.md">Input Markdown</a> · <a href="docs/showcase/sparqt/methoddraw.pptx?raw=true">Download editable PPTX</a> · <a href="https://ojs.aaai.org/index.php/AAAI/article/download/39897/43858#page=4">Authors’ figure</a></p>
 
-MethodDraw is an Agent Skill for researchers drawing model architectures, training and inference pipelines, and algorithm diagrams. Given a method description, the agent lays out the modules and data flow, expands the central mechanisms, and reviews the result at the intended publication width.
+Follow the orange **2** in the figure above. It identifies the nearest codeword and takes the middle slot in `[4, 2, 1]`. The lower panels show how the model predicts new indices, looks up the corresponding vectors and reconstructs the field.
 
-MethodDraw builds on AstraDraw by IamJerryXu. It extends the workflow for breaking down research methods, reusing editable components, and reviewing finished figures. Thanks to IamJerryXu for sharing the original project. [AstraDraw](https://github.com/IamJerryXu/AstraDraw) · [Provenance and licensing](NOTICE.md)
-
-- **Make the mechanism visible.** Show what goes in, what changes, and what comes out. Use hierarchy, alignment, and connectors to guide the reader.
-- **Reuse editable components.** Adapt overview and detail views, matrices, aligned replacements, weighted updates, and temporal writebacks to the method. [Component library](assets/README.md) · [Drawing examples](#resources)
-- **Keep the figure editable.** Text, shapes, grid cells, math labels, and arrows are native PowerPoint objects. Photos, when needed, remain individually replaceable.
+**MethodDraw** is an [Agent Skill](https://agentskills.io/) for research figures. Give it a method description, equations or relevant code. The agent identifies the relationship that best explains the contribution, designs the figure around it and checks the exported slide at publication width. You can edit individual labels, arrows, matrix cells and curves in PowerPoint or ask the agent to continue from your revised slide.
 
 ## Quick start
 
-**1. Install.** Send this one-line prompt to an agent with file access and [Agent Skills](https://agentskills.io/) support. Codex can install it in the current project.
+**1. Install the skill.** Send this request to an agent with access to your project files.
 
-> Install the complete MethodDraw skill from https://github.com/whiteMo0623/MethodDraw as `methoddraw` for the current project, keep `SKILL.md` and its supporting folders together, follow this agent’s skill directory convention (`.agents/skills/methoddraw` for Codex), and verify that the skill entry point is readable.
+> Install the complete MethodDraw repository from https://github.com/whiteMo0623/MethodDraw as a project skill named `methoddraw`. Keep `SKILL.md` and its supporting directories together. Follow your skill directory convention and verify that the entry point is readable. In Codex, install it under `.agents/skills/methoddraw`.
 
-**2. Draw.** Attach your `method.md` or try the [CrossAD sample input](docs/showcase/crossad/method.md). Send the full drawing prompt below in a new conversation in the same project. In Codex, you can invoke the skill with `$methoddraw`.
+**2. Supply a method.** Attach your `method.md` in a new conversation in the same project or try the [TranAD sample input](docs/showcase/tranad/method.md). You can use this prompt.
 
-> Use the MethodDraw skill to turn the supplied Markdown method description into a framework figure suitable for publication at a CCF Class A journal or conference. Accurately show the overall architecture, core innovations, and data flow. Prefer modular visual explanations and keep only essential labels, symbols, and equations. Use a compact layout with a clear hierarchy, a visible focal point, and consistent styling. Balance scientific rigor and visual quality. Consult the skill’s examples and components, choose visual elements that fit the method, and check arrow directions, relative sizes, and connections.
+> Use `$methoddraw` to design an editable figure for my paper from the attached method. Choose a layout that lets readers follow the data flow and see the main contribution. Illustrate the key computations and keep only the labels and equations needed to read them. Check the rendered slide at a full two-column width of 180 mm. Deliver a single-slide PPTX and flag any assumptions I should verify.
 
-## Five paper redraws
+Adjust the width to your venue. For a revision, attach your current deck and specify what to change and what to preserve. Drawing and review require tools that can write and render PowerPoint slides. See the [local setup guide](docs/usage.md) for dependencies.
 
-A method can be drawn in several valid ways, and visual preferences vary. MethodDraw gives researchers who are facing a blank canvas or have limited design experience a structured, consistently styled, fully editable first draft. Researchers can refine the emphasis, shape the visual style, and polish individual details. These comparisons show how a written method becomes a diagram and how the resulting layout presents modules and data flow.
+## Paper examples
 
-**Setup.** All five papers were run in isolated Codex workspaces with **GPT-6.2 Sol Max**. Each run received an anonymized `method.md` distilled from the method section and the same drawing prompt. The paper PDF and authors’ figure stayed outside the drawing workspace. Each output is a single-slide PPTX built from native objects. Select a preview to enlarge it or follow the paper panel to the authors’ figure. [Protocol and figure credits](docs/showcase/README.md) · [Exact experiment prompt](docs/showcase/experiment-prompt.txt)
+The opening figure and the four examples below were drawn in separate Codex sessions using the same prompt and anonymized method descriptions. The sessions had no access to the source PDFs or authors’ figures. Select a figure for the 5,000-pixel-wide preview or download the PPTX to inspect its parts. Values and traces are illustrative.
 
-### SDIFT · NeurIPS 2025
+[Side-by-side comparisons, setup and credits](docs/showcase/README.md) · [Exact drawing prompt](docs/showcase/experiment-prompt.txt)
 
-| Authors’ figure · arXiv v1 | MethodDraw redraw |
-| :---: | :---: |
-| <a href="https://arxiv.org/html/2505.09284v1#S3.F1"><img src="docs/showcase/sdift/paper.png" width="420" alt="SDIFT authors’ Figure 1, from arXiv v1"></a> | <a href="docs/showcase/sdift/methoddraw.png"><img src="docs/showcase/sdift/methoddraw.png" width="420" alt="SDIFT framework drawn by MethodDraw"></a> |
+### TranAD · How does the first error change the second pass?
 
-Unpacks functional Tucker fitting, Gaussian-process-driven temporal diffusion, and observation-guided posterior reconstruction. [Paper](https://doi.org/10.52202/085713-4458) · [Input Markdown](docs/showcase/sdift/method.md) · [Editable PPTX](docs/showcase/sdift/methoddraw.pptx) · Authors’ preprint, Fig. 1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+Follow the orange highlight on the second variable. Its reconstruction error enters the feedback matrix and conditions the second pass. On the right, errors from both passes contribute to a score for each variable, compared with its own threshold.
 
-### SparQT · AAAI 2026
+[![TranAD two-pass reconstruction, error feedback, online scoring and offline training](docs/showcase/tranad/methoddraw.png)](docs/showcase/tranad/methoddraw.png)
 
-| Published figure link | MethodDraw redraw |
-| :---: | :---: |
-| <a href="https://ojs.aaai.org/index.php/AAAI/article/download/39897/43858#page=4"><img src="docs/showcase/sparqt/paper-link.png" width="420" alt="SparQT authors’ Figure 1, opens the paper"></a> | <a href="docs/showcase/sparqt/methoddraw.png"><img src="docs/showcase/sparqt/methoddraw.png" width="420" alt="SparQT framework drawn by MethodDraw"></a> |
+PVLDB 2022 · [Input Markdown](docs/showcase/tranad/method.md) · [Download editable PPTX](docs/showcase/tranad/methoddraw.pptx?raw=true) · [Authors’ figure](https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf#page=4)
 
-Organizes spatial quantization, discrete temporal forecasting, and end-to-end inference into three panels that trace the codebook indices. [Paper](https://doi.org/10.1609/aaai.v40i32.39897) · [Input Markdown](docs/showcase/sparqt/method.md) · [Editable PPTX](docs/showcase/sparqt/methoddraw.pptx)
+### S³GM · What keeps the sequence continuous once observations end?
 
-### S³GM · Nature Machine Intelligence 2024
+Orange outlines align overlapping frames in adjacent blocks on the left. In the unobserved interval on the right, green dashed outlines mark the last two recovered frames that anchor the next block.
 
-| Authors’ figure · Research Square v1 | MethodDraw redraw |
-| :---: | :---: |
-| <a href="https://www.researchsquare.com/article/rs-4183330/latest.pdf#page=6"><img src="docs/showcase/s3gm/paper.png" width="420" alt="S³GM authors’ preprint Figure 1, with four panels covering pretraining and generation"></a> | <a href="docs/showcase/s3gm/methoddraw.png"><img src="docs/showcase/s3gm/methoddraw.png" width="420" alt="S³GM framework drawn by MethodDraw"></a> |
+[![S³GM uses a shared frozen model for parallel reconstruction and autoregressive extrapolation](docs/showcase/s3gm/methoddraw.png)](docs/showcase/s3gm/methoddraw.png)
 
-Shows unconditional pretraining alongside reconstruction over observed intervals and extrapolation beyond them. [Paper](https://doi.org/10.1038/s42256-024-00938-z) · [Input Markdown](docs/showcase/s3gm/method.md) · [Editable PPTX](docs/showcase/s3gm/methoddraw.pptx) · Authors’ preprint, Fig. 1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+Nature Machine Intelligence 2024 · [Input Markdown](docs/showcase/s3gm/method.md) · [Download editable PPTX](docs/showcase/s3gm/methoddraw.pptx?raw=true) · [Authors’ figure](https://www.nature.com/articles/s42256-024-00938-z/figures/1)
 
-### TranAD · PVLDB 2022
+### CrossAD · Which scales are visible and which memories change?
 
-| Authors’ figure · PVLDB | MethodDraw redraw |
-| :---: | :---: |
-| <a href="https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf#page=4"><img src="docs/showcase/tranad/paper.png" width="420" alt="TranAD authors’ Figure 1, showing the two-phase reconstruction"></a> | <a href="docs/showcase/tranad/methoddraw.png"><img src="docs/showcase/tranad/methoddraw.png" width="420" alt="TranAD framework drawn by MethodDraw"></a> |
+The masks at the top show which scales the encoder and decoder can attend to. Below, the orange path updates only the second prototype. The purple path supplies the full memory bank to the decoder.
 
-Follows self-conditioning across two reconstruction passes and expands offline optimization and online detection. [Paper](https://www.vldb.org/pvldb/vol15/p1201-tuli.pdf) · [Input Markdown](docs/showcase/tranad/method.md) · [Editable PPTX](docs/showcase/tranad/methoddraw.pptx) · Authors’ Fig. 1 ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/))
+[![CrossAD attention masks, period-aware routing, prototype reads and writes, and anomaly scores](docs/showcase/crossad/methoddraw.png)](docs/showcase/crossad/methoddraw.png)
 
-### CrossAD · NeurIPS 2025
+NeurIPS 2025 · [Input Markdown](docs/showcase/crossad/method.md) · [Download editable PPTX](docs/showcase/crossad/methoddraw.pptx?raw=true) · [Authors’ figure](https://arxiv.org/html/2510.12489v1#S3.F2)
 
-| Published figure link | MethodDraw redraw |
-| :---: | :---: |
-| <a href="https://arxiv.org/html/2510.12489v1#S3.F2"><img src="docs/showcase/crossad/paper-link.png" width="420" alt="CrossAD authors’ Figure 2, opens the paper"></a> | <a href="docs/showcase/crossad/methoddraw.png"><img src="docs/showcase/crossad/methoddraw.png" width="420" alt="CrossAD framework drawn by MethodDraw"></a> |
+### SDIFT · How does an unobserved time step receive guidance?
 
-Places coarse-to-fine reconstruction, cross-window prototype memory, and anomaly scoring next to one another to make their dependencies visible. [Paper](https://doi.org/10.52202/085713-4605) · [Input Markdown](docs/showcase/crossad/method.md) · [Editable PPTX](docs/showcase/crossad/methoddraw.pptx)
+Trace the two purple dashed arrows from the third time step back to observations at steps two and four. The lower left shows how each source contributes both local guidance and messages to other times.
 
-## Resources
+[![SDIFT functional Tucker fitting, Gaussian process diffusion training, posterior sampling and sensor guidance across time](docs/showcase/sdift/methoddraw.png)](docs/showcase/sdift/methoddraw.png)
 
-- [Skill entry point](SKILL.md) · [Local export and inspection](docs/usage.md)
-- [Component library](assets/README.md) · [Role-guided evolutionary search](examples/role-guided-search/README.md) · [Self Forcing](examples/self-forcing/README.md)
-- [Composition and review](references/art-direction.md) · [Editing an existing PPTX](references/local-editing.md)
+NeurIPS 2025 · [Input Markdown](docs/showcase/sdift/method.md) · [Download editable PPTX](docs/showcase/sdift/methoddraw.pptx?raw=true) · [Authors’ figure](https://arxiv.org/html/2505.09284v1#S3.F1)
 
-If MethodDraw helps you get to a first draft faster, consider [starring the repository](https://github.com/whiteMo0623/MethodDraw) or sharing it with your lab. Contributions are welcome, including reusable components, examples cleared for public sharing, and [issues](https://github.com/whiteMo0623/MethodDraw/issues) with a minimal input.
+## Visual library
 
-The MIT license covers original work that MethodDraw contributors have the right to license. Upstream and third-party materials are subject to their applicable licenses or permission from their rights holders. [MIT](LICENSE) · [Provenance and licensing](NOTICE.md)
+The 20 components suggest ways to illustrate computations. For quantization, place the distances beside the selected index. For error feedback, align the residual with the input to the next pass. The agent can adapt these ideas to the paper’s variables, data and layout.
+
+| [Nearest codeword](assets/components/quantize.svg) | [Error feedback](assets/components/error-focus.svg) | [Temporal messages](assets/components/temporal-messages.svg) |
+| :---: | :---: | :---: |
+| ![Codeword distances and selected index](assets/components/quantize.svg) | ![Reconstruction residual and feedback](assets/components/error-focus.svg) | ![Guidance from two observations](assets/components/temporal-messages.svg) |
+
+[All components](assets/README.md) · [Grouped PowerPoint library](assets/visual-library.pptx?raw=true) · [Visualizing equations](references/visual-math.md) · [Composition and review](references/art-direction.md) · [Local edits](references/local-editing.md)
+
+## Releases and licensing
+
+- **[v2.0.0 · Current edition](https://github.com/whiteMo0623/MethodDraw/releases/tag/v2.0.0)** includes the redesigned [skill](SKILL.md), 20 components, five editable examples and local drawing tools.
+- **[v1.0.0 · Original edition](https://github.com/whiteMo0623/MethodDraw/releases/tag/v1.0.0)** preserves the earlier workflow, four components and original gallery. [Download the original ZIP](https://github.com/whiteMo0623/MethodDraw/releases/download/v1.0.0/MethodDraw-original-9782b24.zip)
+
+MethodDraw builds on [AstraDraw](https://github.com/IamJerryXu/AstraDraw) by IamJerryXu. Thank you for sharing the original work. The [MIT license](LICENSE) covers original work that MethodDraw contributors have the right to license. See [NOTICE](NOTICE.md) for upstream and third-party materials.
+
+We welcome examples you have permission to share. To report a drawing issue, please include a minimal method description and a screenshot of the affected area in [Issues](https://github.com/whiteMo0623/MethodDraw/issues).

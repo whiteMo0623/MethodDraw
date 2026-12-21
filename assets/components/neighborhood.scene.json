@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "id": "neighborhood",
+  "component": "neighborhood",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. Mean over the three highlighted one-hop neighbors. No self-loop or learned weighting."
+  ],
+  "objects": [
+    {
+      "id": "graph.context0",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          49,
+          33
+        ],
+        [
+          25,
+          108
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context1",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          49,
+          33
+        ],
+        [
+          135,
+          20
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context2",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          49,
+          33
+        ],
+        [
+          16,
+          62
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context3",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          127,
+          58
+        ],
+        [
+          135,
+          20
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context4",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          127,
+          58
+        ],
+        [
+          159,
+          122
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context5",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          87,
+          145
+        ],
+        [
+          25,
+          108
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context6",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          87,
+          145
+        ],
+        [
+          159,
+          122
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.context7",
+      "type": "polyline",
+      "role": "trace",
+      "group": "graph",
+      "points": [
+        [
+          25,
+          108
+        ],
+        [
+          16,
+          62
+        ]
+      ],
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "graph.edge0",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "graph",
+      "points": [
+        [
+          49,
+          33
+        ],
+        [
+          72.201,
+          74.7618
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2.1,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "graph.node0",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 38,
+      "y": 22,
+      "width": 22,
+      "height": 22,
+      "fill": "#276CA8",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.id0",
+      "type": "text",
+      "role": "label",
+      "group": "graph",
+      "x": 39.9,
+      "y": 23.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "1",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "graph.edge1",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "graph",
+      "points": [
+        [
+          127,
+          58
+        ],
+        [
+          90.9828,
+          79.7604
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 2.1,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "graph.node1",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 116,
+      "y": 47,
+      "width": 22,
+      "height": 22,
+      "fill": "#087E78",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.id1",
+      "type": "text",
+      "role": "label",
+      "group": "graph",
+      "x": 117.9,
+      "y": 48.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "2",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "graph.edge2",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "graph",
+      "points": [
+        [
+          87,
+          145
+        ],
+        [
+          80.9129,
+          100.8687
+        ]
+      ],
+      "stroke": "#7654AC",
+      "strokeWidth": 2.1,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "graph.node2",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 76,
+      "y": 134,
+      "width": 22,
+      "height": 22,
+      "fill": "#7654AC",
+      "stroke": "#FFFFFF",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.id2",
+      "type": "text",
+      "role": "label",
+      "group": "graph",
+      "x": 77.9,
+      "y": 135.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "3",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "graph.node3",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 19,
+      "y": 102,
+      "width": 12,
+      "height": 12,
+      "fill": "#EFF5F9",
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.node4",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 153,
+      "y": 116,
+      "width": 12,
+      "height": 12,
+      "fill": "#EFF5F9",
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.node5",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 129,
+      "y": 14,
+      "width": 12,
+      "height": 12,
+      "fill": "#EFF5F9",
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.node6",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 10,
+      "y": 56,
+      "width": 12,
+      "height": 12,
+      "fill": "#EFF5F9",
+      "stroke": "#A9C2D2",
+      "strokeWidth": 1.5
+    },
+    {
+      "id": "graph.target",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "graph",
+      "x": 68,
+      "y": 76,
+      "width": 22,
+      "height": 22,
+      "fill": "#F5E0D6",
+      "stroke": "#C9521C",
+      "strokeWidth": 2.4
+    },
+    {
+      "id": "input0.key",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "input0",
+      "x": 182,
+      "y": 29,
+      "width": 22,
+      "height": 22,
+      "fill": "#276CA8",
+      "stroke": "none",
+      "strokeWidth": 0
+    },
+    {
+      "id": "input0.id",
+      "type": "text",
+      "role": "label",
+      "group": "input0",
+      "x": 183.9,
+      "y": 30.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "1",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "input0.channels.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "input0",
+      "x": 211.7,
+      "y": 30.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#4E87B8",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.8
+    },
+    {
+      "id": "input0.channels.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "input0",
+      "x": 231.7,
+      "y": 30.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#BAD0E3",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.25
+    },
+    {
+      "id": "input0.channels.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "input0",
+      "x": 251.7,
+      "y": 30.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#89AFD0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.5
+    },
+    {
+      "id": "reduce.in0",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "reduce",
+      "points": [
+        [
+          275,
+          40
+        ],
+        [
+          294,
+          40
+        ],
+        [
+          310,
+          78
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "input1.key",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "input1",
+      "x": 182,
+      "y": 79,
+      "width": 22,
+      "height": 22,
+      "fill": "#087E78",
+      "stroke": "none",
+      "strokeWidth": 0
+    },
+    {
+      "id": "input1.id",
+      "type": "text",
+      "role": "label",
+      "group": "input1",
+      "x": 183.9,
+      "y": 80.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "2",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "input1.channels.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "input1",
+      "x": 211.7,
+      "y": 80.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#A5D0CE",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.3
+    },
+    {
+      "id": "input1.channels.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "input1",
+      "x": 231.7,
+      "y": 80.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#13847E",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.95
+    },
+    {
+      "id": "input1.channels.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "input1",
+      "x": 251.7,
+      "y": 80.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#D2E8E7",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.1
+    },
+    {
+      "id": "reduce.in1",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "reduce",
+      "points": [
+        [
+          275,
+          90
+        ],
+        [
+          294,
+          90
+        ],
+        [
+          310,
+          90
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "input2.key",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "input2",
+      "x": 182,
+      "y": 129,
+      "width": 22,
+      "height": 22,
+      "fill": "#7654AC",
+      "stroke": "none",
+      "strokeWidth": 0
+    },
+    {
+      "id": "input2.id",
+      "type": "text",
+      "role": "label",
+      "group": "input2",
+      "x": 183.9,
+      "y": 130.9,
+      "width": 18.2,
+      "height": 18.2,
+      "fontFamily": "Arial",
+      "text": "3",
+      "fontSize": 14,
+      "fill": "#FFFFFF",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "input2.channels.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "input2",
+      "x": 211.7,
+      "y": 130.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#AE9ACE",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.55
+    },
+    {
+      "id": "input2.channels.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "input2",
+      "x": 231.7,
+      "y": 130.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#E6E0F0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.1
+    },
+    {
+      "id": "input2.channels.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "input2",
+      "x": 251.7,
+      "y": 130.7,
+      "width": 18.6,
+      "height": 18.6,
+      "fill": "#8264B4",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.9
+    },
+    {
+      "id": "reduce.in2",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "reduce",
+      "points": [
+        [
+          275,
+          140
+        ],
+        [
+          294,
+          140
+        ],
+        [
+          310,
+          102
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "reduce",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "reduce",
+      "x": 298,
+      "y": 77,
+      "width": 26,
+      "height": 26,
+      "fill": "#FFFFFF",
+      "stroke": "#C9521C",
+      "strokeWidth": 1.6
+    },
+    {
+      "id": "reduce.symbol",
+      "type": "text",
+      "role": "label",
+      "group": "reduce",
+      "x": 299.339,
+      "y": 78.339,
+      "width": 23.322,
+      "height": 23.322,
+      "fontFamily": "Arial",
+      "text": "μ",
+      "fontSize": 17.939999999999998,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "mean.out",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "mean",
+      "points": [
+        [
+          324,
+          90
+        ],
+        [
+          337,
+          90
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "mean.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "mean",
+      "x": 340.7,
+      "y": 81.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#DF9979",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.55
+    },
+    {
+      "id": "mean.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "mean",
+      "x": 358.7,
+      "y": 81.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#E5AB91",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.43333333333333335
+    },
+    {
+      "id": "mean.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "mean",
+      "x": 376.7,
+      "y": 81.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#E2A183",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.5
+    }
+  ]
+}

@@ -111,6 +111,10 @@ def validate_scene(scene):
                 number(obj.get(field), ident + "." + field)
             if obj["width"] <= 0 or obj["height"] <= 0:
                 raise EditError(f"{ident} dimensions must be positive")
+        if "align" in obj and obj["align"] not in ("left", "center"):
+            raise EditError(f"Invalid label alignment for {ident}")
+        if "arrowLength" in obj and number(obj["arrowLength"], "arrowLength") <= 0:
+            raise EditError(f"Invalid arrow length for {ident}")
         for field in ("fontSize", "strokeWidth"):
             if field in obj:
                 value = number(obj[field], ident + "." + field)

@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "id": "residual-fusion",
+  "component": "residual-fusion",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. f = r + a(d − r) with a = 0.65. Positive and negative differences extend above and below the same baseline. The bypass carries r when a is zero."
+  ],
+  "objects": [
+    {
+      "id": "r.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "r",
+      "x": 28.7,
+      "y": 18.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#B1CADF",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.3
+    },
+    {
+      "id": "r.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "r",
+      "x": 46.7,
+      "y": 18.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#4A84B6",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.82
+    },
+    {
+      "id": "r.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "r",
+      "x": 64.7,
+      "y": 18.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#89AFD0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.5
+    },
+    {
+      "id": "r.r0.c3",
+      "type": "rect",
+      "role": "cell",
+      "group": "r",
+      "x": 82.7,
+      "y": 18.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#CEDEEB",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.15
+    },
+    {
+      "id": "r.label",
+      "type": "text",
+      "role": "symbol",
+      "group": "r",
+      "x": 0.6500000000000004,
+      "y": 14.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "r",
+      "fontSize": 19,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "d.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "d",
+      "x": 28.7,
+      "y": 117.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#1E8A84",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.9
+    },
+    {
+      "id": "d.r0.c1",
+      "type": "rect",
+      "role": "cell",
+      "group": "d",
+      "x": 46.7,
+      "y": 117.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#9FCDCA",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.33
+    },
+    {
+      "id": "d.r0.c2",
+      "type": "rect",
+      "role": "cell",
+      "group": "d",
+      "x": 64.7,
+      "y": 117.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#D2E8E7",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.1
+    },
+    {
+      "id": "d.r0.c3",
+      "type": "rect",
+      "role": "cell",
+      "group": "d",
+      "x": 82.7,
+      "y": 117.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#57A7A3",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.65
+    },
+    {
+      "id": "d.label",
+      "type": "text",
+      "role": "symbol",
+      "group": "d",
+      "x": 0.6500000000000004,
+      "y": 113.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "d",
+      "fontSize": 19,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "rgb.trunk",
+      "type": "polyline",
+      "role": "trace",
+      "group": "rgb",
+      "points": [
+        [
+          101,
+          27
+        ],
+        [
+          322,
+          27
+        ],
+        [
+          322,
+          81
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "rgb.fork",
+      "type": "ellipse",
+      "role": "data-mark",
+      "group": "rgb",
+      "x": 124,
+      "y": 24,
+      "width": 6,
+      "height": 6,
+      "fill": "#276CA8",
+      "stroke": "none",
+      "strokeWidth": 0
+    },
+    {
+      "id": "rgb.negative",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "rgb",
+      "points": [
+        [
+          127,
+          27
+        ],
+        [
+          127,
+          114
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "depth.positive",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "depth",
+      "points": [
+        [
+          101,
+          126
+        ],
+        [
+          115,
+          126
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "difference",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "difference",
+      "x": 116,
+      "y": 115,
+      "width": 22,
+      "height": 22,
+      "fill": "#FFFFFF",
+      "stroke": "#193349",
+      "strokeWidth": 1.6
+    },
+    {
+      "id": "difference.bar",
+      "type": "polyline",
+      "role": "trace",
+      "group": "difference",
+      "points": [
+        [
+          121.06,
+          126
+        ],
+        [
+          132.94,
+          126
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "difference.name",
+      "type": "text",
+      "role": "symbol",
+      "group": "difference",
+      "x": 157.55,
+      "y": 65.3,
+      "width": 72.9,
+      "height": 23.400000000000002,
+      "fontFamily": "Times New Roman",
+      "text": "d − r",
+      "fontSize": 18,
+      "fill": "#193349",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "difference.axis",
+      "type": "polyline",
+      "role": "trace",
+      "group": "difference",
+      "points": [
+        [
+          151,
+          126
+        ],
+        [
+          237,
+          126
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.2,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "difference.c0",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "difference",
+      "x": 155,
+      "y": 100.8,
+      "width": 14,
+      "height": 25.200000000000003,
+      "fill": "#087E78",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.6000000000000001
+    },
+    {
+      "id": "difference.c1",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "difference",
+      "x": 175,
+      "y": 126,
+      "width": 14,
+      "height": 20.58,
+      "fill": "#276CA8",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": -0.48999999999999994
+    },
+    {
+      "id": "difference.c2",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "difference",
+      "x": 195,
+      "y": 126,
+      "width": 14,
+      "height": 16.8,
+      "fill": "#276CA8",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": -0.4
+    },
+    {
+      "id": "difference.c3",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "difference",
+      "x": 215,
+      "y": 105.0,
+      "width": 14,
+      "height": 21.0,
+      "fill": "#087E78",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.5
+    },
+    {
+      "id": "difference.out",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "difference",
+      "points": [
+        [
+          138,
+          126
+        ],
+        [
+          150,
+          126
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 5
+    },
+    {
+      "id": "multiply.in",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "multiply",
+      "points": [
+        [
+          237,
+          126
+        ],
+        [
+          258,
+          126
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "multiply",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "multiply",
+      "x": 259,
+      "y": 115,
+      "width": 22,
+      "height": 22,
+      "fill": "#FFFFFF",
+      "stroke": "#C9521C",
+      "strokeWidth": 1.6
+    },
+    {
+      "id": "multiply.arm0",
+      "type": "polyline",
+      "role": "trace",
+      "group": "multiply",
+      "points": [
+        [
+          265.248,
+          130.752
+        ],
+        [
+          274.752,
+          121.248
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "multiply.arm1",
+      "type": "polyline",
+      "role": "trace",
+      "group": "multiply",
+      "points": [
+        [
+          265.248,
+          121.248
+        ],
+        [
+          274.752,
+          130.752
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gate",
+      "type": "rect",
+      "role": "module",
+      "group": "gate",
+      "x": 238.0,
+      "y": 50.5,
+      "width": 64,
+      "height": 27,
+      "fill": "#FAEEE8",
+      "stroke": "#C9521C",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "gate.label",
+      "type": "text",
+      "role": "label",
+      "group": "gate",
+      "x": 239.0,
+      "y": 53.6,
+      "width": 62,
+      "height": 20.8,
+      "fontFamily": "Arial",
+      "text": "0.65",
+      "fontSize": 16,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "gate.symbol",
+      "type": "text",
+      "role": "symbol",
+      "group": "gate",
+      "x": 209.3,
+      "y": 42.3,
+      "width": 23.400000000000002,
+      "height": 23.400000000000002,
+      "fontFamily": "Times New Roman",
+      "text": "a",
+      "fontSize": 18,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "multiply.gate",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "multiply",
+      "points": [
+        [
+          270,
+          78
+        ],
+        [
+          270,
+          114
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "correction",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "correction",
+      "points": [
+        [
+          282,
+          126
+        ],
+        [
+          322,
+          126
+        ],
+        [
+          322,
+          105
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "add",
+      "type": "ellipse",
+      "role": "operator",
+      "group": "add",
+      "x": 311,
+      "y": 82,
+      "width": 22,
+      "height": 22,
+      "fill": "#FFFFFF",
+      "stroke": "#193349",
+      "strokeWidth": 1.6
+    },
+    {
+      "id": "add.bar",
+      "type": "polyline",
+      "role": "trace",
+      "group": "add",
+      "points": [
+        [
+          316.06,
+          93
+        ],
+        [
+          327.94,
+          93
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "add.stem",
+      "type": "polyline",
+      "role": "trace",
+      "group": "add",
+      "points": [
+        [
+          322,
+          87.06
+        ],
+        [
+          322,
+          98.94
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.8,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "fusion",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "fusion",
+      "points": [
+        [
+          334,
+          93
+        ],
+        [
+          364,
+          93
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "f.r0.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "f",
+      "x": 369.7,
+      "y": 57.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#9D84C3",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.6900000000000001
+    },
+    {
+      "id": "f.r1.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "f",
+      "x": 369.7,
+      "y": 75.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#B4A2D2",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.5015000000000001
+    },
+    {
+      "id": "f.r2.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "f",
+      "x": 369.7,
+      "y": 93.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#D5CAE5",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.24
+    },
+    {
+      "id": "f.r3.c0",
+      "type": "rect",
+      "role": "cell",
+      "group": "f",
+      "x": 369.7,
+      "y": 111.7,
+      "width": 16.6,
+      "height": 16.6,
+      "fill": "#B7A6D4",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "semantic_color": true,
+      "value": 0.475
+    },
+    {
+      "id": "f.label",
+      "type": "text",
+      "role": "symbol",
+      "group": "f",
+      "x": 365.65,
+      "y": 130.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "f",
+      "fontSize": 19,
+      "fill": "#7654AC",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    }
+  ]
+}

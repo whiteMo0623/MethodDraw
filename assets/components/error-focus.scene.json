@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "id": "error-focus",
+  "component": "error-focus",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. Two aligned traces for one channel. The band shows absolute residual, without a reduction over time. The entire aligned map feeds the next call."
+  ],
+  "objects": [
+    {
+      "id": "focus.band",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "focus",
+      "x": 218.0,
+      "y": 11,
+      "width": 26.0,
+      "height": 106,
+      "fill": "#F9EAE4",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0
+    },
+    {
+      "id": "gap.0",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          23.0,
+          69.82
+        ],
+        [
+          23.0,
+          67.48
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.1",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          49.0,
+          62.8
+        ],
+        [
+          49.0,
+          63.58
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.2",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          75.0,
+          67.48
+        ],
+        [
+          75.0,
+          70.6
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.3",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          101.0,
+          75.28
+        ],
+        [
+          101.0,
+          72.16
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.4",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          127.0,
+          70.6
+        ],
+        [
+          127.0,
+          72.94
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.5",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          153.0,
+          72.16
+        ],
+        [
+          153.0,
+          70.6
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.6",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          179.0,
+          68.26
+        ],
+        [
+          179.0,
+          66.7
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.7",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          205.0,
+          57.34
+        ],
+        [
+          205.0,
+          62.8
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.8",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          231.0,
+          23.02
+        ],
+        [
+          231.0,
+          60.46
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "gap.9",
+      "type": "polyline",
+      "role": "trace",
+      "group": "gap",
+      "points": [
+        [
+          257.0,
+          30.04
+        ],
+        [
+          257.0,
+          63.58
+        ]
+      ],
+      "stroke": "#F8B451",
+      "strokeWidth": 3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "series",
+      "type": "polyline",
+      "role": "trace",
+      "group": "series",
+      "points": [
+        [
+          23.0,
+          69.82
+        ],
+        [
+          49.0,
+          62.8
+        ],
+        [
+          75.0,
+          67.48
+        ],
+        [
+          101.0,
+          75.28
+        ],
+        [
+          127.0,
+          70.6
+        ],
+        [
+          153.0,
+          72.16
+        ],
+        [
+          179.0,
+          68.26
+        ],
+        [
+          205.0,
+          57.34
+        ],
+        [
+          231.0,
+          23.02
+        ],
+        [
+          257.0,
+          30.04
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "prediction",
+      "type": "polyline",
+      "role": "trace",
+      "group": "prediction",
+      "points": [
+        [
+          23.0,
+          67.48
+        ],
+        [
+          49.0,
+          63.58
+        ],
+        [
+          75.0,
+          70.6
+        ],
+        [
+          101.0,
+          72.16
+        ],
+        [
+          127.0,
+          72.94
+        ],
+        [
+          153.0,
+          70.6
+        ],
+        [
+          179.0,
+          66.7
+        ],
+        [
+          205.0,
+          62.8
+        ],
+        [
+          231.0,
+          60.46
+        ],
+        [
+          257.0,
+          63.58
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2.5,
+      "fill": "none",
+      "closed": false,
+      "dashed": true
+    },
+    {
+      "id": "error.t0",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 11.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F8E9E2",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.030000000000000027
+    },
+    {
+      "id": "error.t1",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 37.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F9ECE6",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.010000000000000009
+    },
+    {
+      "id": "error.t2",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 63.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F8E7E0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.040000000000000036
+    },
+    {
+      "id": "error.t3",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 89.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F8E7E0",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.040000000000000036
+    },
+    {
+      "id": "error.t4",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 115.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F8E9E2",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.02999999999999997
+    },
+    {
+      "id": "error.t5",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 141.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F9EBE4",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.019999999999999962
+    },
+    {
+      "id": "error.t6",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 167.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F9EBE4",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.019999999999999962
+    },
+    {
+      "id": "error.t7",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 193.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#F6E3DA",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.06999999999999995
+    },
+    {
+      "id": "error.t8",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 219.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#E2A386",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.48000000000000004
+    },
+    {
+      "id": "error.t9",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "error",
+      "x": 245.0,
+      "y": 100,
+      "width": 24.0,
+      "height": 22,
+      "fill": "#E5AB90",
+      "stroke": "none",
+      "strokeWidth": 0,
+      "radius": 0,
+      "value": 0.42999999999999994
+    },
+    {
+      "id": "peak",
+      "type": "rect",
+      "role": "correspondence",
+      "group": "peak",
+      "x": 218.0,
+      "y": 99,
+      "width": 26.0,
+      "height": 24,
+      "fill": "none",
+      "stroke": "#C9521C",
+      "strokeWidth": 2,
+      "radius": 0
+    },
+    {
+      "id": "feedback",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "feedback",
+      "points": [
+        [
+          270,
+          111
+        ],
+        [
+          304,
+          111
+        ],
+        [
+          304,
+          66
+        ],
+        [
+          320,
+          66
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 2,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "feedback.name",
+      "type": "text",
+      "role": "symbol",
+      "group": "feedback",
+      "x": 275.3,
+      "y": 117.3,
+      "width": 23.400000000000002,
+      "height": 23.400000000000002,
+      "fontFamily": "Times New Roman",
+      "text": "F",
+      "fontSize": 18,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "encoder",
+      "type": "rect",
+      "role": "module",
+      "group": "encoder",
+      "x": 323.0,
+      "y": 45.0,
+      "width": 64,
+      "height": 42,
+      "fill": "#E9F0F6",
+      "stroke": "#276CA8",
+      "strokeWidth": 1.35,
+      "radius": 5
+    },
+    {
+      "id": "encoder.label",
+      "type": "text",
+      "role": "label",
+      "group": "encoder",
+      "x": 324.0,
+      "y": 52.35,
+      "width": 62,
+      "height": 27.3,
+      "fontFamily": "Arial",
+      "text": "E",
+      "fontSize": 21,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "key0",
+      "type": "polyline",
+      "role": "trace",
+      "group": "key0",
+      "points": [
+        [
+          20,
+          151
+        ],
+        [
+          53,
+          151
+        ]
+      ],
+      "stroke": "#193349",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "key0.text",
+      "type": "text",
+      "role": "label",
+      "group": "key0",
+      "x": 50.625,
+      "y": 141.25,
+      "width": 60.75000000000001,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "Input",
+      "fontSize": 15,
+      "fill": "#193349",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "key1",
+      "type": "polyline",
+      "role": "trace",
+      "group": "key1",
+      "points": [
+        [
+          145,
+          151
+        ],
+        [
+          178,
+          151
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2.3,
+      "fill": "none",
+      "closed": false,
+      "dashed": true
+    },
+    {
+      "id": "key1.text",
+      "type": "text",
+      "role": "label",
+      "group": "key1",
+      "x": 172.4,
+      "y": 141.25,
+      "width": 97.2,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "Estimate",
+      "fontSize": 15,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    }
+  ]
+}

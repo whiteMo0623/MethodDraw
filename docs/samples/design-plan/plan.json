@@ -70,13 +70,13 @@
       "conditioning": "thin dashed arrows labeled mask",
       "zoom": "matching blue A badges and paired rounded outlines"
     },
-    "text_policy": "Keep the short node names where needed, the shared A label, the column indices and the four mask values legible at publication width. Keep explanation in the caption. Fit the canvas and region boundaries to this simple operation, keeping local clearances and adding no filler modules.",
+    "text_policy": "Keep the short node names where needed, the shared A label, the column indices and the four mask values legible at publication width. Keep explanation in the caption. Leave room to compare the columns. Use alignment to group the two grids and keep the repeated overview small.",
     "operator_legend": []
   },
   "omit": [{"item": "numerical matrix entries", "reason": "Column identity and order explain the toy rule without arbitrary values", "source": "Toy brief R2"}],
   "review_focus": [
     {"region": "detail", "question": "Do the retained columns preserve their original order, and is the detail clearly the same operation as the A-marked overview selector?"},
-    {"region": "overview", "question": "Does the overview fit its actual nodes and connections tightly, with all labels and ports readable at publication width?"},
-    {"region": "detail", "question": "Does the matrix comparison use its region fully while keeping indices and column boundaries distinguishable, without idle padding or invented structure?"}
+    {"region": "overview", "question": "Can the reader follow the matrix through one selection at publication width without mistaking the paired detail for another step?"},
+    {"region": "detail", "question": "At thumbnail size do the corresponding retained columns draw attention before the title and frames?"}
   ]
 }

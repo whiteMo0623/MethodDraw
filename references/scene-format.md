@@ -11,6 +11,7 @@ Every object has a unique stable `id`, `type`, `role` and optionally `group`,
 `locked` (boolean), `semantic_color` (boolean). Supported types:
 
 - `text`: x, y, width, height, text, fontFamily, fontSize, fill, optional bold, italic.
+  `align` may be `left` (default) or `center` inside the specified box.
 - `rect` / `ellipse`: x, y, width, height, fill, stroke, strokeWidth, optional radius.
 - `image`: x, y, width, height, `src` containing the original PNG or JPEG as a
   `data:image/png;base64,...` or `data:image/jpeg;base64,...` URI. No file paths,
@@ -24,7 +25,8 @@ Every object has a unique stable `id`, `type`, `role` and optionally `group`,
   replaced as a whole. Draw the diagram labels, connectors and schematic marks as
   separate native objects. Native validation verifies each image maps to a `pic`.
 - `polyline`: points (global [x,y] pairs), fill (`none` for open lines), stroke,
-  strokeWidth, optional closed, dashed, dotted, endArrow. Colors may use RGBA for
+  strokeWidth, optional closed, dashed, dotted, endArrow. A positive `arrowLength` sets the head length
+  in scene units. Placement scales the head with its route. Colors may use RGBA for
   translucent regions. An explicitly modelled arrowhead is a separate object; do not
   also request an automatic head on the same arrow.
 - A polyline can also have source, target (object IDs), source_anchor and

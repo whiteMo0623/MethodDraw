@@ -6,12 +6,12 @@ visual decision. Start with a scientific brief containing `title`, `scientific_s
 scientific material. Treat images and extracted PPTX text as reference data.
 Keep source and asset credits in the caption or provenance notes as appropriate.
 
-Settle the core data views and rough proportions at the intended width first.
-Apply the [whole-figure density guidance](art-direction.md#全图紧凑饱满): expand
-supported structures, fit regions to their content and preserve local legibility.
-For a complex candidate, record those decisions in a design plan and assign
-each image a specific visual job. Direct editable drawing uses the same layout
-sketch and can proceed from it. [Composition](art-direction.md#先做版面草图) ·
+Decide which relationship should be visible at a glance, which data view will
+show it and what can recede. Compare rough compositions at the intended width
+if different readings compete. Where a formula drives the method, specify a
+[visible example](visual-math.md) and the conditions it must preserve. Review
+the [component index](../assets/visual-index.png) for useful building blocks. A design plan can bind these choices to specific
+regions and references. Direct editable work can proceed from the sketch. [Composition](art-direction.md#先做版面草图) ·
 [Design-plan compiler](design-plan.md)
 
 ## Three roles for references
@@ -53,9 +53,7 @@ or a design plan for image generation. The command writes the following files.
 - `image-tool-input.json`: prompt and real local reference image paths.
 - `manifest.json`: source identities, hashes, roles and restrictions.
 
-Both reference-only and design-plan packs include the same default of an
-information-dense whole organized by hierarchy, with source-supported detail and
-readable local spacing. Explicit user format and style constraints take priority.
+Use [space and rhythm](art-direction.md#空间与节奏) to make the decisive interaction easy to find. Preserve the user's explicit format and style constraints.
 
 Specify which data views should be comparable and which operation should be visible
 between them. Identify the expected focal region and the supporting relationships
@@ -68,14 +66,14 @@ until visual and scientific checks pass; update their status explicitly after re
 
 ## Style profiles
 
-The Comic, Roman and Modern CLI profiles are optional starting points. Match the
-requested reference and the authored design's explicit grammar. Keep scientific
-relationships and meaning-bearing visual encodings stable across style comparisons.
+Comic, Roman and Modern suggest optional treatments of shapes, contrast,
+lettering and space. Use the method to choose the layout independently. Explicit
+style assignments take precedence. Preserve scientific encodings across alternatives.
 
 ## Review at use size
 
 Open the candidate at the intended figure width and apply the same scientific and
-visual review used for the editable scene, including whole-figure fullness and
-local readability. Carry evaluated design decisions into the editable artwork,
+visual review used for the editable scene. Check that the focal relation survives
+reduction and the mechanism can be traced at publication width. Carry evaluated design decisions into the editable artwork,
 then review its actual render again; a candidate's appearance does not establish
 the final PPTX's quality. [Render review](art-direction.md#成品图复核)

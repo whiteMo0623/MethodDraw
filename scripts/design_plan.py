@@ -177,11 +177,11 @@ def compile_prompt(plan, layout, actual_reference_ids):
              "Use placement and emphasis to guide the eye. Draw arrows according to the scientific connections below.",
              f"Why this composition: {layout['reason_to_choose']}",
              f"Its deliberate tradeoff: {layout['tradeoff']}",
-             "Arrange the following regions with the stated relative space and placement:"]
+             "Arrange the following regions with the stated relative space and placement. Regions can share open space. Frame only meaningful groups:"]
     for region in layout["regions"]:
         lines.append(f"Region {region['id']}: {region['purpose']}. Place it {region['placement']}. "
                      f"Give it {region['scale_priority']} relative visual space. Include {labels(region['node_ids'])}.")
-    emphasis = {"primary": "Make this the focal element where its mechanism is explained.",
+    emphasis = {"primary": "Make this part of the focal relationship. Show what it acts on and what changes.",
                 "support": "Keep this legible and visually subordinate.",
                 "context": "Show this compactly as context."}
     evidence_instructions = {

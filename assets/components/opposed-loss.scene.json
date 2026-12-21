@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "id": "opposed-loss",
+  "component": "opposed-loss",
+  "style": "modern",
+  "width": 400,
+  "height": 180,
+  "scientific_notes": [
+    "Schematic. Illustrative L1 = a r1 + (1−a) r and L2 = a r2 − (1−a) r. Both heads minimize their own objectives. Opposite signs of the same residual term make one decrease it and the other increase it."
+  ],
+  "objects": [
+    {
+      "id": "schedule.axes",
+      "type": "polyline",
+      "role": "trace",
+      "group": "schedule",
+      "points": [
+        [
+          14,
+          26
+        ],
+        [
+          14,
+          144
+        ],
+        [
+          145,
+          144
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.3,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 6
+    },
+    {
+      "id": "schedule.own",
+      "type": "polyline",
+      "role": "trace",
+      "group": "schedule",
+      "points": [
+        [
+          14.0,
+          29.0
+        ],
+        [
+          17.3611,
+          38.1949
+        ],
+        [
+          20.7222,
+          46.6546
+        ],
+        [
+          24.0833,
+          54.4379
+        ],
+        [
+          27.4444,
+          61.5989
+        ],
+        [
+          30.8056,
+          68.1873
+        ],
+        [
+          34.1667,
+          74.249
+        ],
+        [
+          37.5278,
+          79.826
+        ],
+        [
+          40.8889,
+          84.957
+        ],
+        [
+          44.25,
+          89.6778
+        ],
+        [
+          47.6111,
+          94.0212
+        ],
+        [
+          50.9722,
+          98.0173
+        ],
+        [
+          54.3333,
+          101.6939
+        ],
+        [
+          57.6944,
+          105.0765
+        ],
+        [
+          61.0556,
+          108.1886
+        ],
+        [
+          64.4167,
+          111.0519
+        ],
+        [
+          67.7778,
+          113.6863
+        ],
+        [
+          71.1389,
+          116.1101
+        ],
+        [
+          74.5,
+          118.34
+        ],
+        [
+          77.8611,
+          120.3917
+        ],
+        [
+          81.2222,
+          122.2793
+        ],
+        [
+          84.5833,
+          124.016
+        ],
+        [
+          87.9444,
+          125.6138
+        ],
+        [
+          91.3056,
+          127.0839
+        ],
+        [
+          94.6667,
+          128.4364
+        ],
+        [
+          98.0278,
+          129.6808
+        ],
+        [
+          101.3889,
+          130.8257
+        ],
+        [
+          104.75,
+          131.8791
+        ],
+        [
+          108.1111,
+          132.8482
+        ],
+        [
+          111.4722,
+          133.7399
+        ],
+        [
+          114.8333,
+          134.5602
+        ],
+        [
+          118.1944,
+          135.315
+        ],
+        [
+          121.5556,
+          136.0094
+        ],
+        [
+          124.9167,
+          136.6483
+        ],
+        [
+          128.2778,
+          137.2361
+        ],
+        [
+          131.6389,
+          137.7769
+        ],
+        [
+          135.0,
+          138.2745
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "schedule.shared",
+      "type": "polyline",
+      "role": "trace",
+      "group": "schedule",
+      "points": [
+        [
+          14.0,
+          144.0
+        ],
+        [
+          17.3611,
+          134.8051
+        ],
+        [
+          20.7222,
+          126.3454
+        ],
+        [
+          24.0833,
+          118.5621
+        ],
+        [
+          27.4444,
+          111.4011
+        ],
+        [
+          30.8056,
+          104.8127
+        ],
+        [
+          34.1667,
+          98.751
+        ],
+        [
+          37.5278,
+          93.174
+        ],
+        [
+          40.8889,
+          88.043
+        ],
+        [
+          44.25,
+          83.3222
+        ],
+        [
+          47.6111,
+          78.9788
+        ],
+        [
+          50.9722,
+          74.9827
+        ],
+        [
+          54.3333,
+          71.3061
+        ],
+        [
+          57.6944,
+          67.9235
+        ],
+        [
+          61.0556,
+          64.8114
+        ],
+        [
+          64.4167,
+          61.9481
+        ],
+        [
+          67.7778,
+          59.3137
+        ],
+        [
+          71.1389,
+          56.8899
+        ],
+        [
+          74.5,
+          54.66
+        ],
+        [
+          77.8611,
+          52.6083
+        ],
+        [
+          81.2222,
+          50.7207
+        ],
+        [
+          84.5833,
+          48.984
+        ],
+        [
+          87.9444,
+          47.3862
+        ],
+        [
+          91.3056,
+          45.9161
+        ],
+        [
+          94.6667,
+          44.5636
+        ],
+        [
+          98.0278,
+          43.3192
+        ],
+        [
+          101.3889,
+          42.1743
+        ],
+        [
+          104.75,
+          41.1209
+        ],
+        [
+          108.1111,
+          40.1518
+        ],
+        [
+          111.4722,
+          39.2601
+        ],
+        [
+          114.8333,
+          38.4398
+        ],
+        [
+          118.1944,
+          37.685
+        ],
+        [
+          121.5556,
+          36.9906
+        ],
+        [
+          124.9167,
+          36.3517
+        ],
+        [
+          128.2778,
+          35.7639
+        ],
+        [
+          131.6389,
+          35.2231
+        ],
+        [
+          135.0,
+          34.7255
+        ]
+      ],
+      "stroke": "#C9521C",
+      "strokeWidth": 2.6,
+      "fill": "none",
+      "closed": false
+    },
+    {
+      "id": "schedule.a",
+      "type": "text",
+      "role": "symbol",
+      "group": "schedule",
+      "x": 87.65,
+      "y": 90.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "a",
+      "fontSize": 19,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "schedule.other",
+      "type": "text",
+      "role": "symbol",
+      "group": "schedule",
+      "x": 75.57499999999999,
+      "y": 7.949999999999999,
+      "width": 68.85000000000001,
+      "height": 22.1,
+      "fontFamily": "Times New Roman",
+      "text": "1 − a",
+      "fontSize": 17,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "schedule.time",
+      "type": "text",
+      "role": "label",
+      "group": "schedule",
+      "x": 50.625,
+      "y": 151.25,
+      "width": 60.75000000000001,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "Epoch",
+      "fontSize": 15,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "criteria",
+      "type": "text",
+      "role": "label",
+      "group": "criteria",
+      "x": 164.4,
+      "y": 14.25,
+      "width": 97.2,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "Minimize",
+      "fontSize": 15,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "effect",
+      "type": "text",
+      "role": "label",
+      "group": "effect",
+      "x": 315.55,
+      "y": 14.25,
+      "width": 72.9,
+      "height": 19.5,
+      "fontFamily": "Arial",
+      "text": "Effect",
+      "fontSize": 15,
+      "fill": "#526D80",
+      "align": "center",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "id": "head0",
+      "type": "text",
+      "role": "symbol",
+      "group": "head0",
+      "x": 160.61,
+      "y": 47.65,
+      "width": 30.78,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "D₁",
+      "fontSize": 19,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "own0",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "own0",
+      "x": 200,
+      "y": 43,
+      "width": 39,
+      "height": 34,
+      "fill": "#E5EDF5",
+      "stroke": "#276CA8",
+      "strokeWidth": 1,
+      "radius": 4
+    },
+    {
+      "id": "own0.error",
+      "type": "text",
+      "role": "symbol",
+      "group": "own0",
+      "x": 204.42,
+      "y": 48.3,
+      "width": 29.160000000000004,
+      "height": 23.400000000000002,
+      "fontFamily": "Times New Roman",
+      "text": "r₁",
+      "fontSize": 18,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "sign0",
+      "type": "text",
+      "role": "label",
+      "group": "sign0",
+      "x": 238.35,
+      "y": 46.35,
+      "width": 27.3,
+      "height": 27.3,
+      "fontFamily": "Arial",
+      "text": "+",
+      "fontSize": 21,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "shared0",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "shared0",
+      "x": 265,
+      "y": 43,
+      "width": 34,
+      "height": 34,
+      "fill": "#F9EAE4",
+      "stroke": "#C9521C",
+      "strokeWidth": 1,
+      "radius": 4
+    },
+    {
+      "id": "shared0.r",
+      "type": "text",
+      "role": "symbol",
+      "group": "shared0",
+      "x": 269.65,
+      "y": 47.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "r",
+      "fontSize": 19,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "effect0",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "effect0",
+      "points": [
+        [
+          305,
+          60
+        ],
+        [
+          327,
+          60
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "change0",
+      "type": "text",
+      "role": "symbol",
+      "group": "change0",
+      "x": 332.0,
+      "y": 47.0,
+      "width": 26.0,
+      "height": 26.0,
+      "fontFamily": "Times New Roman",
+      "text": "r",
+      "fontSize": 20,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "direction0",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "direction0",
+      "points": [
+        [
+          368,
+          48
+        ],
+        [
+          368,
+          72
+        ]
+      ],
+      "stroke": "#276CA8",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 8
+    },
+    {
+      "id": "head1",
+      "type": "text",
+      "role": "symbol",
+      "group": "head1",
+      "x": 160.61,
+      "y": 109.65,
+      "width": 30.78,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "D₂",
+      "fontSize": 19,
+      "fill": "#087E78",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "own1",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "own1",
+      "x": 200,
+      "y": 105,
+      "width": 39,
+      "height": 34,
+      "fill": "#E5EDF5",
+      "stroke": "#276CA8",
+      "strokeWidth": 1,
+      "radius": 4
+    },
+    {
+      "id": "own1.error",
+      "type": "text",
+      "role": "symbol",
+      "group": "own1",
+      "x": 204.42,
+      "y": 110.3,
+      "width": 29.160000000000004,
+      "height": 23.400000000000002,
+      "fontFamily": "Times New Roman",
+      "text": "r₂",
+      "fontSize": 18,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "sign1",
+      "type": "text",
+      "role": "label",
+      "group": "sign1",
+      "x": 238.35,
+      "y": 108.35,
+      "width": 27.3,
+      "height": 27.3,
+      "fontFamily": "Arial",
+      "text": "−",
+      "fontSize": 21,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": true,
+      "italic": false
+    },
+    {
+      "id": "shared1",
+      "type": "rect",
+      "role": "data-mark",
+      "group": "shared1",
+      "x": 265,
+      "y": 105,
+      "width": 34,
+      "height": 34,
+      "fill": "#F9EAE4",
+      "stroke": "#C9521C",
+      "strokeWidth": 1,
+      "radius": 4
+    },
+    {
+      "id": "shared1.r",
+      "type": "text",
+      "role": "symbol",
+      "group": "shared1",
+      "x": 269.65,
+      "y": 109.65,
+      "width": 24.7,
+      "height": 24.7,
+      "fontFamily": "Times New Roman",
+      "text": "r",
+      "fontSize": 19,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "effect1",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "effect1",
+      "points": [
+        [
+          305,
+          122
+        ],
+        [
+          327,
+          122
+        ]
+      ],
+      "stroke": "#526D80",
+      "strokeWidth": 1.7,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 7
+    },
+    {
+      "id": "change1",
+      "type": "text",
+      "role": "symbol",
+      "group": "change1",
+      "x": 332.0,
+      "y": 109.0,
+      "width": 26.0,
+      "height": 26.0,
+      "fontFamily": "Times New Roman",
+      "text": "r",
+      "fontSize": 20,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "direction1",
+      "type": "polyline",
+      "role": "data-flow",
+      "group": "direction1",
+      "points": [
+        [
+          368,
+          134
+        ],
+        [
+          368,
+          110
+        ]
+      ],
+      "stroke": "#087E78",
+      "strokeWidth": 2.4,
+      "fill": "none",
+      "closed": false,
+      "endArrow": true,
+      "arrowLength": 8
+    },
+    {
+      "id": "own.weight",
+      "type": "text",
+      "role": "symbol",
+      "group": "own",
+      "x": 207.95,
+      "y": 143.95,
+      "width": 22.1,
+      "height": 22.1,
+      "fontFamily": "Times New Roman",
+      "text": "a",
+      "fontSize": 17,
+      "fill": "#276CA8",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    },
+    {
+      "id": "shared.weight",
+      "type": "text",
+      "role": "symbol",
+      "group": "shared",
+      "x": 247.575,
+      "y": 143.95,
+      "width": 68.85000000000001,
+      "height": 22.1,
+      "fontFamily": "Times New Roman",
+      "text": "1 − a",
+      "fontSize": 17,
+      "fill": "#C9521C",
+      "align": "center",
+      "bold": false,
+      "italic": true
+    }
+  ]
+}

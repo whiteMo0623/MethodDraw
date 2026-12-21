@@ -429,6 +429,8 @@ def edit(run, request_path, ident, root=ROOT):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--workspace', type=Path, default=ROOT,
+                        help='Project containing back_up/ when the skill is installed separately')
     commands=parser.add_subparsers(dest='command',required=True)
     p=commands.add_parser('init');p.add_argument('--run',type=Path,required=True);p.add_argument('--brief',type=Path,required=True)
     p=commands.add_parser('status');p.add_argument('--run',type=Path,required=True)
@@ -445,15 +447,25 @@ def main():
     p=commands.add_parser('edit');p.add_argument('--run',type=Path,required=True);p.add_argument('--request',type=Path,required=True);p.add_argument('--id',required=True)
     args=parser.parse_args()
     try:
-        local_run(args.run)
-        if args.command=='init': result=init(args.run,args.brief)
-        elif args.command=='status':result=status(args.run)
-        elif args.command=='add':result=add(args.run,args.id,args.role,args.path,args.slide,replaces=args.replaces)
-        elif args.command=='check':result=check(args.run,args.kind,args.evidence,args.verdict,paper_width_mm=args.paper_width_mm)
-        elif args.command=='approve':result=approve(args.run,args.id,args.user_evidence)
-        elif args.command=='validate-native':result=validate_native(args.run)
-        elif args.command=='selection-request':result=selection_request(args.run,args.name,args.shape_id,args.operation,args.output,allow_semantic_color=args.allow_semantic_color)
-        else:result=edit(args.run,args.request,args.id)
+        root = args.workspace.resolve()
+        run = local_run(args.run, root)
+        if args.command == 'init':
+            result = init(run, args.brief, root=root)
+        elif args.command == 'status':
+            result = status(run)
+        elif args.command == 'add':
+            result = add(run, args.id, args.role, args.path, args.slide, root=root, replaces=args.replaces)
+        elif args.command == 'check':
+            result = check(run, args.kind, args.evidence, args.verdict, root=root, paper_width_mm=args.paper_width_mm)
+        elif args.command == 'approve':
+            result = approve(run, args.id, args.user_evidence, root=root)
+        elif args.command == 'validate-native':
+            result = validate_native(run, root=root)
+        elif args.command == 'selection-request':
+            result = selection_request(run, args.name, args.shape_id, args.operation, args.output, root=root,
+                                       allow_semantic_color=args.allow_semantic_color)
+        else:
+            result = edit(run, args.request, args.id, root=root)
         print(json.dumps(result,ensure_ascii=False,indent=2))
     except (ValueError,OSError,KeyError,zipfile.BadZipFile,ET.ParseError) as error:
         parser.exit(2,f'Error: {error}\n')

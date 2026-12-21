@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300">
 <rect width="100%" height="100%" fill="white"/>
-<text xml:space="preserve" id="before.title" data-role="view-label" x="71.5" y="42.0" dominant-baseline="central" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#233848">Before</text>
-<rect id="before.grid" data-role="state-view" x="28" y="83" width="162" height="140" rx="8" fill="#F5F8FA" stroke="#BECED7" stroke-width="1.55"/>
-<rect id="before.row-1.col-1" data-role="state-cell" x="38" y="91" width="46" height="40" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="before.row-1.col-2" data-role="state-cell" x="86" y="91" width="46" height="40" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="before.row-1.col-3" data-role="state-cell" x="134" y="91" width="46" height="40" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="before.row-2.col-1" data-role="state-cell" x="38" y="133" width="46" height="40" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="before.row-2.col-2" data-role="state-cell" x="86" y="133" width="46" height="40" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="before.row-2.col-3" data-role="state-cell" x="134" y="133" width="46" height="40" rx="2" fill="#386D90" stroke="none" stroke-width="0"/>
-<rect id="before.row-3.col-1" data-role="state-cell" x="38" y="175" width="46" height="40" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="before.row-3.col-2" data-role="state-cell" x="86" y="175" width="46" height="40" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="before.row-3.col-3" data-role="state-cell" x="134" y="175" width="46" height="40" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="before.selected-column" data-role="matched-highlight" x="85" y="88" width="48" height="130" rx="4" fill="none" stroke="#C99565" stroke-width="2.4"/>
-<text xml:space="preserve" id="before.index-1" data-role="column-index" x="56.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#425B6D">1</text>
-<text xml:space="preserve" id="before.index-2" data-role="column-index" x="104.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#925525">2</text>
-<text xml:space="preserve" id="before.index-3" data-role="column-index" x="152.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#425B6D">3</text>
-<text xml:space="preserve" id="after.title" data-role="view-label" x="483.5" y="42.0" dominant-baseline="central" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#233848">After</text>
-<rect id="after.grid" data-role="state-view" x="430" y="83" width="162" height="140" rx="8" fill="#F5F8FA" stroke="#BECED7" stroke-width="1.55"/>
-<rect id="after.row-1.col-1" data-role="state-cell" x="440" y="91" width="46" height="40" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="after.row-1.col-2" data-role="state-cell" x="488" y="91" width="46" height="40" rx="2" fill="#C78757" stroke="none" stroke-width="0"/>
-<rect id="after.row-1.col-3" data-role="state-cell" x="536" y="91" width="46" height="40" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="after.row-2.col-1" data-role="state-cell" x="440" y="133" width="46" height="40" rx="2" fill="#6699BA" stroke="none" stroke-width="0"/>
-<rect id="after.row-2.col-2" data-role="state-cell" x="488" y="133" width="46" height="40" rx="2" fill="#DCB493" stroke="none" stroke-width="0"/>
-<rect id="after.row-2.col-3" data-role="state-cell" x="536" y="133" width="46" height="40" rx="2" fill="#386D90" stroke="none" stroke-width="0"/>
-<rect id="after.row-3.col-1" data-role="state-cell" x="440" y="175" width="46" height="40" rx="2" fill="#A1C4DC" stroke="none" stroke-width="0"/>
-<rect id="after.row-3.col-2" data-role="state-cell" x="488" y="175" width="46" height="40" rx="2" fill="#F5DCC6" stroke="none" stroke-width="0"/>
-<rect id="after.row-3.col-3" data-role="state-cell" x="536" y="175" width="46" height="40" rx="2" fill="#CEE2F0" stroke="none" stroke-width="0"/>
-<rect id="after.selected-column" data-role="matched-highlight" x="487" y="88" width="48" height="130" rx="4" fill="none" stroke="#C99565" stroke-width="2.4"/>
-<text xml:space="preserve" id="after.index-1" data-role="column-index" x="458.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#425B6D">1</text>
-<text xml:space="preserve" id="after.index-2" data-role="column-index" x="506.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="700" font-style="normal" fill="#925525">2</text>
-<text xml:space="preserve" id="after.index-3" data-role="column-index" x="554.0" y="247.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#425B6D">3</text>
-<rect id="candidate.column" data-role="candidate-view" x="299" y="31" width="22" height="64" rx="4" fill="#FFFFFF" stroke="#C99565" stroke-width="1.55"/>
-<rect id="candidate.row-1" data-role="state-cell" x="302" y="34" width="16" height="18" rx="1" fill="#C78757" stroke="none" stroke-width="0"/>
-<rect id="candidate.row-2" data-role="state-cell" x="302" y="54" width="16" height="18" rx="1" fill="#DCB493" stroke="none" stroke-width="0"/>
-<rect id="candidate.row-3" data-role="state-cell" x="302" y="74" width="16" height="18" rx="1" fill="#F5DCC6" stroke="none" stroke-width="0"/>
-<text xml:space="preserve" id="candidate.label" data-role="label" x="332" y="63.0" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#925525">Candidate</text>
-<rect id="operation.replace" data-role="module" x="250" y="128" width="120" height="50" rx="7" fill="#FAEDDC" stroke="#C99565" stroke-width="1.55"/>
-<text xml:space="preserve" id="operation.replace.label" data-role="module-label" x="269.0" y="153.0" dominant-baseline="central" font-family="Arial" font-size="21" font-weight="700" font-style="normal" fill="#925525">Replace</text>
-<polyline id="operation.original-to-replace" data-role="data-flow" points="190.000,153.000 250.000,153.000" fill="none" stroke="#425B6D" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="operation.original-to-replace--arrow" points="250.000,153.000 237.700,147.711 237.700,158.289" fill="#425B6D"/>
-<polyline id="operation.candidate-to-replace" data-role="data-flow" points="310.000,95.000 310.000,128.000" fill="none" stroke="#925525" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="operation.candidate-to-replace--arrow" points="310.000,128.000 315.289,115.700 304.711,115.700" fill="#925525"/>
-<polyline id="operation.replace-to-result" data-role="data-flow" points="370.000,153.000 430.000,153.000" fill="none" stroke="#925525" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon id="operation.replace-to-result--arrow" points="430.000,153.000 417.700,147.711 417.700,158.289" fill="#925525"/>
+<text xml:space="preserve" id="before.title" data-role="symbol" text-anchor="middle" x="90.675" y="36.849999999999994" dominant-baseline="central" font-family="Times New Roman" font-size="27.900000000000002" font-weight="400" font-style="italic" fill="#276CA8">X</text>
+<rect id="before.grid" data-role="matrix" x="13.950000000000001" y="75.60000000000001" width="153.45000000000002" height="153.45000000000002" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-1.col-1" data-role="data-mark" x="15.5" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#B7CEE2" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-2.col-1" data-role="data-mark" x="15.5" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#2B6FAA" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-3.col-1" data-role="data-mark" x="15.5" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#9EBDD8" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="before.index-1" data-role="label" text-anchor="middle" x="39.525000000000006" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="400" font-style="normal" fill="#526D80">1</text>
+<rect id="before.row-1.col-2" data-role="data-mark" x="66.65" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#C8DAE9" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-2.col-2" data-role="data-mark" x="66.65" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#7BA5CA" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-3.col-2" data-role="data-mark" x="66.65" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#3777AE" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="before.index-2" data-role="label" text-anchor="middle" x="90.675" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="700" font-style="normal" fill="#C9521C">2</text>
+<rect id="before.row-1.col-3" data-role="data-mark" x="117.8" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#82AACD" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-2.col-3" data-role="data-mark" x="117.8" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#4681B5" stroke="none" stroke-width="0.0"/>
+<rect id="before.row-3.col-3" data-role="data-mark" x="117.8" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#CEDEEB" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="before.index-3" data-role="label" text-anchor="middle" x="141.82500000000002" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="400" font-style="normal" fill="#526D80">3</text>
+<rect id="before.selected-column" data-role="correspondence" x="65.10000000000001" y="75.60000000000001" width="51.15" height="153.45000000000002" rx="0.0" fill="none" stroke="#C9521C" stroke-width="3.7199999999999998"/>
+<text xml:space="preserve" id="after.title" data-role="symbol" text-anchor="middle" x="529.325" y="36.849999999999994" dominant-baseline="central" font-family="Times New Roman" font-size="27.900000000000002" font-weight="400" font-style="italic" fill="#276CA8">X′</text>
+<rect id="after.grid" data-role="matrix" x="452.6" y="75.60000000000001" width="153.45000000000002" height="153.45000000000002" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-1.col-1" data-role="data-mark" x="454.15000000000003" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#B7CEE2" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-2.col-1" data-role="data-mark" x="454.15000000000003" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#2B6FAA" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-3.col-1" data-role="data-mark" x="454.15000000000003" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#9EBDD8" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="after.index-1" data-role="label" text-anchor="middle" x="478.175" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="400" font-style="normal" fill="#526D80">1</text>
+<rect id="after.row-1.col-2" data-role="data-mark" x="505.3" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#CB5A26" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-2.col-2" data-role="data-mark" x="505.3" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#EDC5B3" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-3.col-2" data-role="data-mark" x="505.3" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#DA8A66" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="after.index-2" data-role="label" text-anchor="middle" x="529.3249999999999" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="700" font-style="normal" fill="#C9521C">2</text>
+<rect id="after.row-1.col-3" data-role="data-mark" x="556.45" y="77.15" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#82AACD" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-2.col-3" data-role="data-mark" x="556.45" y="128.3" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#4681B5" stroke="none" stroke-width="0.0"/>
+<rect id="after.row-3.col-3" data-role="data-mark" x="556.45" y="179.45000000000002" width="48.050000000000004" height="48.050000000000004" rx="0.0" fill="#CEDEEB" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="after.index-3" data-role="label" text-anchor="middle" x="580.475" y="258.5" dominant-baseline="central" font-family="Arial" font-size="23.25" font-weight="400" font-style="normal" fill="#526D80">3</text>
+<rect id="after.selected-column" data-role="correspondence" x="503.75" y="75.60000000000001" width="51.15" height="153.45000000000002" rx="0.0" fill="none" stroke="#C9521C" stroke-width="3.7199999999999998"/>
+<rect id="candidate.column" data-role="vector" x="294.5" y="15.15" width="31.0" height="93.0" rx="0.0" fill="none" stroke="none" stroke-width="0.0"/>
+<rect id="candidate.row-1" data-role="data-mark" x="296.05" y="16.7" width="27.900000000000002" height="27.900000000000002" rx="0.0" fill="#CB5A26" stroke="none" stroke-width="0.0"/>
+<rect id="candidate.row-2" data-role="data-mark" x="296.05" y="47.7" width="27.900000000000002" height="27.900000000000002" rx="0.0" fill="#EDC5B3" stroke="none" stroke-width="0.0"/>
+<rect id="candidate.row-3" data-role="data-mark" x="296.05" y="78.7" width="27.900000000000002" height="27.900000000000002" rx="0.0" fill="#DA8A66" stroke="none" stroke-width="0.0"/>
+<text xml:space="preserve" id="candidate.label" data-role="symbol" text-anchor="middle" x="344.1" y="60.099999999999994" dominant-baseline="central" font-family="Times New Roman" font-size="27.900000000000002" font-weight="400" font-style="italic" fill="#C9521C">v</text>
+<rect id="operation.replace" data-role="module" x="243.35" y="128.3" width="133.3" height="48.050000000000004" rx="7.75" fill="#FAEEE8" stroke="#C9521C" stroke-width="2.0925000000000002"/>
+<text xml:space="preserve" id="operation.replace.label" data-role="label" text-anchor="middle" x="310.0" y="152.325" dominant-baseline="central" font-family="Arial" font-size="24.8" font-weight="400" font-style="normal" fill="#C9521C">Write 2</text>
+<polyline id="operation.original-to-replace" data-role="data-flow" points="167.400,152.325 243.350,152.325" fill="none" stroke="#193349" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="operation.original-to-replace--arrow" points="243.350,152.325 232.500,147.660 232.500,156.991" fill="#193349"/>
+<polyline id="operation.candidate-to-replace" data-role="data-flow" points="310.000,108.150 310.000,128.300" fill="none" stroke="#C9521C" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="operation.candidate-to-replace--arrow" points="310.000,128.300 313.999,119.000 306.001,119.000" fill="#C9521C"/>
+<polyline id="operation.replace-to-result" data-role="data-flow" points="376.650,152.325 452.600,152.325" fill="none" stroke="#193349" stroke-width="2.635" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="operation.replace-to-result--arrow" points="452.600,152.325 441.750,147.660 441.750,156.991" fill="#193349"/>
 </svg>

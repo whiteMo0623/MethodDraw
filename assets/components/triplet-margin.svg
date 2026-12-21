@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<text xml:space="preserve" id="labeld+" data-role="symbol" text-anchor="middle" x="31.0" y="49.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#087E78">d+</text>
+<polyline id="scaled+" data-role="trace" points="58.000,49.000 364.000,49.000" fill="none" stroke="#A9C2D2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="valued+" data-role="trace" points="58.000,49.000 165.100,49.000" fill="none" stroke="#087E78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="endd+" data-role="data-mark" cx="165.1" cy="49.0" rx="6.0" ry="6.0" fill="#087E78" stroke="#FFFFFF" stroke-width="1"/>
+<text xml:space="preserve" id="labeld−" data-role="symbol" text-anchor="middle" x="31.0" y="113.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#276CA8">d−</text>
+<polyline id="scaled−" data-role="trace" points="58.000,113.000 364.000,113.000" fill="none" stroke="#A9C2D2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="valued−" data-role="trace" points="58.000,113.000 217.120,113.000" fill="none" stroke="#276CA8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="endd−" data-role="data-mark" cx="217.12" cy="113.0" rx="6.0" ry="6.0" fill="#276CA8" stroke="#FFFFFF" stroke-width="1"/>
+<polyline id="margin" data-role="trace" points="165.100,39.000 165.100,31.000 275.260,31.000 275.260,39.000" fill="none" stroke="#7654AC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="margin.m" data-role="symbol" text-anchor="middle" x="220.18" y="16.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#7654AC">m</text>
+<polyline id="cutoff" data-role="trace" points="275.260,42.000 275.260,132.000" fill="none" stroke="#7654AC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<polyline id="margin.span" data-role="trace" points="165.100,49.000 275.260,49.000" fill="none" stroke="#7654AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<rect id="gap" data-role="penalty" x="217.12" y="86" width="58.139999999999986" height="17" rx="0" fill="#F2D4C6" stroke="none" stroke-width="0"/>
+<polyline id="gap.bracket" data-role="trace" points="217.120,125.000 217.120,134.000 275.260,134.000 275.260,125.000" fill="none" stroke="#C9521C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="penalty" data-role="label" text-anchor="middle" x="246.19" y="154.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="700" font-style="normal" fill="#C9521C">Loss  0.19</text>
+</svg>

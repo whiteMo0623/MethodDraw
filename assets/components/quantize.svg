@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<polyline id="axes" data-role="trace" points="12.000,13.000 12.000,164.000 163.000,164.000" fill="none" stroke="#A9C2D2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="distance0" data-role="trace" points="89.160,98.920 52.040,59.480" fill="none" stroke="#A9C2D2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<ellipse id="code0" data-role="data-mark" cx="52.04" cy="59.480000000000004" rx="10.0" ry="10.0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="code0.idx" data-role="label" text-anchor="middle" x="52.04" y="59.480000000000004" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">1</text>
+<text xml:space="preserve" id="row0" data-role="label" text-anchor="middle" x="193.0" y="29.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#276CA8">1</text>
+<rect id="row0.bg" data-role="data-mark" x="210" y="22" width="94" height="14" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="row0.d" data-role="data-mark" x="210" y="22" width="31.034239156132053" height="14" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<polyline id="distance1" data-role="trace" points="89.160,98.920 110.040,109.360" fill="none" stroke="#C9521C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse id="code1" data-role="data-mark" cx="110.03999999999999" cy="109.36" rx="10.0" ry="10.0" fill="#C9521C" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="code1.idx" data-role="label" text-anchor="middle" x="110.03999999999999" y="109.36" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">2</text>
+<text xml:space="preserve" id="row1" data-role="label" text-anchor="middle" x="193.0" y="68.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="700" font-style="normal" fill="#C9521C">2</text>
+<rect id="row1.bg" data-role="data-mark" x="210" y="61" width="94" height="14" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="row1.d" data-role="data-mark" x="210" y="61" width="13.37643450251224" height="14" rx="0" fill="#C9521C" stroke="none" stroke-width="0"/>
+<polyline id="distance2" data-role="trace" points="89.160,98.920 117.000,47.880" fill="none" stroke="#A9C2D2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<ellipse id="code2" data-role="data-mark" cx="117.0" cy="47.88000000000001" rx="10.0" ry="10.0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="code2.idx" data-role="label" text-anchor="middle" x="117.0" y="47.88000000000001" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">3</text>
+<text xml:space="preserve" id="row2" data-role="label" text-anchor="middle" x="193.0" y="107.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#276CA8">3</text>
+<rect id="row2.bg" data-role="data-mark" x="210" y="100" width="94" height="14" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="row2.d" data-role="data-mark" x="210" y="100" width="33.313684875738375" height="14" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<polyline id="distance3" data-role="trace" points="89.160,98.920 63.640,122.120" fill="none" stroke="#A9C2D2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<ellipse id="code3" data-role="data-mark" cx="63.64" cy="122.12" rx="10.0" ry="10.0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="code3.idx" data-role="label" text-anchor="middle" x="63.64" y="122.12" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">4</text>
+<text xml:space="preserve" id="row3" data-role="label" text-anchor="middle" x="193.0" y="146.0" dominant-baseline="central" font-family="Arial" font-size="15" font-weight="400" font-style="normal" fill="#276CA8">4</text>
+<rect id="row3.bg" data-role="data-mark" x="210" y="139" width="94" height="14" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="row3.d" data-role="data-mark" x="210" y="139" width="19.762368279130918" height="14" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<polygon id="query" data-role="trace" points="89.160,92.920 95.160,98.920 89.160,104.920 83.160,98.920" fill="#193349" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="choice" data-role="correspondence" x="180" y="54" width="126" height="28" rx="4" fill="none" stroke="#C9521C" stroke-width="1.8"/>
+<polyline id="argmin" data-role="data-flow" points="308.000,68.000 322.000,68.000 322.000,90.000 343.000,90.000" fill="none" stroke="#C9521C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="argmin--arrow" points="343.000,90.000 336.000,86.990 336.000,93.010" fill="#C9521C"/>
+<rect id="index" data-role="module" x="347.5" y="69.0" width="41" height="42" rx="5" fill="#FAEEE8" stroke="#C9521C" stroke-width="1.35"/>
+<text xml:space="preserve" id="index.label" data-role="label" text-anchor="middle" x="368.0" y="90.0" dominant-baseline="central" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#C9521C">2</text>
+</svg>

@@ -4,7 +4,9 @@
 
 ## 方法框架图快速开始
 
-先依据方法和参考确定核心结构的展开、模块层级和区域比例，组织全图紧凑饱满的草图。让各区域边界贴合内容，保留必要的局部间距；画布可调整时收紧闲置面积，固定尺寸时在约束内重排。以论文图宽确认内部结构与标签可辨，再进入正式绘制。 [高密度构图原则](../references/art-direction.md#全图紧凑饱满)
+先确认论文图宽与读图问题。打开[相关参考图](../references/visual-style.md)，从方法中找出值得放大的对象及关键关系，在草图里试排主线、交互与必要标签。存在多种合理读法时，用同宽草图比较取舍。 [空间与节奏](../references/art-direction.md#空间与节奏)
+
+准备展示核心公式时，先找一个能追踪的例子。可以从[视觉索引](../assets/visual-index.png)找相应的计算关系，使用[可编辑组件或基础图元](../assets/README.md#可编辑组件)展示输入、变换和结果。核对用图形代替的长式是否仍保留关键条件、符号和运算方向。辅助损失直接放在约束对象旁。 [公式的图形表达](../references/visual-math.md)
 
 用原生 PowerPoint 对象制作第一份可编辑 `.pptx` 草稿，并在当前 PPTX 中迭代。给文字、数据单元、模块、箭头和连线分别命名。例如用两个对齐的矩形条表现选择前后，用简短索引对应同一个成员。可直接在 PPTX 中绘制，也可用下方导出器从场景构建。已有用户编辑的 `.pptx` 时，从该版本继续修改。 [版面草图](../references/art-direction.md#先做版面草图) · [局部编辑](../references/local-editing.md)
 
@@ -38,17 +40,31 @@ python3 "$methoddraw_dir/tests/verify_native_roundtrip.py" "$run_dir/output/over
 
 Agent 可以调用环境中现成的原生 PPTX 工具，也可以用 [PptxGenJS](https://gitbrent.github.io/PptxGenJS/) 创建独立的文字、形状和连接线，并用可用的 PowerPoint 或 LibreOffice 渲染复核。上面的场景导出器使用 Codex presentations 运行时。
 
-单独导出内置示例场景时，导出器用同目录的同名示例 PPTX 核对字族和沿用的字号。新场景沿用参考稿的多种字体时，传入 `--font-reference path/to/reference.pptx`（也支持 PDF），导出器会核对参考文件中的实际字体。单字体场景可直接导出。
+单独导出内置示例场景时，导出器用同目录的同名示例 PPTX 核对字族和沿用的字号。本地导出器对多字族场景要求字体参考文件。新场景使用多种字体时，传入 `--font-reference path/to/reference.pptx`（也支持 PDF），导出器会核对参考文件中的实际字体。单字体场景可直接导出。沿用组件库的 Arial 与 Times New Roman 时可传 `--font-reference assets/visual-library.pptx`。新场景转 PPTX 时，导出器按本地校验要求把计算字号对齐到 0.5 pt，写入对象表 `font_size_pt`。原场景与 SVG 的字号保持不变。单独重建自带原稿的内置范例时保留参考字号。
 
 可重复传入 `--scene` 导出相同画布尺寸的多页场景。`verify_native_roundtrip.py` 逐一检查场景与 PPTX 的原生形状和文字对应关系，适用于全部由原生图元构成的导出。用户明确要求保留原始位图时，将其作为独立、可替换的图片对象，并在 `inspect-pptx` 的结果中核对这部分对应的 `pic` 对象。将 `*.object-map.json` 和对应版本的场景、PPTX 一起留在运行目录中。构建目录默认是 `back_up/build`。
 
 用实际 PPTX 的渲染按论文图宽复核，例如 LaTeX 图所在位置的 `\columnwidth` 或 `\textwidth`。宽度未知时记录试排宽度。需要 PPTX 页面宽度等于论文成品宽度时，按 `图宽(mm) / 25.4 × 96` 设置场景画布宽度，并等比调整画布、坐标和图元尺寸。用目标编辑器打开实际 PPTX，核对字体、数学符号和间距，在副本中抽查文字、图元和线条可分别编辑。 [成品图复核](../references/art-direction.md#成品图复核)
 
-同时检查全图空间利用和局部可读性：对大块闲置区域核对是否遗漏核心结构，再收拢模块或调整允许变动的画布；对拥挤处调整内部布局和线路。记录科学表达、结构展开与视觉完成度的证据，修改后复核实际新渲染。
-
-去说明复核可在 `back_up/` 下复制当前 PPTX，仅从副本移除标题和解释句，保留状态标记、数据文字、变量、单位和算子。以相同图宽检查核心机制能否沿图元读出。
-
 导出器默认查找 Codex 本机缓存。其他环境可设置 `RUNTIME_NODE_MODULES`、`RUNTIME_NODE`、`RUNTIME_PYTHON` 和 `PRESENTATIONS_SKILL_DIR`。
+
+## 同宽审图
+
+有 Codex 本地运行时（`@oai/artifact-tool`、`sharp`）时，下面的命令可单独审阅一页已保存的 PPTX，适用于直接绘制和场景导出。把图宽换成实际值，使用新的审图目录。`--reference` 为可选的参考图像路径。独立安装时从绘图项目运行，给脚本及内置参考加上技能路径。
+
+```sh
+run_dir=back_up/runs/role-guided-search-v1
+node scripts/review_render.mjs --pptx "$run_dir/output/overview.pptx" \
+  --slide 1 --paper-width-mm 180 --reference examples/paper-method/method.png \
+  --output-dir "$run_dir/review-v1"
+```
+
+- 打开 `thumbnail.png` 与 `reference-thumb.png`，同为 400 像素宽。看第一眼读到的科学关系，检查标题和容器是否抢去注意力。
+- 对照 `paper.png` 与 `reference.png`，两者按 96 DPI 和给定图宽换算，保持原有比例。请用画面贴边的参考图，工具保留输入图片的留白。屏幕预览不保证真实物理尺寸。
+- `gray.png` 帮助判断明度层次。`structure.png` 在内存副本中隐藏含连续三个拉丁字母或两个汉字的文本形状，可能误隐藏变量、保留短标题。可用 `review.json` 中的名单核对，按需在副本中手动遮盖。
+- `render.png` 用于放大审阅。`review.json` 记录输入指纹、页码和试排尺寸。工具仅生成诊断视图，需亲自查看并按[复核标准](../references/art-direction.md#成品图复核)判断。改动后重新渲染并核对同一处。
+
+审图引擎对某些自定义曲线的虚线、字体和主题效果与目标编辑器存在差异。若线型用来区分信息流，核对实际导出，在可用的目标编辑器中再查一次。无此运行时可在目标编辑器渲染实际文件，按相同宽度对照，必要时在副本中隐藏说明文字或查看灰度效果。记录已检查的图面证据与尚未验证的部分。
 
 ## 按需导出 SVG
 

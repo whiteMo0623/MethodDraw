@@ -12,6 +12,22 @@ from tempfile import TemporaryDirectory
 from selection_edit import EditError, check_bounds, number, parse_json, validate_scene
 
 
+def transform_object(original, x, y, scale):
+    """Scale a copy, including both explicit and automatically sized arrowheads."""
+    obj = deepcopy(original)
+    if obj["type"] == "polyline":
+        if obj.get("endArrow"):
+            obj["arrowLength"] = obj.get("arrowLength", 10 + obj.get("strokeWidth", 0)) * scale
+        obj["points"] = [[x + px * scale, y + py * scale] for px, py in obj["points"]]
+    else:
+        obj["x"] = x + obj["x"] * scale
+        obj["y"] = y + obj["y"] * scale
+    for field in ("width", "height", "fontSize", "strokeWidth", "radius"):
+        if field in obj:
+            obj[field] *= scale
+    return obj
+
+
 def place_component(scene, component, prefix, x, y, width):
     existing = validate_scene(scene)
     originals = validate_scene(component)
@@ -33,23 +49,18 @@ def place_component(scene, component, prefix, x, y, width):
         raise EditError("Object IDs already exist for this prefix")
     result = deepcopy(scene)
     for original in originals.values():
-        obj = deepcopy(original)
+        obj = transform_object(original, x, y, scale)
         obj["id"] = names[obj["id"]]
         group = obj.get("group")
         obj["group"] = f"{prefix}.{group}" if group else prefix
         if obj["type"] == "polyline":
-            obj["points"] = [[x + px * scale, y + py * scale] for px, py in obj["points"]]
             for endpoint in ("source", "target"):
                 if endpoint in obj:
                     obj[endpoint] = names[obj[endpoint]]
-        else:
-            obj["x"] = x + obj["x"] * scale
-            obj["y"] = y + obj["y"] * scale
-        for field in ("width", "height", "fontSize", "strokeWidth", "radius"):
-            if field in obj:
-                obj[field] *= scale
         check_bounds(obj, scene["width"], scene["height"])
         result["objects"].append(obj)
+    for note in component.get("scientific_notes", []):
+        result.setdefault("scientific_notes", []).append(f"{prefix} · {note}")
     validate_scene(result)
     return result
 

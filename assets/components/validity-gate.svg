@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="mask0.p0" data-role="data-mark" x="73" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p1" data-role="data-mark" x="85" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p2" data-role="data-mark" x="97" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p3" data-role="data-mark" x="109" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p4" data-role="data-mark" x="73" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p5" data-role="data-mark" x="85" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p6" data-role="data-mark" x="97" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p7" data-role="data-mark" x="109" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p8" data-role="data-mark" x="73" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p9" data-role="data-mark" x="85" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p10" data-role="data-mark" x="97" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p11" data-role="data-mark" x="109" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p12" data-role="data-mark" x="73" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p13" data-role="data-mark" x="85" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p14" data-role="data-mark" x="97" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask0.p15" data-role="data-mark" x="109" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="learned0.track" data-role="data-mark" x="66" y="79" width="62" height="10" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="learned0.amount" data-role="data-mark" x="66" y="79" width="49.6" height="10" rx="0" fill="#7654AC" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="gate0" data-role="label" text-anchor="middle" x="97.0" y="114.0" dominant-baseline="central" font-family="Arial" font-size="17" font-weight="700" font-style="normal" fill="#C9521C">0.8</text>
+<rect id="blend0.rgb" data-role="data-mark" x="63" y="136" width="13.599999999999998" height="22" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="blend0.depth" data-role="data-mark" x="76.6" y="136" width="54.400000000000006" height="22" rx="0" fill="#42B7A0" stroke="none" stroke-width="0"/>
+<polyline id="mix0.base" data-role="trace" points="63.000,163.000 131.000,163.000" fill="none" stroke="#A9C2D2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="mask1.p0" data-role="data-mark" x="157" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p1" data-role="data-mark" x="169" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p2" data-role="data-mark" x="181" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p3" data-role="data-mark" x="193" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p4" data-role="data-mark" x="157" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p5" data-role="data-mark" x="169" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p6" data-role="data-mark" x="181" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p7" data-role="data-mark" x="193" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p8" data-role="data-mark" x="157" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p9" data-role="data-mark" x="169" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p10" data-role="data-mark" x="181" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p11" data-role="data-mark" x="193" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p12" data-role="data-mark" x="157" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p13" data-role="data-mark" x="169" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p14" data-role="data-mark" x="181" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask1.p15" data-role="data-mark" x="193" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="learned1.track" data-role="data-mark" x="150" y="79" width="62" height="10" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="learned1.amount" data-role="data-mark" x="150" y="79" width="12.4" height="10" rx="0" fill="#7654AC" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="gate1" data-role="label" text-anchor="middle" x="181.0" y="114.0" dominant-baseline="central" font-family="Arial" font-size="17" font-weight="700" font-style="normal" fill="#C9521C">0.2</text>
+<rect id="blend1.rgb" data-role="data-mark" x="147" y="136" width="54.400000000000006" height="22" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="blend1.depth" data-role="data-mark" x="201.4" y="136" width="13.600000000000001" height="22" rx="0" fill="#42B7A0" stroke="none" stroke-width="0"/>
+<polyline id="mix1.base" data-role="trace" points="147.000,163.000 215.000,163.000" fill="none" stroke="#A9C2D2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="mask2.p0" data-role="data-mark" x="241" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p1" data-role="data-mark" x="253" y="7" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p2" data-role="data-mark" x="265" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p3" data-role="data-mark" x="277" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p4" data-role="data-mark" x="241" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p5" data-role="data-mark" x="253" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p6" data-role="data-mark" x="265" y="19" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p7" data-role="data-mark" x="277" y="19" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p8" data-role="data-mark" x="241" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p9" data-role="data-mark" x="253" y="31" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p10" data-role="data-mark" x="265" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p11" data-role="data-mark" x="277" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p12" data-role="data-mark" x="241" y="43" width="11" height="11" rx="0" fill="#F8B451" stroke="none" stroke-width="0"/>
+<rect id="mask2.p13" data-role="data-mark" x="253" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p14" data-role="data-mark" x="265" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask2.p15" data-role="data-mark" x="277" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="learned2.track" data-role="data-mark" x="234" y="79" width="62" height="10" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="learned2.amount" data-role="data-mark" x="234" y="79" width="49.6" height="10" rx="0" fill="#7654AC" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="gate2" data-role="label" text-anchor="middle" x="265.0" y="114.0" dominant-baseline="central" font-family="Arial" font-size="17" font-weight="700" font-style="normal" fill="#C9521C">0.4</text>
+<rect id="blend2.rgb" data-role="data-mark" x="231" y="136" width="40.8" height="22" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="blend2.depth" data-role="data-mark" x="271.8" y="136" width="27.200000000000003" height="22" rx="0" fill="#42B7A0" stroke="none" stroke-width="0"/>
+<polyline id="mix2.base" data-role="trace" points="231.000,163.000 299.000,163.000" fill="none" stroke="#A9C2D2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="mask3.p0" data-role="data-mark" x="325" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p1" data-role="data-mark" x="337" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p2" data-role="data-mark" x="349" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p3" data-role="data-mark" x="361" y="7" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p4" data-role="data-mark" x="325" y="19" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p5" data-role="data-mark" x="337" y="19" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p6" data-role="data-mark" x="349" y="19" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p7" data-role="data-mark" x="361" y="19" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p8" data-role="data-mark" x="325" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p9" data-role="data-mark" x="337" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p10" data-role="data-mark" x="349" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p11" data-role="data-mark" x="361" y="31" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p12" data-role="data-mark" x="325" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p13" data-role="data-mark" x="337" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p14" data-role="data-mark" x="349" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="mask3.p15" data-role="data-mark" x="361" y="43" width="11" height="11" rx="0" fill="#193349" stroke="none" stroke-width="0"/>
+<rect id="learned3.track" data-role="data-mark" x="318" y="79" width="62" height="10" rx="0" fill="#EFF5F9" stroke="none" stroke-width="0"/>
+<rect id="learned3.amount" data-role="data-mark" x="318" y="79" width="49.6" height="10" rx="0" fill="#7654AC" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="gate3" data-role="label" text-anchor="middle" x="349.0" y="114.0" dominant-baseline="central" font-family="Arial" font-size="17" font-weight="700" font-style="normal" fill="#C9521C">0</text>
+<rect id="blend3.rgb" data-role="data-mark" x="315" y="136" width="68.0" height="22" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<polyline id="mix3.base" data-role="trace" points="315.000,163.000 383.000,163.000" fill="none" stroke="#A9C2D2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="key.mask" data-role="symbol" text-anchor="middle" x="31.0" y="32.0" dominant-baseline="central" font-family="Times New Roman" font-size="17" font-weight="400" font-style="italic" fill="#193349">M</text>
+<text xml:space="preserve" id="key.gate" data-role="symbol" text-anchor="middle" x="31.0" y="83.0" dominant-baseline="central" font-family="Times New Roman" font-size="17" font-weight="400" font-style="italic" fill="#7654AC">q</text>
+<text xml:space="preserve" id="key.a" data-role="symbol" text-anchor="middle" x="31.0" y="114.0" dominant-baseline="central" font-family="Times New Roman" font-size="17" font-weight="400" font-style="italic" fill="#C9521C">m × q</text>
+<text xml:space="preserve" id="key.mix" data-role="symbol" text-anchor="middle" x="31.0" y="147.0" dominant-baseline="central" font-family="Times New Roman" font-size="17" font-weight="400" font-style="italic" fill="#087E78">f</text>
+</svg>

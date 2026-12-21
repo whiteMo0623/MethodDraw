@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<polyline id="graph.context0" data-role="trace" points="49.000,33.000 25.000,108.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context1" data-role="trace" points="49.000,33.000 135.000,20.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context2" data-role="trace" points="49.000,33.000 16.000,62.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context3" data-role="trace" points="127.000,58.000 135.000,20.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context4" data-role="trace" points="127.000,58.000 159.000,122.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context5" data-role="trace" points="87.000,145.000 25.000,108.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context6" data-role="trace" points="87.000,145.000 159.000,122.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.context7" data-role="trace" points="25.000,108.000 16.000,62.000" fill="none" stroke="#A9C2D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="graph.edge0" data-role="data-flow" points="49.000,33.000 72.201,74.762" fill="none" stroke="#276CA8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="graph.edge0--arrow" points="72.201,74.762 71.433,67.181 66.170,70.104" fill="#276CA8"/>
+<ellipse id="graph.node0" data-role="data-mark" cx="49.0" cy="33.0" rx="11.0" ry="11.0" fill="#276CA8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text xml:space="preserve" id="graph.id0" data-role="label" text-anchor="middle" x="49.0" y="33.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">1</text>
+<polyline id="graph.edge1" data-role="data-flow" points="127.000,58.000 90.983,79.760" fill="none" stroke="#087E78" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="graph.edge1--arrow" points="90.983,79.760 98.531,78.717 95.418,73.564" fill="#087E78"/>
+<ellipse id="graph.node1" data-role="data-mark" cx="127.0" cy="58.0" rx="11.0" ry="11.0" fill="#087E78" stroke="#FFFFFF" stroke-width="1.5"/>
+<text xml:space="preserve" id="graph.id1" data-role="label" text-anchor="middle" x="127.0" y="58.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">2</text>
+<polyline id="graph.edge2" data-role="data-flow" points="87.000,145.000 80.913,100.869" fill="none" stroke="#7654AC" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="graph.edge2--arrow" points="80.913,100.869 78.888,108.214 84.851,107.392" fill="#7654AC"/>
+<ellipse id="graph.node2" data-role="data-mark" cx="87.0" cy="145.0" rx="11.0" ry="11.0" fill="#7654AC" stroke="#FFFFFF" stroke-width="1.5"/>
+<text xml:space="preserve" id="graph.id2" data-role="label" text-anchor="middle" x="87.0" y="145.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">3</text>
+<ellipse id="graph.node3" data-role="data-mark" cx="25.0" cy="108.0" rx="6.0" ry="6.0" fill="#EFF5F9" stroke="#A9C2D2" stroke-width="1.5"/>
+<ellipse id="graph.node4" data-role="data-mark" cx="159.0" cy="122.0" rx="6.0" ry="6.0" fill="#EFF5F9" stroke="#A9C2D2" stroke-width="1.5"/>
+<ellipse id="graph.node5" data-role="data-mark" cx="135.0" cy="20.0" rx="6.0" ry="6.0" fill="#EFF5F9" stroke="#A9C2D2" stroke-width="1.5"/>
+<ellipse id="graph.node6" data-role="data-mark" cx="16.0" cy="62.0" rx="6.0" ry="6.0" fill="#EFF5F9" stroke="#A9C2D2" stroke-width="1.5"/>
+<ellipse id="graph.target" data-role="data-mark" cx="79.0" cy="87.0" rx="11.0" ry="11.0" fill="#F5E0D6" stroke="#C9521C" stroke-width="2.4"/>
+<ellipse id="input0.key" data-role="data-mark" cx="193.0" cy="40.0" rx="11.0" ry="11.0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="input0.id" data-role="label" text-anchor="middle" x="193.0" y="40.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">1</text>
+<rect id="input0.channels.r0.c0" data-role="cell" x="211.7" y="30.7" width="18.6" height="18.6" rx="0" fill="#4E87B8" stroke="none" stroke-width="0"/>
+<rect id="input0.channels.r0.c1" data-role="cell" x="231.7" y="30.7" width="18.6" height="18.6" rx="0" fill="#BAD0E3" stroke="none" stroke-width="0"/>
+<rect id="input0.channels.r0.c2" data-role="cell" x="251.7" y="30.7" width="18.6" height="18.6" rx="0" fill="#89AFD0" stroke="none" stroke-width="0"/>
+<polyline id="reduce.in0" data-role="data-flow" points="275.000,40.000 294.000,40.000 310.000,78.000" fill="none" stroke="#526D80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="reduce.in0--arrow" points="310.000,78.000 310.058,70.381 304.509,72.717" fill="#526D80"/>
+<ellipse id="input1.key" data-role="data-mark" cx="193.0" cy="90.0" rx="11.0" ry="11.0" fill="#087E78" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="input1.id" data-role="label" text-anchor="middle" x="193.0" y="90.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">2</text>
+<rect id="input1.channels.r0.c0" data-role="cell" x="211.7" y="80.7" width="18.6" height="18.6" rx="0" fill="#A5D0CE" stroke="none" stroke-width="0"/>
+<rect id="input1.channels.r0.c1" data-role="cell" x="231.7" y="80.7" width="18.6" height="18.6" rx="0" fill="#13847E" stroke="none" stroke-width="0"/>
+<rect id="input1.channels.r0.c2" data-role="cell" x="251.7" y="80.7" width="18.6" height="18.6" rx="0" fill="#D2E8E7" stroke="none" stroke-width="0"/>
+<polyline id="reduce.in1" data-role="data-flow" points="275.000,90.000 294.000,90.000 310.000,90.000" fill="none" stroke="#526D80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="reduce.in1--arrow" points="310.000,90.000 303.000,86.990 303.000,93.010" fill="#526D80"/>
+<ellipse id="input2.key" data-role="data-mark" cx="193.0" cy="140.0" rx="11.0" ry="11.0" fill="#7654AC" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="input2.id" data-role="label" text-anchor="middle" x="193.0" y="140.0" dominant-baseline="central" font-family="Arial" font-size="14" font-weight="700" font-style="normal" fill="#FFFFFF">3</text>
+<rect id="input2.channels.r0.c0" data-role="cell" x="211.7" y="130.7" width="18.6" height="18.6" rx="0" fill="#AE9ACE" stroke="none" stroke-width="0"/>
+<rect id="input2.channels.r0.c1" data-role="cell" x="231.7" y="130.7" width="18.6" height="18.6" rx="0" fill="#E6E0F0" stroke="none" stroke-width="0"/>
+<rect id="input2.channels.r0.c2" data-role="cell" x="251.7" y="130.7" width="18.6" height="18.6" rx="0" fill="#8264B4" stroke="none" stroke-width="0"/>
+<polyline id="reduce.in2" data-role="data-flow" points="275.000,140.000 294.000,140.000 310.000,102.000" fill="none" stroke="#526D80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="reduce.in2--arrow" points="310.000,102.000 304.509,107.283 310.058,109.619" fill="#526D80"/>
+<ellipse id="reduce" data-role="operator" cx="311.0" cy="90.0" rx="13.0" ry="13.0" fill="#FFFFFF" stroke="#C9521C" stroke-width="1.6"/>
+<text xml:space="preserve" id="reduce.symbol" data-role="label" text-anchor="middle" x="311.0" y="90.0" dominant-baseline="central" font-family="Arial" font-size="17.939999999999998" font-weight="700" font-style="normal" fill="#C9521C">μ</text>
+<polyline id="mean.out" data-role="data-flow" points="324.000,90.000 337.000,90.000" fill="none" stroke="#C9521C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="mean.out--arrow" points="337.000,90.000 330.000,86.990 330.000,93.010" fill="#C9521C"/>
+<rect id="mean.r0.c0" data-role="cell" x="340.7" y="81.7" width="16.6" height="16.6" rx="0" fill="#DF9979" stroke="none" stroke-width="0"/>
+<rect id="mean.r0.c1" data-role="cell" x="358.7" y="81.7" width="16.6" height="16.6" rx="0" fill="#E5AB91" stroke="none" stroke-width="0"/>
+<rect id="mean.r0.c2" data-role="cell" x="376.7" y="81.7" width="16.6" height="16.6" rx="0" fill="#E2A183" stroke="none" stroke-width="0"/>
+</svg>

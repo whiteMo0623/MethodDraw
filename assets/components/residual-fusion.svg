@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+<rect width="100%" height="100%" fill="white"/>
+<rect id="r.r0.c0" data-role="cell" x="28.7" y="18.7" width="16.6" height="16.6" rx="0" fill="#B1CADF" stroke="none" stroke-width="0"/>
+<rect id="r.r0.c1" data-role="cell" x="46.7" y="18.7" width="16.6" height="16.6" rx="0" fill="#4A84B6" stroke="none" stroke-width="0"/>
+<rect id="r.r0.c2" data-role="cell" x="64.7" y="18.7" width="16.6" height="16.6" rx="0" fill="#89AFD0" stroke="none" stroke-width="0"/>
+<rect id="r.r0.c3" data-role="cell" x="82.7" y="18.7" width="16.6" height="16.6" rx="0" fill="#CEDEEB" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="r.label" data-role="symbol" text-anchor="middle" x="13.0" y="27.0" dominant-baseline="central" font-family="Times New Roman" font-size="19" font-weight="400" font-style="italic" fill="#276CA8">r</text>
+<rect id="d.r0.c0" data-role="cell" x="28.7" y="117.7" width="16.6" height="16.6" rx="0" fill="#1E8A84" stroke="none" stroke-width="0"/>
+<rect id="d.r0.c1" data-role="cell" x="46.7" y="117.7" width="16.6" height="16.6" rx="0" fill="#9FCDCA" stroke="none" stroke-width="0"/>
+<rect id="d.r0.c2" data-role="cell" x="64.7" y="117.7" width="16.6" height="16.6" rx="0" fill="#D2E8E7" stroke="none" stroke-width="0"/>
+<rect id="d.r0.c3" data-role="cell" x="82.7" y="117.7" width="16.6" height="16.6" rx="0" fill="#57A7A3" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="d.label" data-role="symbol" text-anchor="middle" x="13.0" y="126.0" dominant-baseline="central" font-family="Times New Roman" font-size="19" font-weight="400" font-style="italic" fill="#087E78">d</text>
+<polyline id="rgb.trunk" data-role="trace" points="101.000,27.000 322.000,27.000 322.000,81.000" fill="none" stroke="#276CA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="rgb.trunk--arrow" points="322.000,81.000 325.010,74.000 318.990,74.000" fill="#276CA8"/>
+<ellipse id="rgb.fork" data-role="data-mark" cx="127.0" cy="27.0" rx="3.0" ry="3.0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<polyline id="rgb.negative" data-role="data-flow" points="127.000,27.000 127.000,114.000" fill="none" stroke="#276CA8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="rgb.negative--arrow" points="127.000,114.000 130.010,107.000 123.990,107.000" fill="#276CA8"/>
+<polyline id="depth.positive" data-role="data-flow" points="101.000,126.000 115.000,126.000" fill="none" stroke="#087E78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="depth.positive--arrow" points="115.000,126.000 108.000,122.990 108.000,129.010" fill="#087E78"/>
+<ellipse id="difference" data-role="operator" cx="127.0" cy="126.0" rx="11.0" ry="11.0" fill="#FFFFFF" stroke="#193349" stroke-width="1.6"/>
+<polyline id="difference.bar" data-role="trace" points="121.060,126.000 132.940,126.000" fill="none" stroke="#193349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text xml:space="preserve" id="difference.name" data-role="symbol" text-anchor="middle" x="194.0" y="77.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#193349">d − r</text>
+<polyline id="difference.axis" data-role="trace" points="151.000,126.000 237.000,126.000" fill="none" stroke="#526D80" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="difference.c0" data-role="data-mark" x="155" y="100.8" width="14" height="25.200000000000003" rx="0" fill="#087E78" stroke="none" stroke-width="0"/>
+<rect id="difference.c1" data-role="data-mark" x="175" y="126" width="14" height="20.58" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="difference.c2" data-role="data-mark" x="195" y="126" width="14" height="16.8" rx="0" fill="#276CA8" stroke="none" stroke-width="0"/>
+<rect id="difference.c3" data-role="data-mark" x="215" y="105.0" width="14" height="21.0" rx="0" fill="#087E78" stroke="none" stroke-width="0"/>
+<polyline id="difference.out" data-role="data-flow" points="138.000,126.000 150.000,126.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="difference.out--arrow" points="150.000,126.000 145.000,123.850 145.000,128.150" fill="#193349"/>
+<polyline id="multiply.in" data-role="data-flow" points="237.000,126.000 258.000,126.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="multiply.in--arrow" points="258.000,126.000 251.000,122.990 251.000,129.010" fill="#193349"/>
+<ellipse id="multiply" data-role="operator" cx="270.0" cy="126.0" rx="11.0" ry="11.0" fill="#FFFFFF" stroke="#C9521C" stroke-width="1.6"/>
+<polyline id="multiply.arm0" data-role="trace" points="265.248,130.752 274.752,121.248" fill="none" stroke="#C9521C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="multiply.arm1" data-role="trace" points="265.248,121.248 274.752,130.752" fill="none" stroke="#C9521C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="gate" data-role="module" x="238.0" y="50.5" width="64" height="27" rx="5" fill="#FAEEE8" stroke="#C9521C" stroke-width="1.35"/>
+<text xml:space="preserve" id="gate.label" data-role="label" text-anchor="middle" x="270.0" y="64.0" dominant-baseline="central" font-family="Arial" font-size="16" font-weight="400" font-style="normal" fill="#C9521C">0.65</text>
+<text xml:space="preserve" id="gate.symbol" data-role="symbol" text-anchor="middle" x="221.0" y="54.0" dominant-baseline="central" font-family="Times New Roman" font-size="18" font-weight="400" font-style="italic" fill="#C9521C">a</text>
+<polyline id="multiply.gate" data-role="data-flow" points="270.000,78.000 270.000,114.000" fill="none" stroke="#C9521C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="multiply.gate--arrow" points="270.000,114.000 273.010,107.000 266.990,107.000" fill="#C9521C"/>
+<polyline id="correction" data-role="data-flow" points="282.000,126.000 322.000,126.000 322.000,105.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="correction--arrow" points="322.000,105.000 318.990,112.000 325.010,112.000" fill="#193349"/>
+<ellipse id="add" data-role="operator" cx="322.0" cy="93.0" rx="11.0" ry="11.0" fill="#FFFFFF" stroke="#193349" stroke-width="1.6"/>
+<polyline id="add.bar" data-role="trace" points="316.060,93.000 327.940,93.000" fill="none" stroke="#193349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="add.stem" data-role="trace" points="322.000,87.060 322.000,98.940" fill="none" stroke="#193349" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="fusion" data-role="data-flow" points="334.000,93.000 364.000,93.000" fill="none" stroke="#193349" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="fusion--arrow" points="364.000,93.000 357.000,89.990 357.000,96.010" fill="#193349"/>
+<rect id="f.r0.c0" data-role="cell" x="369.7" y="57.7" width="16.6" height="16.6" rx="0" fill="#9D84C3" stroke="none" stroke-width="0"/>
+<rect id="f.r1.c0" data-role="cell" x="369.7" y="75.7" width="16.6" height="16.6" rx="0" fill="#B4A2D2" stroke="none" stroke-width="0"/>
+<rect id="f.r2.c0" data-role="cell" x="369.7" y="93.7" width="16.6" height="16.6" rx="0" fill="#D5CAE5" stroke="none" stroke-width="0"/>
+<rect id="f.r3.c0" data-role="cell" x="369.7" y="111.7" width="16.6" height="16.6" rx="0" fill="#B7A6D4" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" id="f.label" data-role="symbol" text-anchor="middle" x="378.0" y="143.0" dominant-baseline="central" font-family="Times New Roman" font-size="19" font-weight="400" font-style="italic" fill="#7654AC">f</text>
+</svg>
